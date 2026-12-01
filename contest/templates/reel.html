@@ -128,14 +128,18 @@ canvas { position: absolute; inset: 0; width: 1080px; height: 1350px; }
   const TC = { "South LA": "#ff5a5f", "South Bay": "#f7b93e", "West LA": "#73adff", "Southeast LA": "#be8cf7", "Long Beach": "#45d3cb" };
   const av = (n, cls = "") => `<span class="av ${cls}" style="--c:${TC[A[n].team] || "#b5a5ab"}">${esc(A[n].initials)}</span>`;
   const pct = (a, b) => (b ? Math.round((a / b) * 100) : 0);
-  const money = (n) => "$" + (n / 1e6).toFixed(2).replace(/\.?0+$/, "") + "M";
+  const money = (n) => n >= 1e6 ? "$" + (n / 1e6).toFixed(2).replace(/\.?0+$/, "") + "M" : "$" + Math.round(n / 1e3) + "K";
   document.getElementById("wkpill").textContent = `WEEK ${W} · ${span(w.start, w.end).toUpperCase()}`;
 
   // ---- data for scenes
-  const writers = names.filter((n) => w.agents[n].offers > 0).sort((a, b) => w.agents[b].offers - w.agents[a].offers || w.agents[b].pts - w.agents[a].pts || w.agents[b].mutual - w.agents[a].mutual || a.localeCompare(b));
+  const writers = names.filter((n) => w.agents[n].offers > 0).sort((a, b) => w.agents[b].offers - w.agents[a].offers || w.agents[b].pts - w.agents[a].pts || w.agents[b].mutual - w.agents[a].mutual || w.agents[b].volume - w.agents[a].volume || a.localeCompare(b));
   const key = (n) => `${w.agents[n].offers}|${w.agents[n].pts}`;
   const third = writers[2] ? writers.slice(2).filter((n) => key(n) === key(writers[2])) : [];
   const club = names.filter((n) => w.agents[n].pts_ref > 0).sort((a, b) => w.agents[b].ref_new - w.agents[a].ref_new || a.localeCompare(b));
+  // Without the week's referral data, the Rocket scene and tile celebrate offers already at mutual instead.
+  const pending = !!w.referral_pending;
+  const atMutual = names.filter((n) => w.agents[n].mutual > 0).sort((a, b) => w.agents[b].mutual - w.agents[a].mutual || w.agents[b].volume - w.agents[a].volume);
+  const avaAsOf = (ava && ava.as_of) || S.export_date;
   const left = S.calendar.length - W;
   const nxt = S.calendar.find((c) => c.n === W + 1);
   let nextLabel = "Final results";
@@ -168,16 +172,21 @@ canvas { position: absolute; inset: 0; width: 1080px; height: 1350px; }
       <div class="sub" data-fx="rise" data-in="1100" data-dur="600">Week ${W} results are in.<br>Offer writing + Rocket referral contest · <b>10,000 pt grand prize</b></div>`],
     [2800, 6000, `<div class="eyebrow" data-fx="rise" data-in="2900" data-dur="500">Week ${W} by the numbers</div>
       <div class="kgrid">
-        <div class="k" data-fx="pop" data-in="3050" data-dur="550"><div class="v" data-count="${t.offers}" data-in="3150" data-dur="1100">${t.offers}</div><div class="l">offers submitted</div><div class="s">${t.mutual ? `${t.mutual} already reached mutual` : `${t.fast} of ${t.offers} written with Fast Offers`}</div></div>
-        <div class="k" data-fx="pop" data-in="3250" data-dur="550"><div class="v" data-count="${t.volume}" data-fmt="money" data-in="3350" data-dur="1100">${money(t.volume)}</div><div class="l">in offers written</div><div class="s">${t.writers} agents writing</div></div>
-        <div class="k gold" data-fx="pop" data-in="3450" data-dur="550"><div class="v" data-count="${t.pts}" data-in="3550" data-dur="1200">${fmt(t.pts)}</div><div class="l">Amaze points awarded</div><div class="s">offers + Rocket 100%</div></div>
-        <div class="k" data-fx="pop" data-in="3650" data-dur="550"><div class="v" data-count="${pct(t.ref_done, t.ref_new)}" data-fmt="pct" data-in="3750" data-dur="1100">${pct(t.ref_done, t.ref_new)}%</div><div class="l">Rocket intro rate</div><div class="s">${t.ref_done} of ${t.ref_new} new customers · goal ${Math.round(S.contest.referral_goal * 100)}%</div></div>
+        <div class="k" data-fx="pop" data-in="3050" data-dur="550"><div class="v" data-count="${t.offers}" data-in="3150" data-dur="1100">${t.offers}</div><div class="l">offers submitted</div><div class="s">${t.mutual && !pending ? `${t.mutual} already reached mutual` : `${t.fast} of ${t.offers} written with Fast Offers`}</div></div>
+        <div class="k" data-fx="pop" data-in="3250" data-dur="550"><div class="v" data-count="${t.volume}" data-fmt="money" data-in="3350" data-dur="1100" style="${money(t.volume).length >= 7 ? "font-size:84px" : ""}">${money(t.volume)}</div><div class="l">in offers written</div><div class="s">${t.writers} agents writing</div></div>
+        <div class="k gold" data-fx="pop" data-in="3450" data-dur="550"><div class="v" data-count="${t.pts}" data-in="3550" data-dur="1200">${fmt(t.pts)}</div><div class="l">Amaze points awarded</div><div class="s">${pending ? "offer tiers · Rocket awards pending" : "offers + Rocket 100%"}</div></div>
+        ${pending
+          ? `<div class="k" data-fx="pop" data-in="3650" data-dur="550"><div class="v" data-count="${t.mutual}" data-in="3750" data-dur="1100">${t.mutual}</div><div class="l">offers already at mutual</div><div class="s">${t.mutual} of ${t.offers} written this week</div></div>`
+          : `<div class="k" data-fx="pop" data-in="3650" data-dur="550"><div class="v" data-count="${pct(t.ref_done, t.ref_new)}" data-fmt="pct" data-in="3750" data-dur="1100">${pct(t.ref_done, t.ref_new)}%</div><div class="l">Rocket intro rate</div><div class="s">${t.ref_done} of ${t.ref_new} new customers · goal ${Math.round(S.contest.referral_goal * 100)}%</div></div>`}
       </div>`],
     [6000, 10600, `<div class="eyebrow" data-fx="rise" data-in="6050" data-dur="500">Command crew · top offer writers</div><div class="h" data-fx="rise" data-in="6150" data-dur="550">Offers win the week.</div>
       <div class="podium">${step(writers[1] ? [writers[1]] : [], 2)}${step(writers[0] ? [writers[0]] : [], 1)}${step(third, 3)}</div>`],
-    [10600, 13000, `<div class="eyebrow" data-fx="rise" data-in="10650" data-dur="500">100% club · +1,000 each</div><div class="h" data-fx="rise" data-in="10750" data-dur="550">Every new customer introduced to Rocket.</div>
+    [10600, 13000, pending && atMutual.length
+      ? `<div class="eyebrow" data-fx="rise" data-in="10650" data-dur="500">At mutual · in contract</div><div class="h" data-fx="rise" data-in="10750" data-dur="550">Offers that already landed.</div>
+      <div class="list">${atMutual.slice(0, 6).map((n, i) => `<div class="row" data-fx="left" data-in="${11050 + i * 140}" data-dur="500">${av(n, "xs")}<div><div class="n">${esc(n)}</div><div class="s">${w.agents[n].mutual} of ${w.agents[n].offers} offer${w.agents[n].offers === 1 ? "" : "s"} at mutual · ${money(w.agents[n].volume)} written</div></div><div class="p">✓</div></div>`).join("")}</div>`
+      : `<div class="eyebrow" data-fx="rise" data-in="10650" data-dur="500">100% club · +1,000 each</div><div class="h" data-fx="rise" data-in="10750" data-dur="550">Every new customer introduced to Rocket.</div>
       <div class="list">${club.slice(0, 6).map((n, i) => `<div class="row" data-fx="left" data-in="${11050 + i * 140}" data-dur="500">${av(n, "xs")}<div><div class="n">${esc(n)}</div><div class="s">${w.agents[n].ref_done} of ${w.agents[n].ref_new} introduced</div></div><div class="p">+1,000</div></div>`).join("")}</div>`],
-    [13000, 15300, B ? `<div class="eyebrow" data-fx="rise" data-in="13050" data-dur="500">Ava badges · last 30 days</div><div class="h" data-fx="rise" data-in="13150" data-dur="550">Working smarter shows up here first.</div>
+    [13000, 15300, B ? `<div class="eyebrow" data-fx="rise" data-in="13050" data-dur="500">Ava badges · ${avaAsOf < w.end ? `30 days to ${md(avaAsOf)}` : "last 30 days"}</div><div class="h" data-fx="rise" data-in="13150" data-dur="550">Working smarter shows up here first.</div>
       <div class="bgrid">${[[B.champion, "i-star", `<b>${B.champion.value}</b> usage score`], [B.jump, "i-jump", `<b>+${B.jump.value}</b> prompts${B.jump.agents && B.jump.agents.length > 1 ? " each" : ""}`], [B.outreach, "i-send", `<b>${fmt(B.outreach.value)}</b> outreach drafts`], [B.research, "i-search", `<b>${fmt(B.research.value)}</b> customers researched`]]
         .map(([b, ic, v], i) => `<div class="badge" data-fx="flip" data-in="${13400 + i * 160}" data-dur="650"><div class="i"><svg><use href="#${ic}"/></svg></div><div class="bl">${esc(b.label)}</div><div class="bn">${esc(b.agent)}</div><div class="bv">${v}</div></div>`).join("")}</div>` : ""],
     [15300, 18200, `<div class="eyebrow" data-fx="rise" data-in="15350" data-dur="500">Road to 10 · grand prize</div><div class="h" data-fx="rise" data-in="15450" data-dur="550">10 offers by Dec 13.</div>

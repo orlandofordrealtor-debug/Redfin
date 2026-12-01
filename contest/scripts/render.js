@@ -40,7 +40,7 @@ function stage(file, wrap) {
     for (const c of cards) {
       await pc.goto(`${cardUrl}#p${c.place}-w${week}-capture`);
       await pc.reload(); // hash-only navigation does not re-run the page script
-      await pc.evaluate(() => document.fonts.ready);
+      await pc.evaluate(async () => { await document.fonts.ready; if (window.CARD.fitName) window.CARD.fitName(); });
       const base = path.join(cardDir, `week-${pad}-card-${c.place}`);
       const still = await pc.evaluate(() => window.CARD.still);
       await pc.evaluate((ms) => window.CARD.seek(ms), still);

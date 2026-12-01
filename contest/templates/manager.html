@@ -141,6 +141,9 @@ td.num { font-variant-numeric: tabular-nums; text-align: right; }
 (() => {
   const D = JSON.parse(document.getElementById("mgr-data").textContent);
   const M = D.manager, S = D.season, w = S.weeks[String(M.week)], t = w.totals, A = S.agents;
+  const pending = !!w.referral_pending;
+  const refAsOf = (w.sources && w.sources.referral) || M.export_date;
+  const avaAsOf = (w.ava && w.ava.as_of) || M.export_date;
   const $ = (id) => document.getElementById(id);
   const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   const fmt = (n) => Number(n).toLocaleString("en-US");
@@ -165,8 +168,9 @@ td.num { font-variant-numeric: tabular-nums; text-align: right; }
 
   const unver = M.offers.filter((o) => o.rocket === "unverified").length;
   $("stats").innerHTML = [
-    [`${t.ref_done}/${t.ref_new}`, `new customers introduced to Rocket (${pct(t.ref_done, t.ref_new)}%)`],
-    [M.missed_intros.length, "customers still need a Rocket intro"],
+    pending ? ["Pending", `Week ${M.week} Rocket intros: no referral export after ${md(refAsOf)} yet`]
+            : [`${t.ref_done}/${t.ref_new}`, `new customers introduced to Rocket (${pct(t.ref_done, t.ref_new)}%)`],
+    pending ? ["–", "intro gaps show once the referral export is in"] : [M.missed_intros.length, "customers still need a Rocket intro"],
     [`${unver}/${M.offers.length}`, "contest offers with Rocket unverified"],
     [M.launch_pad.length, "agents with no contest offer yet"],
   ].map(([b, s]) => `<div class="stat"><b>${esc(b)}</b><span>${esc(s)}</span></div>`).join("");
@@ -182,7 +186,9 @@ td.num { font-variant-numeric: tabular-nums; text-align: right; }
       <ul>${list.map((m) => `<li><a href="${esc(m.url)}" target="_blank" rel="noopener">${esc(m.customer)}</a><span>${md(m.date)}</span></li>`).join("")}</ul>
       <div class="msg" id="msg-${i}">${esc(msg)}</div>
       <div><button class="btn" type="button" data-label="Copy message" data-msg="msg-${i}">Copy message</button></div></div>`;
-  }).join("") || `<div class="cc">Every new customer this week was introduced to Rocket.</div>`;
+  }).join("") || (pending
+    ? `<div class="cc">No referral export covering this week yet (latest is ${md(refAsOf)}). Send the referral link to list customers waiting on a Rocket intro.</div>`
+    : `<div class="cc">Every new customer this week was introduced to Rocket.</div>`);
   document.querySelectorAll("[data-msg]").forEach((b) => b.addEventListener("click", () => copy($(b.dataset.msg).textContent, b)));
 
   // offers table
@@ -204,22 +210,23 @@ td.num { font-variant-numeric: tabular-nums; text-align: right; }
 
   // slack post
   const ws = Object.keys(w.agents);
-  const writers = ws.filter((n) => w.agents[n].offers > 0).sort((a, b) => w.agents[b].offers - w.agents[a].offers || w.agents[b].pts - w.agents[a].pts);
+  const writers = ws.filter((n) => w.agents[n].offers > 0).sort((a, b) => w.agents[b].offers - w.agents[a].offers || w.agents[b].pts - w.agents[a].pts || w.agents[b].mutual - w.agents[a].mutual || w.agents[b].volume - w.agents[a].volume);
   const club = ws.filter((n) => w.agents[n].pts_ref > 0);
   const B = w.ava && w.ava.badges;
-  const prev = S.weeks[String(M.week - 1)];
+  let prev = null; for (let k = M.week - 1; k >= 1 && !prev; k--) if (S.weeks[String(k)] && !S.weeks[String(k)].skipped) prev = S.weeks[String(k)];
   const road = w.road;
   const leader = ws.slice().sort((a, b) => road[b] - road[a])[0];
   const left = S.calendar.length - M.week;
   const post = [
     `🚀 *FINISH STRONG. START STRONG. Week ${M.week} board is live* (${range})`,
     ``,
-    `*${t.offers} offers submitted · $${(t.volume / 1e6).toFixed(2)}M written${t.mutual ? ` · ${t.mutual} already at mutual` : ""}*${prev ? ` (Week ${M.week - 1}: ${prev.totals.offers})` : ""}`,
-    `${fmt(t.pts)} Amaze points awarded this week.`,
+    `*${t.offers} offers submitted · $${(t.volume / 1e6).toFixed(2)}M written${t.mutual ? ` · ${t.mutual} already at mutual` : ""}*${prev ? ` (Week ${prev.n}: ${prev.totals.offers})` : ""}`,
+    `${fmt(t.pts)} Amaze points awarded this week${pending ? " from offer tiers; Rocket 100% awards post once the referral data is in" : ""}.`,
     ``,
     `🏆 *Command Crew:* ${writers.map((n) => `${n} (${w.agents[n].offers})`).join(", ")}`,
-    `✅ *100% Rocket Club, +1,000 each:* ${club.map(first).join(", ")}`,
-    B ? `✨ *Ava badges:* Champion ${B.champion.agent} (${B.champion.value}) · Biggest Jump ${B.jump.agent} (+${B.jump.value}) · Outreach Pro ${B.outreach.agent} · Research Pro ${B.research.agent}` : ``,
+    pending ? (t.mutual ? `✅ *Already at mutual:* ${ws.filter((n) => w.agents[n].mutual > 0).map(first).join(", ")}` : ``)
+            : `✅ *100% Rocket Club, +1,000 each:* ${club.map(first).join(", ")}`,
+    B ? `✨ *Ava badges${avaAsOf < w.end ? ` (30 days to ${md(avaAsOf)})` : ""}:* Champion ${B.champion.agent} (${B.champion.value}) · Biggest Jump ${B.jump.agent} (+${B.jump.value}) · Outreach Pro ${B.outreach.agent} · Research Pro ${B.research.agent}` : ``,
     `🎯 *Road to 10:* ${first(leader)} leads with ${road[leader]}. ${left} week${left === 1 ? "" : "s"} left: ${Math.ceil(S.contest.grand_prize.offers / Math.max(left, 1))} offers a week gets anyone into the 10,000-point drawing.`,
     ``,
     `This week: introduce every new customer to Rocket the day you meet them, write with Fast Offers, and mark every offer “Submitted to Listing Agent” in Agent Tools the same day.`,
@@ -240,8 +247,8 @@ td.num { font-variant-numeric: tabular-nums; text-align: right; }
   $("honor").innerHTML = cards.map((c, i) => {
     const s = c.stats;
     const dm = c.group
-      ? `${joinNames(firsts(c))}: ${medal[c.place]} you're sharing the Week ${M.week} #${c.place} spot and the ${c.edition} Collector Card, with ${s.offers.replace(" ea", "")} offer each and ${s.volume} written between you. One more offer next week is worth 500 Amaze points, and the Road to 10 is wide open. Let's go! 🚀`
-      : `${firsts(c)[0]}, congrats! ${medal[c.place]} You're Week ${M.week}'s #${c.place} offer writer and you pulled the ${c.edition} Collector Card: ${lower1(c.shout)} ${c.pts ? `That's +${fmt(c.pts)} Amaze points.` : "One more offer next week is worth 500 Amaze points."} Your card goes up in the channel today. Keep it rolling as we finish strong! 🚀`;
+      ? `${joinNames(firsts(c))}: ${medal[c.place]} you're sharing the Week ${M.week} #${c.place} spot and the ${c.edition} Collector Card, with ${s.offers.replace(" ea", "")} offer${s.offers.startsWith("1 ") ? "" : "s"} each and ${s.volume} written between you. ${c.pts ? `That's +${fmt(c.pts)} Amaze points each.` : ""} ${c.next_tier || ""} The Road to 10 is wide open. Let's go! 🚀`
+      : `${firsts(c)[0]}, congrats! ${medal[c.place]} You're Week ${M.week}'s #${c.place} offer writer and you pulled the ${c.edition} Collector Card: ${lower1(c.shout)} ${c.pts ? `That's +${fmt(c.pts)} Amaze points.` : (c.next_tier || "")} Your card goes up in the channel today. Keep it rolling as we finish strong! 🚀`;
     const caption = `🃏 *Week ${M.week} ${c.headline}: ${c.group ? joinNames(firsts(c)) : c.title}* · ${c.group ? `${s.offers.replace(" ea", "")} offer each` : `${s.offers} offer${s.offers === "1" ? "" : "s"}`} · ${s.volume} written · Fast Offers ${s.fast}${s.rocket !== "–" ? ` · Rocket ${s.rocket}` : ""} · ${c.reward}.\n${c.shout} Who pulls next week's card? 👀`;
     return `<div class="cc"><div class="top"><span class="nm">#${c.place} · ${esc(c.group ? joinNames(firsts(c)) : c.title)}</span><span class="rate" style="color:var(--gold)">${esc(c.edition)} · No. ${String(c.no).padStart(2, "0")}</span></div>
       <div class="msg" id="dm-${i}">${esc(dm)}</div>

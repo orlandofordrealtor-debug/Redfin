@@ -51,8 +51,18 @@ Weekly animated leaderboard for the Redfin powered by Rocket LA offer-writing an
 ## Collector Cards
 
 Every week the top three offer writers get a 9:16 Collector Card (`templates/card.html`), using the board's podium order:
-offers, then points that week, then offers at mutual. #1 is the gold edition, #2 silver, #3 bronze; everyone tied with
-the #3 agent shares one group card. Card numbers count up all season (Week 3 = No. 01-03, Week 4 = No. 04-06).
+offers, then points that week, then offers at mutual, then offer volume. #1 is the gold edition, #2 silver, #3 bronze;
+everyone tied with the #3 agent shares one group card. Card numbers continue the season series across the weeks that
+have cards (Week 3 = No. 01-03, Week 5 = No. 04-06).
 Each card shows offers, volume, Fast Offers, Ava score and Rocket intros, plus a shout-out written from the stats.
 Initials monograms stand in for photos. The other four explored directions (Liftoff, Cover Story, Jumbotron,
 Gold Standard) are saved in `concepts/` as designs for on-demand use.
+
+## Partial weeks
+
+- `--skip-week N` gives a week no board or points; its offers still count toward the Road to 10 (Week 4 was skipped).
+- `--referral-as-of DATE` / `--ava-as-of DATE` mark exports pulled earlier than the offers export. When the referral
+  export was pulled on or before the week's last day, that week's Rocket 100% awards show as pending (never guessed),
+  the board shows the 45-day rate with its date, and the cards and reel use offers at mutual in Rocket's place.
+  Ava figures carry their date, and the team total is also shown as a weekly pace (30-day prompts x 7 / 30).
+  Rebuild the same week with a newer referral export to post its awards before the next week locks it.

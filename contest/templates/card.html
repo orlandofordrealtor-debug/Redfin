@@ -52,6 +52,8 @@ canvas { position: absolute; inset: 0; width: 1080px; height: 1920px; pointer-ev
 .crew-art .crew { grid-template-columns: repeat(3, 140px); gap: 18px 20px; }
 .crew-art .crew span { width: 140px; height: 140px; font-size: 52px; border-width: 7px; }
 .crew-art .crew.n4 { grid-template-columns: repeat(2, 140px); }
+.art.duo-art .crew { grid-template-columns: repeat(2, 190px); gap: 30px; }
+.art.duo-art .crew span { width: 190px; height: 190px; font-size: 70px; border-width: 9px; }
 .rank { position: absolute; z-index: 3; top: 24px; right: 24px; width: 146px; height: 146px; border-radius: 50%; background: var(--red); border: 8px solid #fff6dc;
   display: grid; place-items: center; font-weight: 900; font-size: 62px; color: #fff; transform: rotate(8deg); }
 .plate { background: linear-gradient(90deg, var(--red-deep), var(--red)); padding: 20px 30px 18px; flex: none; }
@@ -124,14 +126,14 @@ canvas { position: absolute; inset: 0; width: 1080px; height: 1920px; pointer-ev
   if (c.pts) $("reward").classList.add("earned");
   const art = $("art");
   if (c.group) {
-    art.classList.add("crew-art");
+    art.classList.add(c.agents.length === 2 ? "duo-art" : "crew-art");
     const shown = c.initials.slice(0, 6);
     art.insertAdjacentHTML("afterbegin", `<div class="crew ${shown.length === 4 ? "n4" : ""}">${shown.map((x, i) => `<span data-fx="pop" data-in="${1500 + i * 90}" data-dur="450">${esc(x)}</span>`).join("")}</div>`);
   } else {
     art.insertAdjacentHTML("afterbegin", `<div class="mono-big" data-fx="pop" data-in="1500" data-dur="550">${esc(c.initials[0])}</div>`);
   }
   const st = c.stats;
-  const cells = [["offers", "OFFERS"], ["volume", "VOLUME"], ["fast", "FAST"], ["ava", st.ava_label], ["rocket", "ROCKET"]];
+  const cells = [["offers", "OFFERS"], ["volume", "VOLUME"], ["fast", "FAST"], ["ava", st.ava_label], ["rocket", st.rocket_label || "ROCKET"]];
   $("stats").innerHTML = cells.map(([k, lab], i) => `<div data-fx="rise" data-in="${2200 + i * 110}" data-dur="450"><b data-count="${esc(st[k])}" data-in="${2250 + i * 110}">${esc(st[k])}</b><span>${esc(lab)}</span></div>`).join("");
 
   /* ---------- timeline ---------- */
@@ -190,7 +192,11 @@ canvas { position: absolute; inset: 0; width: 1080px; height: 1920px; pointer-ev
   }
   const fit = () => document.getElementById("stage").style.setProperty("--k", Math.min(innerWidth / 1080, innerHeight / 1920));
   fit(); addEventListener("resize", fit);
-  window.CARD = { seek, DURATION, still: 6400 };
+  // Shrink the nameplate until the whole name fits (runs once the real font has loaded).
+  const fitName = () => { const el = $("name"); let fs = 96; el.style.fontSize = fs + "px";
+    while (el.scrollWidth > el.clientWidth + 1 && fs > 54) { fs -= 2; el.style.fontSize = fs + "px"; } };
+  fitName(); document.fonts.ready.then(fitName);
+  window.CARD = { seek, DURATION, still: 6400, fitName };
   if (!capture) { let t0 = null; const loop = (now) => { if (t0 === null) t0 = now; seek((now - t0) % DURATION); requestAnimationFrame(loop); }; document.fonts.ready.then(() => requestAnimationFrame(loop)); }
   else seek(0);
 })();

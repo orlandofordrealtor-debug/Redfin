@@ -263,6 +263,8 @@ def ava_snapshot(ava):
             "active": sum(1 for v in snap.values() if v["prompts"] > 0),
             "roster": len(snap),
             "median_score": sorted(v["score"] for v in snap.values())[len(snap) // 2],
+            # prorated: the 30-day total expressed as a weekly pace
+            "weekly": round(sum(v["prompts"] for v in snap.values()) * 7 / 30),
         },
     }
 
@@ -277,13 +279,15 @@ def short_money(v):
     return f"${v / 1e6:.2f}M".replace(".00M", "M") if v >= 1e6 else f"${round(v / 1e3)}K"
 
 
-def spotlight_cards(week, deals, roster, ava):
+def spotlight_cards(week, deals, roster, ava, first_no=1):
     """The week's top three offer writers as Collector Card data, using the board's podium order:
-    offers, then points this week, then offers at mutual, then name. #1 and #2 are single agents;
-    everyone tied with the #3 agent on offers and points shares one group card."""
+    offers, then points this week, then offers at mutual, then offer volume, then name. #1 and #2 are
+    single agents; everyone tied with the #3 agent on offers and points shares one group card.
+    Card numbers continue the season's series from first_no."""
     A = week["agents"]
+    pending = week.get("referral_pending", False)
     writers = sorted((n for n in roster if A[n]["offers"] > 0),
-                     key=lambda n: (-A[n]["offers"], -A[n]["pts"], -A[n]["mutual"], n))
+                     key=lambda n: (-A[n]["offers"], -A[n]["pts"], -A[n]["mutual"], -A[n]["volume"], n))
     if not writers:
         return []
     slots = [[writers[0]]]
@@ -307,10 +311,12 @@ def spotlight_cards(week, deals, roster, ava):
         each = A[names[0]]["offers"]
         pts = A[names[0]]["pts"]
         # Shout-out line, written from the stats
+        # Offer tiers reset every week, so the nudge names the tier for one week.
+        next_tier = {1: "Two offers in a week is worth 500 points.", 2: "A third offer in a week is worth 1,000 points.",
+                     3: "A fourth offer in a week is worth 1,500 points."}.get(each, "4+ offers in a week stays at 1,500 points.")
         if group:
             word = NUMBER_WORDS.get(len(names), str(len(names)))
-            shout = (f"{word} agents on the board with {each} offer{'s' if each > 1 else ''} each. "
-                     f"One more next week is worth {500 if each < 2 else 1000 if each < 3 else 1500} points.")
+            shout = f"{word} agents on the board with {each} offer{'s' if each > 1 else ''} each. {next_tier}"
         else:
             n = names[0]
             dates = sorted(d["date"] for d in deals.values() if d["agent"] == n and d.get("week") == week["n"])
@@ -318,6 +324,9 @@ def spotlight_cards(week, deals, roster, ava):
             days = "one day" if span == 1 else f"{span} days"
             if offers >= 2:
                 shout = f"{offers} offers in {days}" + (", every one on Fast Offers." if fast == offers else ".")
+                m = A[n]["mutual"]
+                if m:
+                    shout += " Both already at mutual." if m == offers == 2 else f" {'One' if m == 1 else m} already at mutual."
             elif A[n]["pts_ref"]:
                 shout = f"{offers} offer and every new customer introduced to Rocket."
             elif A[n]["mutual"]:
@@ -329,27 +338,31 @@ def spotlight_cards(week, deals, roster, ava):
         edition, headline = EDITIONS[place]
         cards.append({
             "place": place,
-            "no": (week["n"] - FIRST_CARD_WEEK) * 3 + place,
+            "no": first_no + place - 1,
             "edition": edition,
             "headline": headline,
             "group": group,
             "agents": names,
             "initials": [initials(n) for n in names],
             "teams": [TEAM_SHORT.get(ava[n]["team"], ava[n]["team"]) for n in names],
-            "title": f"{len(names)} agents tied" if group else names[0],
-            "sub": " · ".join(n.split()[0].upper() for n in names) if group
+            "title": (" & ".join(n.split()[0] for n in names) if len(names) <= 3 else f"{len(names)} agents tied") if group else names[0],
+            "sub": (("OFFER WRITERS · " + " · ".join(dict.fromkeys(TEAM_SHORT.get(ava[n]["team"], ava[n]["team"]).upper() for n in names)))
+                    if len(names) <= 3 else " · ".join(n.split()[0].upper() for n in names)) if group
                    else f"OFFER WRITER · {TEAM_SHORT.get(ava[names[0]]['team'], ava[names[0]]['team']).upper()}",
+            "next_tier": next_tier,
             "stats": {
                 "offers": f"{each} ea" if group else str(offers),
                 "volume": short_money(tot("volume")),
                 "fast": f"{fast}/{offers}",
                 "ava": "–" if ava_score is None else str(ava_score),
                 "ava_label": "AVA AVG" if group else "AVA",
-                "rocket": f"{rd}/{rn}" if rn else "–",
+                # Without the week's referral data the fifth slot shows offers at mutual instead.
+                "rocket": str(tot("mutual")) if pending else (f"{rd}/{rn}" if rn else "–"),
+                "rocket_label": "MUTUAL" if pending else "ROCKET",
             },
             "pts": pts,
             "reward": f"+{pts:,} Amaze Points" if pts else
-                      f"1 more offer = {500 if each < 2 else 1000 if each < 3 else 1500} pts",
+                      "2 offers in a week = 500 pts",
             "shout": shout,
             # published beside the board under cards/; rendered into exports/week-NN/cards/
             "image": f"cards/week-{week['n']:02d}-card-{place}.jpg",
@@ -374,6 +387,10 @@ def main():
     ap.add_argument("--backfill-offers", action="append", default=[],
                     help="an earlier offers export whose contest deals belong in the deal ledger (one-time migration)")
     ap.add_argument("--deals", default=str(ROOT / "data" / "deals.json"))
+    ap.add_argument("--skip-week", type=int, action="append", default=[],
+                    help="a contest week that gets no board or points (its offers still count toward the Road to 10)")
+    ap.add_argument("--referral-as-of", help="date the referral export was pulled, if not --export-date")
+    ap.add_argument("--ava-as-of", help="date the Ava export was pulled, if not --export-date")
     args = ap.parse_args()
 
     ava = read_ava(args.ava)
@@ -415,6 +432,18 @@ def main():
             continue
         week = score_week(n, roster, offers, referrals)
         week["published"] = n == args.week or season["weeks"].get(str(n), {}).get("published", False)
+        ref_asof = args.referral_as_of or args.export_date
+        ava_asof = args.ava_as_of or args.export_date
+        # A referral export pulled before the week ended can't show that week's new customers:
+        # Rocket 100% awards wait for a later export instead of being guessed.
+        week["referral_pending"] = ref_asof <= week["end"]
+        week["sources"] = {"offers": args.export_date, "referral": ref_asof, "ava": ava_asof}
+        if n in args.skip_week:
+            week["skipped"] = True
+            week["published"] = False
+            for a in week["agents"].values():
+                a["pts_offers"] = a["pts_ref"] = a["pts"] = 0
+            week["totals"]["pts"] = week["totals"]["club"] = 0
         week["locked"] = args.export_date
         # Road to 10: contest offers through the end of this week, from the cumulative deal ledger.
         week["road"] = {
@@ -423,7 +452,9 @@ def main():
         }
         if n == args.week:
             week["ava"] = ava_snapshot(ava)
-            week["cards"] = spotlight_cards(week, deals, roster, ava)
+            week["ava"]["as_of"] = ava_asof
+            first_no = 1 + sum(len(season["weeks"][k].get("cards") or []) for k in season["weeks"] if int(k) < n)
+            week["cards"] = [] if week.get("skipped") else spotlight_cards(week, deals, roster, ava, first_no)
         else:
             week["ava"] = season["weeks"].get(str(n), {}).get("ava")
         season["weeks"][str(n)] = week
@@ -456,7 +487,7 @@ def main():
         "current_week": args.week,
         "export_date": args.export_date,
         "agents": agents_meta,
-        "t45_referral": {"done": t45_done, "total": t45_total},
+        "t45_referral": {"done": t45_done, "total": t45_total, "as_of": args.referral_as_of or args.export_date},
         "board_url": args.board_url or season.get("board_url", ""),
     })
     season_path.parent.mkdir(parents=True, exist_ok=True)
