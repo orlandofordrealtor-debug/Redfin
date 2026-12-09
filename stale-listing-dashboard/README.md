@@ -34,21 +34,39 @@ stale-listing-dashboard/
     db/<date>/            documents pushed to the dashboard database
     playbook.json         coaching framework, moves, scripts, stats (sourced)
     market.json           rates, local stats, narrative, talking points (sourced)
+  data/team/roster-<date>.csv   the team roster (agent, tenure, team; no contact details) used to scope reports
+  data/weekly/launches-<date>.csv       internal Early Access & Coming Soon deal report (launch stages per deal)
   pipeline/
-    fetch_listings.py     CSV -> Redfin enrichment -> snapshot
+    fetch_listings.py     CSV -> Redfin enrichment -> snapshot (full detail pages; blocked by Redfin since Oct 2026)
+    fetch_lite.py         CSV -> geocode -> Redfin map search (facts, remarks, photos, comps) -> snapshot; use while detail pages answer 403
+    sheet_snapshot.py     CSV -> snapshot with sheet fields only (backfill weeks, no Redfin calls)
+    launches.py           launch report -> launches/ docs + launchweeks/ rollup (exclusive -> Early Access -> coming soon -> live)
+    rescope_weeks.py      recompute earlier weeks/<date> docs for a team roster after the report changed scope
     seed_db.py            snapshot -> db documents + manifest (with week-over-week history)
     openhouse.py          open house sheet (+ optional event export) -> openhouses/ docs + weekly rollup
     early_access.py       exclusive sheet + Redfin.com coming-soon crawl -> earlyaccess/ docs + weekly rollup
     pin_batches.py        adds version pins to push batches (data/db/versions.json)
 ```
 
+## Report scope (since November 2026)
+
+The Listing Details export now covers the South LA team only (about 55 listings, 21 agents) instead of the whole
+market. `seed_db.py --scope "South LA team" --scope-agents data/team/roster-<date>.csv` marks earlier listings by
+other agents as "outside the report scope" (not "gone"), compares week over week on the same scope, and stamps
+`scope` on the week and meta docs. The October weeks were re-scoped to the team with `rescope_weeks.py`; their
+market-wide numbers are kept under `marketWide` in each week doc.
+
 ## Weekly cycle
 
 1. Export the sheet as CSV into `data/weekly/<date>.csv` (or upload it in the
    dashboard's Weekly upload tab, which updates tiers and history immediately).
 2. Enrich: `python3 pipeline/fetch_listings.py --csv data/weekly/<date>.csv --asof <date> --refresh-core`
-   (re-pulls price, photos count, remarks and history for every listing; comps and photo sets refresh after 6 days)
-3. Build docs: `python3 pipeline/seed_db.py --snapshot data/snapshots/<date>.json --prev-db data/db/<previous date>`
+   (re-pulls price, photos count, remarks and history for every listing; comps and photo sets refresh after 6 days).
+   While Redfin's detail endpoints answer 403, use `python3 pipeline/fetch_lite.py --csv data/weekly/<date>.csv --asof <date>`
+   instead (Census geocode, map search for facts/remarks/photo count, CDN photos, radius comps); listings the map
+   search cannot find keep last week's Redfin block through seed_db's carry-forward.
+3. Build docs: `python3 pipeline/seed_db.py --snapshot data/snapshots/<date>.json --prev-db data/db/<previous date> --scope "South LA team" --scope-agents data/team/roster-<date>.csv`
+   (writes batches/batch-gone*.json for listings that left or fell outside the scope; run `pin_batches.py` before pushing)
 4. Push `data/db/<date>/manifest.json` to the artifact database (Claude does this
    with the ArtifactData batch tool, 50 documents per call).
 5. Refresh `data/market.json` rates and stats; it is pushed as `market/current`.
@@ -62,6 +80,13 @@ stale-listing-dashboard/
    (crawls Redfin.com coming soon across the LA market's cities, checks each exclusive against Redfin.com,
    carries first-seen dates forward) and push `batches/batch-ea*.json`; `--bump` after the push.
    A mid-week run on Wednesday keeps the 21-day coming-soon clock current (`--no-photos` is faster).
+   The city map in data/raw/ea/cities.json is rebuilt by crawling Redfin city pages when the autocomplete endpoint is blocked.
+8. Launch pipeline: save the "Early Access & Coming Soon" deal report as `data/weekly/launches-<date>.csv`, then
+   `python3 pipeline/launches.py --csv data/weekly/launches-<date>.csv --db data/db/<date>` and push `batches/batch-ln*.json`;
+   `pin_batches.py --bump` records the versions (it covers listing, removal, open house and launch batches; Early Access batches are bumped by `early_access.py --bump`).
+9. Open house events: the event-level export (one row per open house) is cleaned to `data/weekly/openhouse-events-<date>.csv`
+   (Deal ID, Open House Date, Host, Host Role, Sign Ins, Estimated OH Costs, ...) and passed with `--events`; only events in
+   the trailing six months before the sheet date are attached, and paid opens come from associate-hosted events.
 
 Sending Claude the new sheet links (listings + open houses + exclusives, Sundays) runs steps 1 to 7.
 
@@ -79,6 +104,8 @@ Sending Claude the new sheet links (listings + open houses + exclusives, Sundays
 | `earlyaccess/<propertyId>` | pipeline | one Early Access home: stage (exclusive, redfin, other, live), badge as Redfin.com shows it, facts, up to 6 photos, days used / left, first seen, buyer-match fingerprint, nearby cities, listing agent when Redfin.com shows one |
 | `eaweeks/<date>` | pipeline | weekly Early Access rollup (counts by stage and area, pre-market volume, new this week, gone) |
 | `eameta/<propertyId>` | the page | editable listing agent, prompt-copy counts, activity tally (matches, outreach, showings, offers), buyer feedback, activity log |
+| `launches/<dealId>` | pipeline | one team launch from the internal Early Access & Coming Soon report: stage dates, current stage, days in stage, pre-market days, usedExclusive / usedEarlyAccess / usedComingSoon, match to the active listing |
+| `launchweeks/<date>` | pipeline | weekly launch rollup: pre-market now, adoption shares, median pre-market days, by agent, by month |
 | `market/current` | Claude | rates, stats, narrative, talking points |
 | `playbook/current` | Claude | moves, diagnostics, tier plays, pricing rules, scripts, stats |
 

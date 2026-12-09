@@ -54,7 +54,16 @@ def main():
     ap.add_argument("--snapshot", required=True)
     ap.add_argument("--prev", default=None, help="previous snapshot json (for history + change detection)")
     ap.add_argument("--prev-db", default=None, help="previous data/db/<date> folder (preferred: carries full history)")
+    ap.add_argument("--scope", default=None, help="label for the report scope recorded on the week and meta docs (for example 'South LA team')")
+    ap.add_argument("--scope-agents", default=None, help="csv with an Agent column; previous listings by other agents are marked out of scope instead of gone")
+    ap.add_argument("--versions", default=os.path.join(ROOT, "data", "db", "versions.json"))
     a = ap.parse_args()
+    scope_agents = None
+    if a.scope_agents and os.path.exists(a.scope_agents):
+        import csv as _csv
+        with open(a.scope_agents, newline="", encoding="utf-8-sig") as fh:
+            scope_agents = {(r.get("Agent") or r.get("Agent Name") or "").strip() for r in _csv.DictReader(fh)}
+        scope_agents.discard("")
     snap = json.load(open(a.snapshot))
     asof = snap["asOf"]
     recs = snap["records"]
@@ -116,9 +125,19 @@ def main():
         if thumbs:
             json.dump({"dealId": rid, "asOf": asof, "thumbs": thumbs}, open(os.path.join(out, "photos", f"{rid}.json"), "w"))
             manifest.append({"collection": "photos", "doc_id": rid, "file": f"photos/{rid}.json"})
+    changes["outOfScope"] = []
     for rid in prev:
         if rid not in seen:
-            changes["gone"].append(rid)
+            if scope_agents is not None and (prev[rid].get("agent") or "") not in scope_agents:
+                changes["outOfScope"].append(rid)
+            else:
+                changes["gone"].append(rid)
+    # the sheet agents always count as in scope (a roster can lag the report)
+    if scope_agents is not None:
+        scope_agents |= {r.get("agent") for r in recs if r.get("agent")}
+        prev_in_scope = {k: v for k, v in prev.items() if (v.get("agent") or "") in scope_agents}
+    else:
+        prev_in_scope = prev
     # weekly KPI snapshot (one small doc per week; the page builds trailing trends from these)
     stale60 = [r for r in recs if (r.get("dom") or 0) >= 60]
     stale30 = [r for r in recs if (r.get("dom") or 0) >= 30]
@@ -131,11 +150,14 @@ def main():
             "priceDrops": sum(1 for r in recs if r.get("priceDrop")), "hot": sum(1 for r in recs if r.get("hotHome")),
             "added": len(changes["added"]), "gone": len(changes["gone"]), "newStale": len(changes["newStale"]), "newUltra": len(changes["newUltra"]), "newExtreme": len(changes["newExtreme"]), "weekPriceDrops": len(changes["priceDrops"]),
             "agents": len({r.get("agent") for r in recs}), "expiring45": sum(1 for r in recs if r.get("daysToExpiration") is not None and 0 <= r["daysToExpiration"] <= 45)}
+    if a.scope:
+        week["scope"] = a.scope
     json.dump(week, open(os.path.join(out, "week.json"), "w"), indent=1)
     manifest.append({"collection": "weeks", "doc_id": asof, "file": "week.json"})
     meta = {"asOf": asof, "count": len(recs), "tiers": tier_counts(recs),
             "prevAsOf": (prev_meta or {}).get("asOf") if prev_meta else (json.load(open(a.prev))["asOf"] if a.prev else None),
-            "prevCount": len(prev) or None, "prevTiers": tier_counts(list(prev.values())) if prev else None,
+            "prevCount": len(prev_in_scope) or None, "prevTiers": tier_counts(list(prev_in_scope.values())) if prev_in_scope else None,
+            "scope": a.scope, "outOfScope": len(changes["outOfScope"]),
             "changes": changes, "enrichment": "complete",
             "enriched": sum(1 for r in recs if (r.get("redfin") or {}).get("ok")),
             "carried": sum(1 for d in os.listdir(os.path.join(out, "listings")) if json.load(open(os.path.join(out, "listings", d))).get("redfin", {}).get("carriedFrom")),
@@ -174,6 +196,17 @@ def main():
     if cur:
         batches.append(cur)
     bdir = os.path.join(out, "batches"); os.makedirs(bdir, exist_ok=True)
+    # listings that left the report: one pinned "update" per gone or out-of-scope deal (needs data/db/versions.json)
+    vers = json.load(open(a.versions)) if os.path.exists(a.versions) else {}
+    gone_batch = []
+    for rid in changes["gone"] + changes["outOfScope"]:
+        key = f"listings/{rid}"
+        if key in vers:
+            gone_batch.append({"op": "update", "collection": "listings", "doc_id": rid, "if_version": vers[key],
+                               "data": {"status": "Removed from sheet", "removedAt": asof,
+                                        "removedReason": "outside the report scope" if rid in changes["outOfScope"] else "left the sheet"}})
+    for i in range(0, len(gone_batch), 50):
+        json.dump(gone_batch[i:i + 50], open(os.path.join(bdir, f"batch-gone{i // 50:02d}.json"), "w"), separators=(",", ":"))
     for i, b in enumerate(batches):
         json.dump(b, open(os.path.join(bdir, f"batch{i:02d}.json"), "w"), separators=(",", ":"))
     print(f"{len(batches)} push batches in {bdir} (skipped {skipped} unchanged photo docs)")

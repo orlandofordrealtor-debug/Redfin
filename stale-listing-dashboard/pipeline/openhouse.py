@@ -25,7 +25,7 @@ events[] and hosts{} when the event export is given.
 The sheet is grouped: Business Market, Deal Agent Role and Deal Agent Name are
 only filled on the first row of each group, so they are forward-filled.
 """
-import argparse, csv, glob, json, os, re
+import argparse, csv, datetime, glob, json, os, re
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
@@ -74,7 +74,7 @@ def read_events(path):
 
         c_id = pick("dealid", "deal", "dealnumber")
         c_date = pick("date", "openhousedate", "eventdate", "start", "starttime")
-        c_host = pick("host", "hostname", "hostedby", "agent", "hostagent", "openhousehost")
+        c_host = pick("host", "hostname", "hostedby", "agent", "hostagent", "hostagents", "openhousehost")
         c_role = pick("hostrole", "role", "hosttype", "hostagentrole")
         c_sign = pick("signins", "signin", "visitors", "attendees")
         c_cost = pick("cost", "estimatedcost", "estimatedohcost", "ohcost")
@@ -164,7 +164,21 @@ def main():
                 d["address"] = f'{L.get("address","")}, {L.get("city","")}'.strip(", ")
         ev = events.get(did)
         if ev:
+            # the per-deal sheet is trailing six months; keep the matching window of events (dates m/d/yyyy or yyyy-mm-dd)
+            def _d(x):
+                try:
+                    return datetime.datetime.strptime(x[:10], "%Y-%m-%d").date() if "-" in x[:10] else datetime.datetime.strptime(x.split(" ")[0], "%m/%d/%Y").date()
+                except Exception:
+                    return None
+            cutoff = datetime.date.fromisoformat(sheet_date) - datetime.timedelta(days=183)
+            ev = [e for e in ev if (_d(e.get("date") or "") or cutoff) >= cutoff]
+            ev.sort(key=lambda e: _d(e.get("date") or "") or cutoff)
+        if ev:
             d["events"] = ev
+            d["eventOpens"] = len(ev)
+            d["eventSignIns"] = sum(e.get("signIns") or 0 for e in ev)
+            d["eventCost"] = round(sum(e.get("cost") or 0 for e in ev), 2)
+            d["lastOpen"] = ev[-1].get("date")
             hosts = {"listingAgent": 0, "teamAgent": 0, "associate": 0, "unknown": 0}
             names = {}
             for e in ev:
