@@ -1,0 +1,30 @@
+{
+ "asOf": "2026-11-22",
+ "active": 59,
+ "tiers": {
+  "watch": 14,
+  "stale": 10,
+  "ultra": 14,
+  "extreme": 21,
+  "unknown": 0
+ },
+ "stale60": 35,
+ "stale60Pct": 59.3,
+ "stale30": 45,
+ "stale30Pct": 76.3,
+ "volume": 60518300,
+ "staleVolume": 47813900,
+ "avgDom": 87.1,
+ "medianDom": 76,
+ "priceDrops": 19,
+ "hot": 0,
+ "added": 14,
+ "gone": 20,
+ "newStale": 10,
+ "newUltra": 14,
+ "newExtreme": 15,
+ "weekPriceDrops": 7,
+ "agents": 21,
+ "expiring45": 24,
+ "scope": "South LA team"
+}
