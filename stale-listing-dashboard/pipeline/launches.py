@@ -179,11 +179,19 @@ def main():
         if a.bump:
             vers[key] = vers.get(key, 0) + 1
         writes.append(w)
+    # deals that dropped out of the report since the last push (the page shows every launches doc)
+    current = set(docs)
+    dels = [{"op": "delete", "collection": "launches", "doc_id": k.split("/", 1)[1], "if_version": v}
+            for k, v in list(vers.items()) if k.startswith("launches/") and k.split("/", 1)[1] not in current]
+    if a.bump:
+        for d in dels:
+            vers.pop(f"launches/{d['doc_id']}", None)
     bdir = os.path.join(a.db, "batches"); os.makedirs(bdir, exist_ok=True)
     for f in glob.glob(os.path.join(bdir, "batch-ln*.json")):
         os.remove(f)
-    for i in range(0, len(writes), 50):
-        json.dump(writes[i:i + 50], open(os.path.join(bdir, f"batch-ln{i // 50:02d}.json"), "w"), separators=(",", ":"))
+    chunks = [writes[i:i + 50] for i in range(0, len(writes), 50)] + [dels[i:i + 50] for i in range(0, len(dels), 50)]
+    for i, b in enumerate(chunks):
+        json.dump(b, open(os.path.join(bdir, f"batch-ln{i:02d}.json"), "w"), separators=(",", ":"))
     if a.bump:
         json.dump(vers, open(a.versions, "w"), indent=0, sort_keys=True)
     print(f"{len(arr)} launch docs: {len(pre)} pre-market now ({week['byStage']}), {len(launched)} live, {week['anyPreMarketPct']}% used a pre-market stage, "

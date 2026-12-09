@@ -5,7 +5,7 @@ Prepared for Orlando Jimenez-Ford, December 9, 2026. Builds on Redfin's Sold Sta
 ## 1. What changed this week and why it matters for the design
 
 - The listings report is now scoped to the South LA team (53 listings, 21 agents) instead of the market (180 listings, 71 agents). The dashboard is now a team instrument, which is exactly what a war room needs.
-- The team's stale share is 59.3% on November 22 and 54.7% on December 5, against 32.8% in early October on the same team scope. Twenty-one of fifty-nine listings crossed into Extreme by November 22. Inventory is aging faster than it is moving.
+- The team's stale share (60+ days) is 59.3% on November 22 and 67.9% on December 5, against 32.8% in early October on the same team scope. Twenty-six of fifty-three listings are Extreme (90+ days) on December 5. Inventory is aging faster than it is moving.
 - Three new data feeds arrived: event-level open houses (hosts, dates, sign-ins, cost per event), the launch-stage report (exclusive, Early Access, coming soon, public launch per deal), and the agent roster with emails. Together they allow per-agent, per-listing, per-week communications to be generated and tracked.
 - Redfin's listing-detail endpoints are still blocked, but the map search still serves facts, remarks, photo counts and radius comps, so pricing and competition analysis is back for most listings.
 
