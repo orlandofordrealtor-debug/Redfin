@@ -1,0 +1,526 @@
+{
+ "asOf": "2026-12-05",
+ "total": 213,
+ "live": 211,
+ "preMarketNow": 2,
+ "byStage": {
+  "exclusive": 0,
+  "earlyaccess": 2,
+  "comingsoon": 0,
+  "live": 211,
+  "scheduled": 0
+ },
+ "usedExclusivePct": 52.6,
+ "usedEarlyAccessPct": 14.1,
+ "usedComingSoonPct": 20.7,
+ "anyPreMarketPct": 65.3,
+ "medianPreMarketDays": 8,
+ "medianExclusiveDays": 7,
+ "medianEarlyAccessDays": 4,
+ "launched30": 14,
+ "launched90": 50,
+ "launched90PreMarketPct": 60.0,
+ "preMarketIds": [
+  "5436965",
+  "5473771"
+ ],
+ "byAgent": [
+  {
+   "agent": "Venus Martinez",
+   "launches": 18,
+   "exclusive": 10,
+   "earlyAccess": 6,
+   "comingSoon": 8,
+   "preMarketNow": 1,
+   "active": 2,
+   "medianPreMarketDays": 12,
+   "preMarketShare": 72.2
+  },
+  {
+   "agent": "Thomas Royds",
+   "launches": 15,
+   "exclusive": 5,
+   "earlyAccess": 0,
+   "comingSoon": 2,
+   "preMarketNow": 0,
+   "active": 4,
+   "medianPreMarketDays": 10,
+   "preMarketShare": 40.0
+  },
+  {
+   "agent": "Heidi Ludwig",
+   "launches": 14,
+   "exclusive": 8,
+   "earlyAccess": 1,
+   "comingSoon": 0,
+   "preMarketNow": 0,
+   "active": 4,
+   "medianPreMarketDays": 5,
+   "preMarketShare": 64.3
+  },
+  {
+   "agent": "Michelle Zabukovec",
+   "launches": 13,
+   "exclusive": 9,
+   "earlyAccess": 1,
+   "comingSoon": 1,
+   "preMarketNow": 0,
+   "active": 3,
+   "medianPreMarketDays": 6,
+   "preMarketShare": 69.2
+  },
+  {
+   "agent": "Rick Wilkinson",
+   "launches": 13,
+   "exclusive": 9,
+   "earlyAccess": 2,
+   "comingSoon": 0,
+   "preMarketNow": 0,
+   "active": 2,
+   "medianPreMarketDays": 15,
+   "preMarketShare": 69.2
+  },
+  {
+   "agent": "Renata Fallon",
+   "launches": 12,
+   "exclusive": 11,
+   "earlyAccess": 0,
+   "comingSoon": 11,
+   "preMarketNow": 0,
+   "active": 1,
+   "medianPreMarketDays": 9,
+   "preMarketShare": 100.0
+  },
+  {
+   "agent": "Paul Vieyra",
+   "launches": 10,
+   "exclusive": 2,
+   "earlyAccess": 1,
+   "comingSoon": 3,
+   "preMarketNow": 0,
+   "active": 2,
+   "medianPreMarketDays": 12,
+   "preMarketShare": 50.0
+  },
+  {
+   "agent": "Amy Black",
+   "launches": 9,
+   "exclusive": 1,
+   "earlyAccess": 1,
+   "comingSoon": 0,
+   "preMarketNow": 0,
+   "active": 3,
+   "medianPreMarketDays": 37,
+   "preMarketShare": 22.2
+  },
+  {
+   "agent": "Gregory Eubanks",
+   "launches": 9,
+   "exclusive": 5,
+   "earlyAccess": 0,
+   "comingSoon": 2,
+   "preMarketNow": 0,
+   "active": 2,
+   "medianPreMarketDays": 9,
+   "preMarketShare": 66.7
+  },
+  {
+   "agent": "Dj Bonner",
+   "launches": 8,
+   "exclusive": 2,
+   "earlyAccess": 0,
+   "comingSoon": 1,
+   "preMarketNow": 0,
+   "active": 5,
+   "medianPreMarketDays": 13,
+   "preMarketShare": 25.0
+  },
+  {
+   "agent": "Joe Royds",
+   "launches": 7,
+   "exclusive": 1,
+   "earlyAccess": 1,
+   "comingSoon": 4,
+   "preMarketNow": 0,
+   "active": 1,
+   "medianPreMarketDays": 0,
+   "preMarketShare": 71.4
+  },
+  {
+   "agent": "Vanessa Neiberg",
+   "launches": 7,
+   "exclusive": 4,
+   "earlyAccess": 1,
+   "comingSoon": 2,
+   "preMarketNow": 0,
+   "active": 0,
+   "medianPreMarketDays": 30,
+   "preMarketShare": 57.1
+  },
+  {
+   "agent": "Michael Berlin",
+   "launches": 7,
+   "exclusive": 3,
+   "earlyAccess": 3,
+   "comingSoon": 0,
+   "preMarketNow": 0,
+   "active": 3,
+   "medianPreMarketDays": 14,
+   "preMarketShare": 57.1
+  },
+  {
+   "agent": "Wilson Ho",
+   "launches": 7,
+   "exclusive": 0,
+   "earlyAccess": 0,
+   "comingSoon": 1,
+   "preMarketNow": 0,
+   "active": 0,
+   "medianPreMarketDays": 0,
+   "preMarketShare": 14.3
+  },
+  {
+   "agent": "Rachel Adkins",
+   "launches": 6,
+   "exclusive": 0,
+   "earlyAccess": 1,
+   "comingSoon": 0,
+   "preMarketNow": 0,
+   "active": 0,
+   "medianPreMarketDays": 2,
+   "preMarketShare": 16.7
+  },
+  {
+   "agent": "Michele Lopez",
+   "launches": 6,
+   "exclusive": 6,
+   "earlyAccess": 0,
+   "comingSoon": 0,
+   "preMarketNow": 0,
+   "active": 0,
+   "medianPreMarketDays": 7,
+   "preMarketShare": 100.0
+  },
+  {
+   "agent": "Justin Vold",
+   "launches": 6,
+   "exclusive": 5,
+   "earlyAccess": 1,
+   "comingSoon": 0,
+   "preMarketNow": 0,
+   "active": 0,
+   "medianPreMarketDays": 10,
+   "preMarketShare": 100.0
+  },
+  {
+   "agent": "Michael Henderson",
+   "launches": 5,
+   "exclusive": 4,
+   "earlyAccess": 1,
+   "comingSoon": 1,
+   "preMarketNow": 1,
+   "active": 2,
+   "medianPreMarketDays": 14,
+   "preMarketShare": 80.0
+  },
+  {
+   "agent": "Lisbeth Bitar",
+   "launches": 5,
+   "exclusive": 2,
+   "earlyAccess": 1,
+   "comingSoon": 1,
+   "preMarketNow": 0,
+   "active": 0,
+   "medianPreMarketDays": 6,
+   "preMarketShare": 60.0
+  },
+  {
+   "agent": "Peter Lim",
+   "launches": 4,
+   "exclusive": 3,
+   "earlyAccess": 2,
+   "comingSoon": 2,
+   "preMarketNow": 0,
+   "active": 0,
+   "medianPreMarketDays": 17,
+   "preMarketShare": 100.0
+  },
+  {
+   "agent": "Brian Layne",
+   "launches": 4,
+   "exclusive": 1,
+   "earlyAccess": 2,
+   "comingSoon": 1,
+   "preMarketNow": 0,
+   "active": 0,
+   "medianPreMarketDays": 6,
+   "preMarketShare": 75.0
+  },
+  {
+   "agent": "Marianna Smith",
+   "launches": 3,
+   "exclusive": 3,
+   "earlyAccess": 2,
+   "comingSoon": 2,
+   "preMarketNow": 0,
+   "active": 0,
+   "medianPreMarketDays": 30,
+   "preMarketShare": 100.0
+  },
+  {
+   "agent": "Craig Shapiro",
+   "launches": 3,
+   "exclusive": 3,
+   "earlyAccess": 1,
+   "comingSoon": 0,
+   "preMarketNow": 0,
+   "active": 2,
+   "medianPreMarketDays": 7,
+   "preMarketShare": 100.0
+  },
+  {
+   "agent": "Melanie Gonzalez",
+   "launches": 3,
+   "exclusive": 2,
+   "earlyAccess": 1,
+   "comingSoon": 0,
+   "preMarketNow": 0,
+   "active": 1,
+   "medianPreMarketDays": 14,
+   "preMarketShare": 100.0
+  },
+  {
+   "agent": "Reza Marashi",
+   "launches": 3,
+   "exclusive": 3,
+   "earlyAccess": 0,
+   "comingSoon": 0,
+   "preMarketNow": 0,
+   "active": 1,
+   "medianPreMarketDays": 1,
+   "preMarketShare": 100.0
+  },
+  {
+   "agent": "Abdiel Hernandez",
+   "launches": 2,
+   "exclusive": 1,
+   "earlyAccess": 0,
+   "comingSoon": 0,
+   "preMarketNow": 0,
+   "active": 2,
+   "medianPreMarketDays": 18,
+   "preMarketShare": 50.0
+  },
+  {
+   "agent": "Ruben Martinez",
+   "launches": 2,
+   "exclusive": 2,
+   "earlyAccess": 0,
+   "comingSoon": 0,
+   "preMarketNow": 0,
+   "active": 0,
+   "medianPreMarketDays": 16,
+   "preMarketShare": 100.0
+  },
+  {
+   "agent": "Geoff Luna",
+   "launches": 2,
+   "exclusive": 2,
+   "earlyAccess": 0,
+   "comingSoon": 0,
+   "preMarketNow": 0,
+   "active": 0,
+   "medianPreMarketDays": 44,
+   "preMarketShare": 100.0
+  },
+  {
+   "agent": "Jeff Warren",
+   "launches": 2,
+   "exclusive": 1,
+   "earlyAccess": 0,
+   "comingSoon": 0,
+   "preMarketNow": 0,
+   "active": 0,
+   "medianPreMarketDays": 4,
+   "preMarketShare": 50.0
+  },
+  {
+   "agent": "Tonya Williams",
+   "launches": 1,
+   "exclusive": 0,
+   "earlyAccess": 0,
+   "comingSoon": 1,
+   "preMarketNow": 0,
+   "active": 1,
+   "medianPreMarketDays": 13,
+   "preMarketShare": 100.0
+  },
+  {
+   "agent": "Anabella Ertel",
+   "launches": 1,
+   "exclusive": 0,
+   "earlyAccess": 0,
+   "comingSoon": 1,
+   "preMarketNow": 0,
+   "active": 0,
+   "medianPreMarketDays": 0,
+   "preMarketShare": 100.0
+  },
+  {
+   "agent": "Rob Sterling",
+   "launches": 1,
+   "exclusive": 0,
+   "earlyAccess": 0,
+   "comingSoon": 0,
+   "preMarketNow": 0,
+   "active": 0,
+   "medianPreMarketDays": null,
+   "preMarketShare": 0.0
+  },
+  {
+   "agent": "Sheila Terrell",
+   "launches": 1,
+   "exclusive": 1,
+   "earlyAccess": 0,
+   "comingSoon": 0,
+   "preMarketNow": 0,
+   "active": 0,
+   "medianPreMarketDays": 7,
+   "preMarketShare": 100.0
+  },
+  {
+   "agent": "Ana Lanuza",
+   "launches": 1,
+   "exclusive": 0,
+   "earlyAccess": 1,
+   "comingSoon": 0,
+   "preMarketNow": 0,
+   "active": 0,
+   "medianPreMarketDays": 4,
+   "preMarketShare": 100.0
+  },
+  {
+   "agent": "Sam Xavier",
+   "launches": 1,
+   "exclusive": 1,
+   "earlyAccess": 0,
+   "comingSoon": 0,
+   "preMarketNow": 0,
+   "active": 0,
+   "medianPreMarketDays": 7,
+   "preMarketShare": 100.0
+  },
+  {
+   "agent": "Mina Ma",
+   "launches": 1,
+   "exclusive": 1,
+   "earlyAccess": 0,
+   "comingSoon": 0,
+   "preMarketNow": 0,
+   "active": 0,
+   "medianPreMarketDays": 6,
+   "preMarketShare": 100.0
+  },
+  {
+   "agent": "Jasmine Esparza",
+   "launches": 1,
+   "exclusive": 1,
+   "earlyAccess": 0,
+   "comingSoon": 0,
+   "preMarketNow": 0,
+   "active": 0,
+   "medianPreMarketDays": 5,
+   "preMarketShare": 100.0
+  }
+ ],
+ "byMonth": {
+  "2026-01": {
+   "launches": 20,
+   "exclusive": 12,
+   "earlyAccess": 0,
+   "comingSoon": 2
+  },
+  "2026-02": {
+   "launches": 16,
+   "exclusive": 11,
+   "earlyAccess": 1,
+   "comingSoon": 3
+  },
+  "2026-03": {
+   "launches": 22,
+   "exclusive": 11,
+   "earlyAccess": 1,
+   "comingSoon": 3
+  },
+  "2026-04": {
+   "launches": 22,
+   "exclusive": 13,
+   "earlyAccess": 0,
+   "comingSoon": 3
+  },
+  "2026-05": {
+   "launches": 11,
+   "exclusive": 6,
+   "earlyAccess": 1,
+   "comingSoon": 2
+  },
+  "2026-06": {
+   "launches": 24,
+   "exclusive": 15,
+   "earlyAccess": 4,
+   "comingSoon": 1
+  },
+  "2026-07": {
+   "launches": 19,
+   "exclusive": 9,
+   "earlyAccess": 4,
+   "comingSoon": 4
+  },
+  "2026-08": {
+   "launches": 25,
+   "exclusive": 16,
+   "earlyAccess": 3,
+   "comingSoon": 5
+  },
+  "2026-09": {
+   "launches": 20,
+   "exclusive": 9,
+   "earlyAccess": 5,
+   "comingSoon": 6
+  },
+  "2026-10": {
+   "launches": 17,
+   "exclusive": 5,
+   "earlyAccess": 5,
+   "comingSoon": 9
+  },
+  "2026-11": {
+   "launches": 15,
+   "exclusive": 5,
+   "earlyAccess": 5,
+   "comingSoon": 6
+  },
+  "2026-12": {
+   "launches": 2,
+   "exclusive": 0,
+   "earlyAccess": 1,
+   "comingSoon": 0
+  }
+ },
+ "activeMatched": 41,
+ "activeListings": 53,
+ "activeWithoutLaunchRow": [
+  "5418234",
+  "5414603",
+  "4232541",
+  "5093744",
+  "5098947",
+  "5482154",
+  "5443366",
+  "5481564",
+  "5443396",
+  "5415498",
+  "5403375",
+  "5315530"
+ ]
+}

@@ -1,0 +1,517 @@
+[
+ {
+  "collection": "listings",
+  "doc_id": "4232541",
+  "file": "listings/4232541.json"
+ },
+ {
+  "collection": "listings",
+  "doc_id": "5093744",
+  "file": "listings/5093744.json"
+ },
+ {
+  "collection": "photos",
+  "doc_id": "5093744",
+  "file": "photos/5093744.json"
+ },
+ {
+  "collection": "listings",
+  "doc_id": "5269516",
+  "file": "listings/5269516.json"
+ },
+ {
+  "collection": "listings",
+  "doc_id": "5290103",
+  "file": "listings/5290103.json"
+ },
+ {
+  "collection": "photos",
+  "doc_id": "5290103",
+  "file": "photos/5290103.json"
+ },
+ {
+  "collection": "listings",
+  "doc_id": "5315530",
+  "file": "listings/5315530.json"
+ },
+ {
+  "collection": "listings",
+  "doc_id": "5266188",
+  "file": "listings/5266188.json"
+ },
+ {
+  "collection": "photos",
+  "doc_id": "5266188",
+  "file": "photos/5266188.json"
+ },
+ {
+  "collection": "listings",
+  "doc_id": "5348359",
+  "file": "listings/5348359.json"
+ },
+ {
+  "collection": "photos",
+  "doc_id": "5348359",
+  "file": "photos/5348359.json"
+ },
+ {
+  "collection": "listings",
+  "doc_id": "5304145",
+  "file": "listings/5304145.json"
+ },
+ {
+  "collection": "photos",
+  "doc_id": "5304145",
+  "file": "photos/5304145.json"
+ },
+ {
+  "collection": "listings",
+  "doc_id": "5098947",
+  "file": "listings/5098947.json"
+ },
+ {
+  "collection": "photos",
+  "doc_id": "5098947",
+  "file": "photos/5098947.json"
+ },
+ {
+  "collection": "listings",
+  "doc_id": "5100877",
+  "file": "listings/5100877.json"
+ },
+ {
+  "collection": "photos",
+  "doc_id": "5100877",
+  "file": "photos/5100877.json"
+ },
+ {
+  "collection": "listings",
+  "doc_id": "5329856",
+  "file": "listings/5329856.json"
+ },
+ {
+  "collection": "photos",
+  "doc_id": "5329856",
+  "file": "photos/5329856.json"
+ },
+ {
+  "collection": "listings",
+  "doc_id": "5297755",
+  "file": "listings/5297755.json"
+ },
+ {
+  "collection": "photos",
+  "doc_id": "5297755",
+  "file": "photos/5297755.json"
+ },
+ {
+  "collection": "listings",
+  "doc_id": "5365984",
+  "file": "listings/5365984.json"
+ },
+ {
+  "collection": "photos",
+  "doc_id": "5365984",
+  "file": "photos/5365984.json"
+ },
+ {
+  "collection": "listings",
+  "doc_id": "5354306",
+  "file": "listings/5354306.json"
+ },
+ {
+  "collection": "photos",
+  "doc_id": "5354306",
+  "file": "photos/5354306.json"
+ },
+ {
+  "collection": "listings",
+  "doc_id": "5394217",
+  "file": "listings/5394217.json"
+ },
+ {
+  "collection": "photos",
+  "doc_id": "5394217",
+  "file": "photos/5394217.json"
+ },
+ {
+  "collection": "listings",
+  "doc_id": "5360703",
+  "file": "listings/5360703.json"
+ },
+ {
+  "collection": "photos",
+  "doc_id": "5360703",
+  "file": "photos/5360703.json"
+ },
+ {
+  "collection": "listings",
+  "doc_id": "5407844",
+  "file": "listings/5407844.json"
+ },
+ {
+  "collection": "photos",
+  "doc_id": "5407844",
+  "file": "photos/5407844.json"
+ },
+ {
+  "collection": "listings",
+  "doc_id": "5406374",
+  "file": "listings/5406374.json"
+ },
+ {
+  "collection": "photos",
+  "doc_id": "5406374",
+  "file": "photos/5406374.json"
+ },
+ {
+  "collection": "listings",
+  "doc_id": "5322972",
+  "file": "listings/5322972.json"
+ },
+ {
+  "collection": "photos",
+  "doc_id": "5322972",
+  "file": "photos/5322972.json"
+ },
+ {
+  "collection": "listings",
+  "doc_id": "5408733",
+  "file": "listings/5408733.json"
+ },
+ {
+  "collection": "listings",
+  "doc_id": "5395529",
+  "file": "listings/5395529.json"
+ },
+ {
+  "collection": "photos",
+  "doc_id": "5395529",
+  "file": "photos/5395529.json"
+ },
+ {
+  "collection": "listings",
+  "doc_id": "5383120",
+  "file": "listings/5383120.json"
+ },
+ {
+  "collection": "photos",
+  "doc_id": "5383120",
+  "file": "photos/5383120.json"
+ },
+ {
+  "collection": "listings",
+  "doc_id": "5414603",
+  "file": "listings/5414603.json"
+ },
+ {
+  "collection": "photos",
+  "doc_id": "5414603",
+  "file": "photos/5414603.json"
+ },
+ {
+  "collection": "listings",
+  "doc_id": "5321901",
+  "file": "listings/5321901.json"
+ },
+ {
+  "collection": "photos",
+  "doc_id": "5321901",
+  "file": "photos/5321901.json"
+ },
+ {
+  "collection": "listings",
+  "doc_id": "5418234",
+  "file": "listings/5418234.json"
+ },
+ {
+  "collection": "photos",
+  "doc_id": "5418234",
+  "file": "photos/5418234.json"
+ },
+ {
+  "collection": "listings",
+  "doc_id": "5415498",
+  "file": "listings/5415498.json"
+ },
+ {
+  "collection": "photos",
+  "doc_id": "5415498",
+  "file": "photos/5415498.json"
+ },
+ {
+  "collection": "listings",
+  "doc_id": "5423203",
+  "file": "listings/5423203.json"
+ },
+ {
+  "collection": "photos",
+  "doc_id": "5423203",
+  "file": "photos/5423203.json"
+ },
+ {
+  "collection": "listings",
+  "doc_id": "5392661",
+  "file": "listings/5392661.json"
+ },
+ {
+  "collection": "photos",
+  "doc_id": "5392661",
+  "file": "photos/5392661.json"
+ },
+ {
+  "collection": "listings",
+  "doc_id": "5419122",
+  "file": "listings/5419122.json"
+ },
+ {
+  "collection": "photos",
+  "doc_id": "5419122",
+  "file": "photos/5419122.json"
+ },
+ {
+  "collection": "listings",
+  "doc_id": "5418366",
+  "file": "listings/5418366.json"
+ },
+ {
+  "collection": "listings",
+  "doc_id": "5418361",
+  "file": "listings/5418361.json"
+ },
+ {
+  "collection": "listings",
+  "doc_id": "5403375",
+  "file": "listings/5403375.json"
+ },
+ {
+  "collection": "photos",
+  "doc_id": "5403375",
+  "file": "photos/5403375.json"
+ },
+ {
+  "collection": "listings",
+  "doc_id": "5443366",
+  "file": "listings/5443366.json"
+ },
+ {
+  "collection": "photos",
+  "doc_id": "5443366",
+  "file": "photos/5443366.json"
+ },
+ {
+  "collection": "listings",
+  "doc_id": "5443396",
+  "file": "listings/5443396.json"
+ },
+ {
+  "collection": "photos",
+  "doc_id": "5443396",
+  "file": "photos/5443396.json"
+ },
+ {
+  "collection": "listings",
+  "doc_id": "5197630",
+  "file": "listings/5197630.json"
+ },
+ {
+  "collection": "photos",
+  "doc_id": "5197630",
+  "file": "photos/5197630.json"
+ },
+ {
+  "collection": "listings",
+  "doc_id": "5446583",
+  "file": "listings/5446583.json"
+ },
+ {
+  "collection": "photos",
+  "doc_id": "5446583",
+  "file": "photos/5446583.json"
+ },
+ {
+  "collection": "listings",
+  "doc_id": "5381904",
+  "file": "listings/5381904.json"
+ },
+ {
+  "collection": "photos",
+  "doc_id": "5381904",
+  "file": "photos/5381904.json"
+ },
+ {
+  "collection": "listings",
+  "doc_id": "4931044",
+  "file": "listings/4931044.json"
+ },
+ {
+  "collection": "photos",
+  "doc_id": "4931044",
+  "file": "photos/4931044.json"
+ },
+ {
+  "collection": "listings",
+  "doc_id": "5435422",
+  "file": "listings/5435422.json"
+ },
+ {
+  "collection": "photos",
+  "doc_id": "5435422",
+  "file": "photos/5435422.json"
+ },
+ {
+  "collection": "listings",
+  "doc_id": "5121270",
+  "file": "listings/5121270.json"
+ },
+ {
+  "collection": "photos",
+  "doc_id": "5121270",
+  "file": "photos/5121270.json"
+ },
+ {
+  "collection": "listings",
+  "doc_id": "5406707",
+  "file": "listings/5406707.json"
+ },
+ {
+  "collection": "photos",
+  "doc_id": "5406707",
+  "file": "photos/5406707.json"
+ },
+ {
+  "collection": "listings",
+  "doc_id": "5455708",
+  "file": "listings/5455708.json"
+ },
+ {
+  "collection": "photos",
+  "doc_id": "5455708",
+  "file": "photos/5455708.json"
+ },
+ {
+  "collection": "listings",
+  "doc_id": "5482154",
+  "file": "listings/5482154.json"
+ },
+ {
+  "collection": "photos",
+  "doc_id": "5482154",
+  "file": "photos/5482154.json"
+ },
+ {
+  "collection": "listings",
+  "doc_id": "5481564",
+  "file": "listings/5481564.json"
+ },
+ {
+  "collection": "photos",
+  "doc_id": "5481564",
+  "file": "photos/5481564.json"
+ },
+ {
+  "collection": "listings",
+  "doc_id": "5466881",
+  "file": "listings/5466881.json"
+ },
+ {
+  "collection": "photos",
+  "doc_id": "5466881",
+  "file": "photos/5466881.json"
+ },
+ {
+  "collection": "listings",
+  "doc_id": "5462618",
+  "file": "listings/5462618.json"
+ },
+ {
+  "collection": "photos",
+  "doc_id": "5462618",
+  "file": "photos/5462618.json"
+ },
+ {
+  "collection": "listings",
+  "doc_id": "4743967",
+  "file": "listings/4743967.json"
+ },
+ {
+  "collection": "photos",
+  "doc_id": "4743967",
+  "file": "photos/4743967.json"
+ },
+ {
+  "collection": "listings",
+  "doc_id": "5427116",
+  "file": "listings/5427116.json"
+ },
+ {
+  "collection": "photos",
+  "doc_id": "5427116",
+  "file": "photos/5427116.json"
+ },
+ {
+  "collection": "listings",
+  "doc_id": "5479198",
+  "file": "listings/5479198.json"
+ },
+ {
+  "collection": "photos",
+  "doc_id": "5479198",
+  "file": "photos/5479198.json"
+ },
+ {
+  "collection": "listings",
+  "doc_id": "5483400",
+  "file": "listings/5483400.json"
+ },
+ {
+  "collection": "photos",
+  "doc_id": "5483400",
+  "file": "photos/5483400.json"
+ },
+ {
+  "collection": "listings",
+  "doc_id": "5454768",
+  "file": "listings/5454768.json"
+ },
+ {
+  "collection": "photos",
+  "doc_id": "5454768",
+  "file": "photos/5454768.json"
+ },
+ {
+  "collection": "listings",
+  "doc_id": "5462260",
+  "file": "listings/5462260.json"
+ },
+ {
+  "collection": "photos",
+  "doc_id": "5462260",
+  "file": "photos/5462260.json"
+ },
+ {
+  "collection": "listings",
+  "doc_id": "5499324",
+  "file": "listings/5499324.json"
+ },
+ {
+  "collection": "weeks",
+  "doc_id": "2026-12-05",
+  "file": "week.json"
+ },
+ {
+  "collection": "meta",
+  "doc_id": "current",
+  "file": "meta.json"
+ },
+ {
+  "collection": "playbook",
+  "doc_id": "current",
+  "file": "playbook.json"
+ },
+ {
+  "collection": "market",
+  "doc_id": "current",
+  "file": "market.json"
+ }
+]
