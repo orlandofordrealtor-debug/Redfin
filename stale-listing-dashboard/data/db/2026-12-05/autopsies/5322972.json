@@ -1,0 +1,478 @@
+{
+"dealId": "5322972",
+"asOf": "2026-12-05",
+"address": "1240 Franklin St # 5",
+"city": "Santa Monica",
+"zip": "90404",
+"agent": "Gregory Eubanks",
+"tier": "extreme",
+"depth": "full",
+"status": "Active Listing",
+"dealUrl": "https://www.redfin.com/tools/new/deals/sell/5322972",
+"redfinUrl": "https://www.redfin.com/CA/Santa-Monica/1240-Franklin-St-90404/unit-5/home/6762943",
+"subject": {
+"price": 749800,
+"originalPrice": 775000,
+"totalReductionPct": -3.3,
+"reductions": [
+{
+"between": [
+"2026-10-26",
+"2026-11-22"
+],
+"from": 775000,
+"to": 749800,
+"pct": -3.3
+}
+],
+"lastReductionDate": "2026-11-17",
+"dom": 103,
+"listDate": "2026-08-25",
+"expirationDate": "2027-02-14",
+"daysToExpiration": 71,
+"beds": 1,
+"baths": 1.0,
+"sqft": 959,
+"ppsf": 782,
+"yearBuilt": 1965,
+"lot": 8132,
+"type": "Townhouse",
+"estimate": 732538,
+"predictedClose": 725000,
+"suggestedPrice": 775000,
+"hot": false,
+"photoCount": 25,
+"remarksLength": 699,
+"remarks": "Discover an exceptional opportunity in the heart of Santa Monica with this spacious top-floor 1-bedroom, 1-bath condo offering an impressive 959 square feet of comfortable living space. Set within an intimate 7-unit building, this residence also features remarkably low HOA dues of just $387 per month. Step inside to a bright and inviting interior featuring laminate flooring and a generous living room anchored by a decorative fireplace. A spacious walk-in coat closet provides excellent storage, while the adjoining enclosed balcony with expansive windows and track lighting creates a versatile bo",
+"listedBy": ""
+},
+"gaps": [
+"Showing count is not on file. Agent to enter showings since list date and last 30 days.",
+"Redfin page views and saves are not available to the pipeline. Agent to pull them from the listing's Owner Dashboard.",
+"No buyer-agent or consumer feedback logged."
+],
+"traffic": {
+"openHouses6mo": 12,
+"openHouseSignIns": 0,
+"openHouseCost": 0,
+"lastOpenHouse": "11/29/2026",
+"openHouseEvents": [
+{
+"date": "9/27/2026",
+"host": "Joanne Laipson",
+"role": "associate",
+"signIns": 0,
+"cost": null
+},
+{
+"date": "10/3/2026",
+"host": "Gregory Eubanks",
+"role": "listingAgent",
+"signIns": 0,
+"cost": null
+},
+{
+"date": "10/4/2026",
+"host": "Ryan Burnett",
+"role": "associate",
+"signIns": 0,
+"cost": null
+},
+{
+"date": "10/11/2026",
+"host": "Sam Mandloi",
+"role": "associate",
+"signIns": 0,
+"cost": null
+},
+{
+"date": "10/17/2026",
+"host": "Kelly Pinkham",
+"role": "associate",
+"signIns": 0,
+"cost": null
+},
+{
+"date": "11/8/2026",
+"host": "Kelly Pinkham",
+"role": "associate",
+"signIns": 0,
+"cost": null
+},
+{
+"date": "11/22/2026",
+"host": "Kelly Pinkham",
+"role": "associate",
+"signIns": 0,
+"cost": null
+},
+{
+"date": "11/29/2026",
+"host": "Gregory Eubanks",
+"role": "listingAgent",
+"signIns": 0,
+"cost": null
+}
+],
+"nextOpenHouseOnRedfin": false,
+"hotHome": false,
+"views": null,
+"saves": null,
+"showings": null,
+"showingsSource": null,
+"buyerFeedback": null,
+"sellerStance": null
+},
+"launch": {
+"stage": "live",
+"preMarketDays": 5,
+"usedExclusive": true,
+"usedEarlyAccess": false,
+"usedComingSoon": true,
+"dates": {
+"exclusiveStart": "2026-08-21",
+"earlyAccess": null,
+"mlsComingSoon": "2026-08-21",
+"redfinLaunch": "2026-08-22",
+"publicLaunch": "2026-08-26"
+}
+},
+"photos": {
+"onRedfin": 25,
+"reviewed": 7,
+"meanBrightness": 140,
+"darkShare": 0.08,
+"lowRes": 7,
+"leadWidth": 310
+},
+"area": {
+"miles": 2,
+"activeCount": 18,
+"activeMedianDom": 54,
+"activeMedianPpsf": 814,
+"activeMedianPrice": 1497500,
+"newLast14": 2,
+"activeOver60": 5,
+"sold90Count": 10,
+"soldMedianPpsf": 832,
+"soldMedianPrice": 1510000,
+"soldMedianDom": null,
+"monthsOfSupply": 5.4,
+"domVsArea": 1.9,
+"ppsfVsActivePct": -3.9,
+"ppsfVsSoldPct": -6.0,
+"fetchErrors": []
+},
+"competition": {
+"direct": [
+{
+"address": "1834 11th St #2",
+"city": "Santa Monica",
+"zip": "90404",
+"price": 849000,
+"sqft": 1356,
+"ppsf": 626,
+"beds": 2.0,
+"baths": 2.5,
+"yearBuilt": 1980,
+"dom": 6,
+"hoa": 300.0,
+"propertyType": "Townhouse",
+"mlsStatus": "Active",
+"soldDate": null,
+"url": "https://www.redfin.com/CA/Santa-Monica/1834-11th-St-90404/unit-2/home/6774550",
+"mls": "PV26253181",
+"lat": 34.0151648,
+"lng": -118.4813848,
+"distance": 1.78,
+"isRedfin": false,
+"openHouse": false
+}
+],
+"substitutes": [
+{
+"address": "1224 Euclid St #105",
+"city": "Santa Monica",
+"zip": "90404",
+"price": 799975,
+"sqft": 1070,
+"ppsf": 748,
+"beds": 2.0,
+"baths": 2.0,
+"yearBuilt": 1973,
+"dom": 5,
+"hoa": 457.0,
+"propertyType": "Condo/Co-op",
+"mlsStatus": "Active",
+"soldDate": null,
+"url": "https://www.redfin.com/CA/Santa-Monica/1224-Euclid-St-90404/unit-105/home/6773769",
+"mls": "26111238",
+"lat": 34.0253513,
+"lng": -118.4893117,
+"distance": 1.43,
+"isRedfin": false,
+"openHouse": false
+},
+{
+"address": "1101 Lincoln Blvd #6",
+"city": "Santa Monica",
+"zip": "90403",
+"price": 749000,
+"sqft": 1044,
+"ppsf": 717,
+"beds": 2.0,
+"baths": 2.0,
+"yearBuilt": 1964,
+"dom": 6,
+"hoa": 720.0,
+"propertyType": "Condo/Co-op",
+"mlsStatus": "Active",
+"soldDate": null,
+"url": "https://www.redfin.com/CA/Santa-Monica/1101-Lincoln-Blvd-90403/unit-6/home/6773613",
+"mls": "26639005",
+"lat": 34.0235263,
+"lng": -118.4957602,
+"distance": 1.79,
+"isRedfin": false,
+"openHouse": false
+},
+{
+"address": "2121 Beloit Ave #110",
+"city": "Los Angeles",
+"zip": "90025",
+"price": 768000,
+"sqft": 1008,
+"ppsf": 762,
+"beds": 2.0,
+"baths": 2.0,
+"yearBuilt": 1985,
+"dom": 6,
+"hoa": 522.0,
+"propertyType": "Condo/Co-op",
+"mlsStatus": "Active",
+"soldDate": null,
+"url": "https://www.redfin.com/CA/Los-Angeles/2121-Beloit-Ave-90025/unit-110/home/8124690",
+"mls": "AR26217435",
+"lat": 34.0394885,
+"lng": -118.4413445,
+"distance": 1.7,
+"isRedfin": false,
+"openHouse": false
+},
+{
+"address": "11970 Montana Ave #308",
+"city": "Los Angeles",
+"zip": "90049",
+"price": 699900,
+"sqft": 1098,
+"ppsf": 637,
+"beds": 1.0,
+"baths": 1.0,
+"yearBuilt": 1964,
+"dom": 8,
+"hoa": 875.0,
+"propertyType": "Condo/Co-op",
+"mlsStatus": "Active",
+"soldDate": null,
+"url": "https://www.redfin.com/CA/Los-Angeles/11970-Montana-Ave-90049/unit-308/home/6761963",
+"mls": "26110369",
+"lat": 34.050718,
+"lng": -118.471682,
+"distance": 0.77,
+"isRedfin": false,
+"openHouse": false
+},
+{
+"address": "1233 Amherst Ave #106",
+"city": "Los Angeles",
+"zip": "90025",
+"price": 699900,
+"sqft": 1400,
+"ppsf": 500,
+"beds": 2.0,
+"baths": 2.0,
+"yearBuilt": 1969,
+"dom": 15,
+"hoa": 600.0,
+"propertyType": "Condo/Co-op",
+"mlsStatus": "Active",
+"soldDate": null,
+"url": "https://www.redfin.com/CA/Los-Angeles/1233-Amherst-Ave-90025/unit-106/home/6758754",
+"mls": "SR26249155",
+"lat": 34.0424731,
+"lng": -118.467831,
+"distance": 0.28,
+"isRedfin": false,
+"openHouse": false
+},
+{
+"address": "1239 9th St #6",
+"city": "Santa Monica",
+"zip": "90401",
+"price": 685000,
+"sqft": 600,
+"ppsf": 1142,
+"beds": 1.0,
+"baths": 1.0,
+"yearBuilt": 1987,
+"dom": 19,
+"hoa": 200.0,
+"propertyType": "Condo/Co-op",
+"mlsStatus": "Active",
+"soldDate": null,
+"url": "https://www.redfin.com/CA/Santa-Monica/1239-9th-St-90401/unit-6/home/6773903",
+"mls": "26108233",
+"lat": 34.0223313,
+"lng": -118.4923243,
+"distance": 1.7,
+"isRedfin": false,
+"openHouse": false
+},
+{
+"address": "3401 S Bentley Ave #106",
+"city": "Los Angeles",
+"zip": "90034",
+"price": 799900,
+"sqft": 1130,
+"ppsf": 708,
+"beds": 2.0,
+"baths": 2.0,
+"yearBuilt": 2005,
+"dom": 19,
+"hoa": 726.0,
+"propertyType": "Condo/Co-op",
+"mlsStatus": "Active",
+"soldDate": null,
+"url": "https://www.redfin.com/CA/Los-Angeles/3401-S-Bentley-Ave-90034/unit-106/home/8149546",
+"mls": "GD26239592",
+"lat": 34.021632,
+"lng": -118.4224227,
+"distance": 3.05,
+"isRedfin": false,
+"openHouse": false
+},
+{
+"address": "10982 Roebling Ave #309",
+"city": "Los Angeles",
+"zip": "90024",
+"price": 779000,
+"sqft": 962,
+"ppsf": 810,
+"beds": 2.0,
+"baths": 2.0,
+"yearBuilt": 1973,
+"dom": 20,
+"hoa": 627.0,
+"propertyType": "Condo/Co-op",
+"mlsStatus": "Active",
+"soldDate": null,
+"url": "https://www.redfin.com/CA/Los-Angeles/10982-Roebling-Ave-90024/unit-309/home/8102245",
+"mls": "26109196",
+"lat": 34.064514,
+"lng": -118.44905,
+"distance": 2.14,
+"isRedfin": false,
+"openHouse": false
+}
+],
+"recentSolds": [],
+"directCount": 1,
+"cheaperThanSubject": 0,
+"newerThanSubject": 1,
+"redfinListed": 0,
+"withOpenHouse": 0,
+"subjectRankByPpsf": 1,
+"soldAbsorption90": 0
+},
+"pricing": {
+"paths": [
+{
+"name": "Comp-supported",
+"price": 798000,
+"basis": "Sold median $832/sf within 2 miles, last 90 days, times 959 sf",
+"changePct": 6.4
+},
+{
+"name": "Re-rank",
+"price": 841000,
+"basis": "Just under the cheapest direct competitor ($849,000) so the home is the value pick of its set",
+"changePct": 12.2
+},
+{
+"name": "Estimate",
+"price": 733000,
+"basis": "Redfin Estimate or predicted close on the sheet",
+"changePct": -2.2
+}
+]
+},
+"market": {
+"rate30": 7.21,
+"rateAsOf": "week of Dec 3, 2026",
+"rate30YearAgo": 6.19,
+"paymentAt20Down": 4076,
+"paymentYearAgo": 3670,
+"buyingPowerLostPct": 10.0
+},
+"costOfWaiting": {
+"driftPctPerMonth": -0.4,
+"per30Days": 5998,
+"basis": "Market drift from the market document plus roughly 0.4% of price per month in carrying cost (mortgage, tax, insurance, HOA, upkeep)."
+},
+"narrative": {
+"headline": "A top-floor 1-bed with no competition and twelve empty opens",
+"primaryIssue": "presentation",
+"verdict": "A 959 square foot top-floor 1-bed in a seven-unit Santa Monica building with $387 HOA, at $782 per square foot against a sold median of $832. There is no other 1-bed in its band within two miles; buyers at $750,000 are choosing 2-beds in West LA at $699,900 to $799,975. Twelve open houses, zero sign-ins, one 3% cut. The lead photo is a vertical frame of a stone path under trees with no building visible; interiors are occupied with a piano, guitar and bookshelves.",
+"photoRead": "Vertical phone-style lead of a stone path and stairs under trees; occupied living room with a piano, blue sofa, guitar and bookshelves; brown dining furniture. Light is good and floors are hardwood, but the lead is a non-starter and the first eight show no kitchen or bedroom.",
+"whyStuck": [
+"Twelve opens, zero sign-ins; traffic is not arriving.",
+"Lead photo shows no home; the first impression is a path.",
+"Competes against 2-beds at the same price in West LA.",
+"One 3% reduction in 103 days; expires February 14."
+],
+"challenge": [
+"Who pays $750,000 for a 1-bed in Santa Monica: a single professional, a downsizer, a pied-a-terre buyer? Where is that person and what do they care about (low HOA, walkability, quiet building)?",
+"Would you click this listing from the lead photo?",
+"What have twelve opens taught us? If nothing was logged, how do we change that this weekend?"
+],
+"moves": [
+{
+"lever": "Presentation reset",
+"move": "Reshoot: bright living room lead, kitchen, bedroom, bath, building exterior from the street; declutter the piano corner and shelves.",
+"why": "The current set hides the home behind a path photo.",
+"priority": 1
+},
+{
+"lever": "Positioning",
+"move": "Rewrite the first line around 959 square feet, top floor, 7-unit building, $387 HOA, walk to Montana and Wilshire; target downsizers and first-time Santa Monica buyers.",
+"why": "The low HOA and size are rare in Santa Monica 1-beds and are buried.",
+"priority": 2
+},
+{
+"lever": "Price band and reduction size",
+"move": "$729,000 if the reshoot produces showings but no offers in 21 days; under the Redfin estimate ($732,538).",
+"why": "Second step, not first; price is already under the sold median.",
+"priority": 3
+},
+{
+"lever": "Open houses",
+"move": "Pause opens until the reshoot; then one promoted open with sign-in capture.",
+"why": "Twelve opens with no record.",
+"priority": 4
+}
+],
+"sellerSummary": "Your condo is priced below the area's sold average per square foot and has a rare combination for Santa Monica: nearly 960 square feet, top floor, a small building and a low HOA. Buyers are not seeing that: the first photo shows a path rather than the home, and twelve open houses have produced no recorded visitors. The plan is a new photo shoot and a rewritten listing that leads with the strengths, followed by a promoted open house. If that produces showings but no offers within three weeks, we would move to $729,000.",
+"askAgent": [
+"Showings and feedback.",
+"Open house visitor counts.",
+"Seller's willingness to declutter for a reshoot.",
+"Parking and storage details."
+],
+"orlandoNote": "Gregory: replace the lead photo today; it is the cheapest fix on your board.",
+"nextPrice": 749800,
+"photoReadDetail": "Lead is a vertical phone-style photo of a stone path and stairs under trees (no building visible). Interiors occupied: piano, blue sofa, bookshelves, guitar; dining room with brown furniture. Light is good and floors are hardwood, but the lead photo is a non-starter and the first 8 show no kitchen (except a glimpse) or bedroom. Reshoot the exterior/entry, lead with the brightest living room frame, declutter.",
+"author": "Claude, reviewed weekly",
+"voice": "Orlando Jimenez-Ford, Sales Manager"
+},
+"narrativeAt": "2026-12-05"
+}

@@ -1,0 +1,96 @@
+{
+"dealId": "5499324",
+"asOf": "2026-12-05",
+"address": "-",
+"city": "-",
+"zip": null,
+"agent": "Venus Martinez",
+"tier": "watch",
+"depth": "brief",
+"status": "Active Listing",
+"dealUrl": "https://www.redfin.com/tools/new/deals/sell/5499324",
+"redfinUrl": null,
+"subject": {
+"price": 0,
+"originalPrice": 0,
+"totalReductionPct": 0,
+"reductions": [],
+"lastReductionDate": null,
+"dom": 4,
+"listDate": "2026-12-02",
+"expirationDate": "2027-03-02",
+"daysToExpiration": 87,
+"beds": null,
+"baths": null,
+"sqft": null,
+"ppsf": null,
+"yearBuilt": null,
+"lot": null,
+"type": null,
+"estimate": null,
+"predictedClose": 1450000,
+"suggestedPrice": 1375000,
+"hot": false,
+"photoCount": null,
+"remarksLength": null,
+"remarks": "",
+"listedBy": null
+},
+"gaps": [
+"No open house on record in the last six months.",
+"Showing count is not on file. Agent to enter showings since list date and last 30 days.",
+"Redfin page views and saves are not available to the pipeline. Agent to pull them from the listing's Owner Dashboard.",
+"No buyer-agent or consumer feedback logged.",
+"No photos could be pulled from Redfin for review.",
+"Address could not be geocoded; no area or competition read."
+],
+"traffic": {
+"openHouses6mo": null,
+"openHouseSignIns": null,
+"openHouseCost": null,
+"lastOpenHouse": null,
+"openHouseEvents": [],
+"nextOpenHouseOnRedfin": false,
+"hotHome": false,
+"views": null,
+"saves": null,
+"showings": null,
+"showingsSource": null,
+"buyerFeedback": null,
+"sellerStance": null
+},
+"launch": {
+"stage": "live",
+"preMarketDays": 0,
+"usedExclusive": false,
+"usedEarlyAccess": false,
+"usedComingSoon": false,
+"dates": {
+"exclusiveStart": null,
+"earlyAccess": null,
+"mlsComingSoon": null,
+"redfinLaunch": "2026-12-02",
+"publicLaunch": "2026-12-02"
+}
+},
+"photos": {
+"onRedfin": null,
+"reviewed": 0
+},
+"area": null,
+"competition": null,
+"pricing": {
+"paths": []
+},
+"market": {
+"rate30": 7.21,
+"rateAsOf": "week of Dec 3, 2026"
+},
+"costOfWaiting": {
+"driftPctPerMonth": -0.4,
+"per30Days": null,
+"basis": "Market drift from the market document plus roughly 0.4% of price per month in carrying cost (mortgage, tax, insurance, HOA, upkeep)."
+},
+"narrative": null,
+"narrativeAt": null
+}

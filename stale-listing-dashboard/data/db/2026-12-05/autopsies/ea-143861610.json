@@ -1,0 +1,304 @@
+{
+"dealId": "ea-143861610",
+"propertyId": "143861610",
+"kind": "exclusive",
+"asOf": "2026-12-05",
+"address": "306 Fuente Dr",
+"city": "Guadalupe",
+"zip": "93434",
+"agent": null,
+"tier": "prelaunch",
+"depth": "prelaunch",
+"status": "exclusive",
+"redfinUrl": "https://www.redfin.com/xx/home/143861610",
+"subject": {
+"price": 680000.0,
+"beds": 3.0,
+"baths": 2.0,
+"sqft": 1641.0,
+"ppsf": 414,
+"type": "Single Family Residential",
+"firstSeen": "2026-10-15",
+"daysPrivate": 55,
+"description": "Redfin Exclusive: 306 Fuente Dr, Guadalupe, CA 93434. 3 beds / 2.0 baths, $680,000"
+},
+"gaps": [
+"55 days private without a launch; private time is counting against momentum even if the MLS clock has not started."
+],
+"traffic": null,
+"launch": {
+"stage": "exclusive",
+"firstSeen": "2026-10-15"
+},
+"photos": {
+"onRedfin": null,
+"reviewed": 0
+},
+"area": {
+"miles": 2,
+"activeCount": 5,
+"activeMedianDom": 96,
+"activeMedianPpsf": 385,
+"activeMedianPrice": 715000,
+"newLast14": 1,
+"activeOver60": 4,
+"sold90Count": 7,
+"soldMedianPpsf": 418,
+"soldMedianPrice": 450000,
+"soldMedianDom": null,
+"monthsOfSupply": 2.1,
+"domVsArea": null,
+"ppsfVsActivePct": 7.5,
+"ppsfVsSoldPct": -1.0,
+"fetchErrors": []
+},
+"competition": {
+"direct": [
+{
+"address": "4506 Esperanza",
+"city": "Guadalupe",
+"zip": "93434",
+"price": 729500,
+"sqft": 2015,
+"ppsf": 362,
+"beds": 4.0,
+"baths": 2.5,
+"yearBuilt": 2017,
+"dom": 6,
+"hoa": null,
+"propertyType": "Single Family Residential",
+"mlsStatus": "Active",
+"soldDate": null,
+"url": "https://www.redfin.com/CA/Guadalupe/4506-Esperanza-Dr-93434/home/144114525",
+"mls": "PI26237595",
+"lat": 34.9539372,
+"lng": -120.570223,
+"distance": 0.06,
+"isRedfin": false,
+"openHouse": false
+},
+{
+"address": "4437 La Joya",
+"city": "Guadalupe",
+"zip": "93434",
+"price": 624500,
+"sqft": 1198,
+"ppsf": 521,
+"beds": 3.0,
+"baths": 2.0,
+"yearBuilt": 2019,
+"dom": 136,
+"hoa": null,
+"propertyType": "Single Family Residential",
+"mlsStatus": "Active",
+"soldDate": null,
+"url": "https://www.redfin.com/CA/Guadalupe/4437-La-Joya-Dr-93434/home/169207739",
+"mls": "PI26146939",
+"lat": 34.955549,
+"lng": -120.5682001,
+"distance": 0.13,
+"isRedfin": false,
+"openHouse": false
+},
+{
+"address": "4406 Cedar",
+"city": "Guadalupe",
+"zip": "93434",
+"price": 609900,
+"sqft": 1015,
+"ppsf": 601,
+"beds": 3.0,
+"baths": 2.0,
+"yearBuilt": 1961,
+"dom": 85,
+"hoa": null,
+"propertyType": "Single Family Residential",
+"mlsStatus": "Active",
+"soldDate": null,
+"url": "https://www.redfin.com/CA/Guadalupe/4406-Cedar-St-93434/home/21545380",
+"mls": "PI26201131",
+"lat": 34.9600629,
+"lng": -120.5676221,
+"distance": 0.39,
+"isRedfin": false,
+"openHouse": false
+},
+{
+"address": "4365 Herado",
+"city": "Guadalupe",
+"zip": "93434",
+"price": 715000,
+"sqft": 1856,
+"ppsf": 385,
+"beds": 3.0,
+"baths": 2.5,
+"yearBuilt": 2022,
+"dom": 96,
+"hoa": null,
+"propertyType": "Single Family Residential",
+"mlsStatus": "Active",
+"soldDate": null,
+"url": "https://www.redfin.com/CA/Guadalupe/4365-Herado-Dr-93434/home/181250642",
+"mls": "PI26193312",
+"lat": 34.947425,
+"lng": -120.565319,
+"distance": 0.58,
+"isRedfin": false,
+"openHouse": false
+}
+],
+"substitutes": [],
+"recentSolds": [
+{
+"address": "155 Surf Bird Ct",
+"city": "Guadalupe",
+"zip": "93434",
+"price": 730000,
+"sqft": 2074,
+"ppsf": 352,
+"beds": 4.0,
+"baths": 3.0,
+"yearBuilt": 1991,
+"dom": null,
+"hoa": null,
+"propertyType": "Single Family Residential",
+"mlsStatus": "Sold",
+"soldDate": "2026-11-03",
+"url": "https://www.redfin.com/CA/Guadalupe/155-Surf-Bird-Ct-93434/home/21546021",
+"mls": "PI26205641",
+"lat": 34.9587817,
+"lng": -120.5820878,
+"distance": 0.72,
+"isRedfin": false,
+"openHouse": false
+},
+{
+"address": "5099 Pacific Dunes Cir",
+"city": "Guadalupe",
+"zip": "93434",
+"price": 684000,
+"sqft": 1661,
+"ppsf": 412,
+"beds": 4.0,
+"baths": 2.0,
+"yearBuilt": 2001,
+"dom": null,
+"hoa": null,
+"propertyType": "Single Family Residential",
+"mlsStatus": "Sold",
+"soldDate": "2026-10-09",
+"url": "https://www.redfin.com/CA/Guadalupe/5099-Pacific-Dunes-Cir-93434/home/21522773",
+"mls": "26001607",
+"lat": 34.9610314,
+"lng": -120.5836765,
+"distance": 0.87,
+"isRedfin": false,
+"openHouse": false
+},
+{
+"address": "156 Pelican Ln",
+"city": "Guadalupe",
+"zip": "93434",
+"price": 577000,
+"sqft": 1382,
+"ppsf": 418,
+"beds": 2.0,
+"baths": 2.0,
+"yearBuilt": 1997,
+"dom": null,
+"hoa": null,
+"propertyType": "Single Family Residential",
+"mlsStatus": "Sold",
+"soldDate": "2026-09-25",
+"url": "https://www.redfin.com/CA/Guadalupe/156-Pelican-Ln-93434/home/21546423",
+"mls": "26001712",
+"lat": 34.959174,
+"lng": -120.586446,
+"distance": 0.96,
+"isRedfin": false,
+"openHouse": false
+}
+],
+"directCount": 4,
+"cheaperThanSubject": 2,
+"newerThanSubject": 1,
+"redfinListed": 0,
+"withOpenHouse": 0,
+"subjectRankByPpsf": 3,
+"soldAbsorption90": 3
+},
+"pricing": {
+"paths": [
+{
+"name": "Comp-supported",
+"price": 686000,
+"basis": "Sold median $418/sf within 2 miles, last 90 days, times 1,641 sf",
+"changePct": 0.9
+},
+{
+"name": "Re-rank",
+"price": 604000,
+"basis": "Just under the cheapest direct competitor ($609,900) so the launch opens as the value pick",
+"changePct": -11.2
+},
+{
+"name": "Sold-set median",
+"price": 684000,
+"basis": "Median of 3 comparable closings within 2 miles in 90 days",
+"changePct": 0.6
+}
+]
+},
+"market": {
+"rate30": 7.21,
+"rateAsOf": "week of Dec 3, 2026",
+"paymentAt20Down": 3696
+},
+"costOfWaiting": null,
+"narrative": {
+"headline": "Priced with the market: the launch has to be flawless to stand out",
+"primaryIssue": "presentation",
+"verdict": "At $680,000 the exclusive is within 1% of what closed nearby, so it will rank on presentation and timing, not price. 4 homes in its price band are already active within two miles, median 96 days on market.",
+"photoRead": null,
+"whyStuck": [
+"Nearby actives sit a median 96 days; this is a slow pocket and launch pricing has to assume it.",
+"55 days private without a launch date; private time without a plan is just a delay."
+],
+"challenge": [
+"Who is the buyer for this home, in one sentence, and where are they looking today?",
+"If this launched tomorrow against the 4 homes already active in its band, why does a buyer tour ours first?",
+"What would make the seller agree to a price change now rather than after 30 days on the MLS?"
+],
+"moves": [
+{
+"lever": "presentation",
+"move": "Lead photo, twilight and floor plan ready before launch",
+"why": "When price is neutral, the first eight photos decide which home gets the tour.",
+"priority": 1
+},
+{
+"lever": "process",
+"move": "Set the MLS launch date this week or document why the seller is holding",
+"why": "Exclusives are a runway, not a parking lot.",
+"priority": 2
+},
+{
+"lever": "buyer match",
+"move": "Run the Ava buyer-match prompt against the team's active buyers before launch",
+"why": "A private showing to a matched buyer is the cheapest sale this home will ever have.",
+"priority": 2
+}
+],
+"sellerSummary": "Before 306 Fuente Dr, Guadalupe goes on the MLS, here is where it stands: 4 similar homes are already for sale within two miles, priced a median $715,000, and comparable homes closed at a median $418/sf in the last 90 days. Our launch price of $680,000 is 1% below that benchmark. The first two weeks on the MLS decide how the home is perceived, so the launch plan matters more than the private period.",
+"askAgent": [
+"Confirm the launch date and the seller's reason for staying private.",
+"Report any private-showing feedback already received.",
+"Name the three competing homes the seller has already seen online."
+],
+"orlandoNote": "Pre-launch read generated from Redfin map data and the exclusives sheet. No photos or agent feedback yet; treat it as the question list for the launch meeting.",
+"nextPrice": null,
+"author": "Claude, reviewed weekly",
+"voice": "Orlando Jimenez-Ford, Sales Manager"
+},
+"narrativeAt": "2026-12-05"
+}

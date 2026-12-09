@@ -1,0 +1,214 @@
+{
+"dealId": "ea-8151723",
+"propertyId": "8151723",
+"kind": "exclusive",
+"asOf": "2026-12-05",
+"address": "62 8th St Unit A",
+"city": "Hermosa Beach",
+"zip": "90254",
+"agent": null,
+"tier": "prelaunch",
+"depth": "prelaunch",
+"status": "exclusive",
+"redfinUrl": "https://www.redfin.com/xx/home/8151723",
+"subject": {
+"price": 3549000.0,
+"beds": 3.0,
+"baths": 4.0,
+"sqft": 2560.0,
+"ppsf": 1386,
+"type": "Condo/Co-op",
+"firstSeen": "2026-12-09",
+"daysPrivate": 0,
+"description": "Redfin Exclusive: 62 8th St Unit A, Hermosa Beach, CA 90254. 3 beds / 4.0 baths, $3,549,000"
+},
+"gaps": [],
+"traffic": null,
+"launch": {
+"stage": "exclusive",
+"firstSeen": "2026-12-09"
+},
+"photos": {
+"onRedfin": null,
+"reviewed": 0
+},
+"area": {
+"miles": 2,
+"activeCount": 39,
+"activeMedianDom": 69,
+"activeMedianPpsf": 984,
+"activeMedianPrice": 1149000,
+"newLast14": 6,
+"activeOver60": 21,
+"sold90Count": 31,
+"soldMedianPpsf": 780,
+"soldMedianPrice": 1165000,
+"soldMedianDom": null,
+"monthsOfSupply": 3.8,
+"domVsArea": null,
+"ppsfVsActivePct": 40.9,
+"ppsfVsSoldPct": 77.7,
+"fetchErrors": []
+},
+"competition": {
+"direct": [],
+"substitutes": [
+{
+"address": "136 28th St",
+"city": "Hermosa Beach",
+"zip": "90254",
+"price": 3199000,
+"sqft": 2043,
+"ppsf": 1566,
+"beds": 4.0,
+"baths": 4.0,
+"yearBuilt": 1920,
+"dom": 6,
+"hoa": null,
+"propertyType": "Multi-Family (2-4 Unit)",
+"mlsStatus": "Active",
+"soldDate": null,
+"url": "https://www.redfin.com/CA/Hermosa-Beach/136-28th-St-90254/home/6713385",
+"mls": "26110913",
+"lat": 33.8735739,
+"lng": -118.405103,
+"distance": 1.05,
+"isRedfin": false,
+"openHouse": false
+},
+{
+"address": "640 26th",
+"city": "Manhattan Beach",
+"zip": "90266",
+"price": 3699000,
+"sqft": 2604,
+"ppsf": 1421,
+"beds": 4.0,
+"baths": 2.5,
+"yearBuilt": 1947,
+"dom": 27,
+"hoa": null,
+"propertyType": "Single Family Residential",
+"mlsStatus": "Active",
+"soldDate": null,
+"url": "https://www.redfin.com/CA/Manhattan-Beach/640-26th-St-90266/home/6709346",
+"mls": "SB26242325",
+"lat": 33.8952496,
+"lng": -118.4082557,
+"distance": 2.54,
+"isRedfin": false,
+"openHouse": false
+},
+{
+"address": "600 29th",
+"city": "Manhattan Beach",
+"zip": "90266",
+"price": 3275000,
+"sqft": 2346,
+"ppsf": 1396,
+"beds": 3.0,
+"baths": 2.0,
+"yearBuilt": 1952,
+"dom": 50,
+"hoa": null,
+"propertyType": "Single Family Residential",
+"mlsStatus": "Active",
+"soldDate": null,
+"url": "https://www.redfin.com/CA/Manhattan-Beach/600-29th-St-90266/home/6709168",
+"mls": "SB26226948",
+"lat": 33.8967998,
+"lng": -118.4095615,
+"distance": 2.66,
+"isRedfin": false,
+"openHouse": false
+},
+{
+"address": "2905 Inglewood Ave",
+"city": "Redondo Beach",
+"zip": "90278",
+"price": 3900000,
+"sqft": 3052,
+"ppsf": 1278,
+"beds": 4.0,
+"baths": 3.0,
+"yearBuilt": 1990,
+"dom": 153,
+"hoa": null,
+"propertyType": "Single Family Residential",
+"mlsStatus": "Active",
+"soldDate": null,
+"url": "https://www.redfin.com/CA/Redondo-Beach/2905-Inglewood-Ave-90278/home/6681564",
+"mls": "SB26148899",
+"lat": 33.8822415,
+"lng": -118.3616769,
+"distance": 2.7,
+"isRedfin": false,
+"openHouse": false
+}
+],
+"recentSolds": [],
+"directCount": 0,
+"cheaperThanSubject": 0,
+"newerThanSubject": 0,
+"redfinListed": 0,
+"withOpenHouse": 0,
+"subjectRankByPpsf": null,
+"soldAbsorption90": 0
+},
+"pricing": {
+"paths": [
+{
+"name": "Comp-supported",
+"price": 1997000,
+"basis": "Sold median $780/sf within 2 miles, last 90 days, times 2,560 sf",
+"changePct": -43.7
+}
+]
+},
+"market": {
+"rate30": 7.21,
+"rateAsOf": "week of Dec 3, 2026",
+"paymentAt20Down": 19291
+},
+"costOfWaiting": null,
+"narrative": {
+"headline": "Priced 78% above what closed nearby",
+"primaryIssue": "price",
+"verdict": "At $3,549,000 the exclusive sits 78% above the sold median $/sf within two miles over the last 90 days. The private period will not fix that; the MLS launch will test it in the first 14 days. Either the home has a premium the comps do not show, or the launch price needs to move before the clock starts.",
+"photoRead": null,
+"whyStuck": [
+"0 of 0 direct competitors are already priced lower.",
+"Nearby actives sit a median 69 days; this is a slow pocket and launch pricing has to assume it."
+],
+"challenge": [
+"Who is the buyer for this home, in one sentence, and where are they looking today?",
+"If this launched tomorrow against the 0 homes already active in its band, why does a buyer tour ours first?",
+"What would make the seller agree to a price change now rather than after 30 days on the MLS?"
+],
+"moves": [
+{
+"lever": "price",
+"move": "Reset the launch price before the MLS clock starts",
+"why": "A reduction after launch costs momentum; a lower launch price costs nothing but the conversation.",
+"priority": 1
+},
+{
+"lever": "buyer match",
+"move": "Run the Ava buyer-match prompt against the team's active buyers before launch",
+"why": "A private showing to a matched buyer is the cheapest sale this home will ever have.",
+"priority": 2
+}
+],
+"sellerSummary": "Before 62 8th St Unit A, Hermosa Beach goes on the MLS, here is where it stands: 0 similar homes are already for sale within two miles, priced a median $1,149,000, and comparable homes closed at a median $780/sf in the last 90 days. Our launch price of $3,549,000 is 78% above that benchmark. The first two weeks on the MLS decide how the home is perceived, so the launch plan matters more than the private period.",
+"askAgent": [
+"Confirm the launch date and the seller's reason for staying private.",
+"Report any private-showing feedback already received.",
+"Name the three competing homes the seller has already seen online."
+],
+"orlandoNote": "Pre-launch read generated from Redfin map data and the exclusives sheet. No photos or agent feedback yet; treat it as the question list for the launch meeting.",
+"nextPrice": 1997000,
+"author": "Claude, reviewed weekly",
+"voice": "Orlando Jimenez-Ford, Sales Manager"
+},
+"narrativeAt": "2026-12-05"
+}

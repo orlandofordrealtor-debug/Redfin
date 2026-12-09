@@ -1,0 +1,2598 @@
+{
+"4232541": {
+"headline": "Placeholder record, not a listing",
+"primaryIssue": "data",
+"verdict": "This row has no address, no price and an expiration date in 2024. It is a dead deal record carried on the report for 987 days, not a home we are marketing. It inflates the team's stale count every week.",
+"photoRead": "No property to review.",
+"whyStuck": [
+"No address, price or MLS data on the sheet.",
+"Expired August 2024; 843 days past expiration.",
+"Still counted in the 60+ day inventory and the Extreme tier."
+],
+"challenge": [
+"What is this deal in the CRM, and why is it still open?",
+"Who owns closing it out so the team's numbers are clean?"
+],
+"moves": [
+{
+"lever": "Data hygiene",
+"move": "Close or archive the deal record this week and confirm it drops off the next Listing Details export.",
+"why": "Every stale-inventory percentage we publish is overstated while it stays.",
+"priority": 1
+}
+],
+"sellerSummary": null,
+"askAgent": [
+"Confirm the deal ID and client; close it out in the deal tool."
+],
+"orlandoNote": "Not coaching; housekeeping. Erik to close the record by Friday.",
+"nextPrice": null,
+"photoReadDetail": null,
+"author": "Claude, reviewed weekly",
+"voice": "Orlando Jimenez-Ford, Sales Manager"
+},
+"5093744": {
+"headline": "Under the comps and still invisible after 312 days",
+"primaryIssue": "exposure",
+"verdict": "At $550 per square foot this home is priced 5% under the sold median within two miles ($578) and 12% under active peers, the photos are competent, and it has still sat 312 days against an area median of 38. That combination does not happen when a home is actually exposed to the market. The home does not appear in Redfin's active map search, there is no open house on record in six months, and the price has moved $100 in ten months. Treat this as an exposure and status problem first, a price problem second.",
+"photoRead": "Bright exterior of a clean 1940s home with brick trim and a gravel front yard; renovated open living room with brick fireplace, dark hardwood, breakfast bar and an updated cherry-and-stainless kitchen. Living room appears four times in the first eight. Photos are not what is holding this back.",
+"whyStuck": [
+"Days on market are 8.2x the area median (312 vs 38) while 58 homes sold within two miles in 90 days.",
+"Not visible in Redfin's active search for this address: either the MLS status, syndication or address formatting is broken.",
+"One price move in ten months ($725,000 to $724,900) reads to buyers as a seller who will not negotiate.",
+"No open house in six months; eight newer competitors within a mile, one of them holding opens."
+],
+"challenge": [
+"Pull up the MLS record today: what is the status, the showing instructions and the syndication flag? Can a buyer actually get in?",
+"If you were a buyer agent with $725,000 clients, why would you show 9827 Dorothy at $799,999 and 9 days on market instead of this house?",
+"The listing expires December 18. What does the seller believe will be different in the next 30 days if nothing changes?"
+],
+"moves": [
+{
+"lever": "Exposure and access",
+"move": "Verify MLS status, address formatting and syndication; fix showing instructions so it is lockbox or same-day access; relaunch with a fresh MLS entry if a reset is allowed.",
+"why": "A home priced under comps with no traffic is not being seen.",
+"priority": 1
+},
+{
+"lever": "Price band and reduction size",
+"move": "Re-rank at $689,000 to $699,000 only after exposure is fixed: that puts it under 10124 Hildreth-style solds and makes it the value pick of its set.",
+"why": "A reduction nobody sees is wasted; do it with the relaunch so it lands as new.",
+"priority": 2
+},
+{
+"lever": "Open houses",
+"move": "Two consecutive weekend opens with the relaunch; associate-hosted is fine at $165 each.",
+"why": "Zero opens in six months on a 312-day listing.",
+"priority": 3
+},
+{
+"lever": "Terms",
+"move": "Offer a $10,000 rate buydown credit advertised in remarks instead of the next $10,000 price cut.",
+"why": "At 7.21% the payment, not the price, is the buyer's objection; a 1-point buydown reads bigger than a 1.4% cut.",
+"priority": 4
+}
+],
+"sellerSummary": "Your home is priced below what similar homes nearby have actually sold for ($550 vs $578 per square foot), and homes within two miles are selling in about 38 days. Ours has been on the market 312 days with no price movement and no open houses, and it is not showing up where buyers search. Before we talk about price, we fix how the home is being seen: MLS status, easy showing access, a relaunch and two open houses. If that produces no offers in three weeks, we move to the $689,000 to $699,000 range where it becomes the best value on the market. Every month we wait costs roughly $5,800 in carrying costs and market drift.",
+"askAgent": [
+"Showings since list date and in the last 30 days.",
+"Redfin Owner Dashboard views and saves, last 30 days.",
+"What buyer agents say when they decline to show.",
+"Seller's stance on a relaunch and on a reduction to $699,000.",
+"Is the home tenant-occupied or hard to show?"
+],
+"orlandoNote": "Paul: this is the one I want solved first. Priced right and dark is a process failure we can fix this week. Walk me through the MLS record Thursday.",
+"nextPrice": 699000,
+"photoReadDetail": "Photos are decent: bright exterior of a clean 1940s home with brick trim, gravel/xeriscape front yard and wide driveway (reads a little bare; no lawn). Interiors show a renovated open living room with brick fireplace, dark hardwood, recessed lights, breakfast bar, updated kitchen with cherry cabinets and stainless. Living room repeated 4 times in first 8. Photo set is not the problem; 312 days with sound photos points to price history, access/showing friction, or MLS status. Note: the listing does not appear in Redfin's active map search.",
+"author": "Claude, reviewed weekly",
+"voice": "Orlando Jimenez-Ford, Sales Manager"
+},
+"5269516": {
+"headline": "Land listing cut 62% with no story attached",
+"primaryIssue": "product",
+"verdict": "A vacant Artesia parcel that started at $145,000 and is now $55,000 after two cuts in three weeks, with zero photos on Redfin and no remarks. Two 40%-plus reductions with no marketing tells the land market the seller is distressed; it does not create demand. At $55,000 the Redfin estimate is $48,789, so price is no longer the issue. The listing has nothing a land buyer needs: dimensions, zoning, utilities, access, a plot map.",
+"photoRead": "No photos could be pulled from Redfin.",
+"whyStuck": [
+"200 days on market against 4 active land parcels nearby, median 84 days.",
+"No photos, no remarks, no survey or zoning information on the listing.",
+"Two reductions (-41.7% then -21.4%) in three weeks signal distress instead of value."
+],
+"challenge": [
+"What can a buyer build on this parcel, and where does the listing say so?",
+"Who is the buyer: the neighbor, a small builder, an investor? Have we called the adjacent owners?",
+"Would you rather cut again, or spend $300 on a plot map and a drone photo?"
+],
+"moves": [
+{
+"lever": "Presentation reset",
+"move": "Add a plot map, aerial, lot dimensions, zoning, and utilities-at-street to the listing; write remarks that answer buildability.",
+"why": "Land sells on information, not on price cuts.",
+"priority": 1
+},
+{
+"lever": "Targeted outreach",
+"move": "Letter and door-knock the adjacent owners and the two or three builders active in Artesia.",
+"why": "Small infill lots are bought by neighbors and local builders, not by portal browsers.",
+"priority": 2
+},
+{
+"lever": "Hold price",
+"move": "Stop reducing. $55,000 is already at the estimate; the next move is marketing, not price.",
+"why": "A third cut would push below any defensible value.",
+"priority": 3
+}
+],
+"sellerSummary": "We have reduced the price by more than half in three weeks, and the price is now in line with the estimate. The parcel still is not selling because buyers cannot see what it is: no photos, no map, no zoning or utility information. The next step is to put the facts on the listing and reach the buyers most likely to want it, which are the neighbors and local builders. Another price cut without that would only signal distress.",
+"askAgent": [
+"Zoning, parcel dimensions and utilities status.",
+"Any inquiries received and what they asked.",
+"Seller's timeline and whether they would carry financing."
+],
+"orlandoNote": "DJ: three land listings on your board share the same gap. Let's build one land-listing checklist and apply it to all three this week.",
+"nextPrice": 55000,
+"photoReadDetail": null,
+"author": "Claude, reviewed weekly",
+"voice": "Orlando Jimenez-Ford, Sales Manager"
+},
+"5290103": {
+"headline": "A $1,680/sf studio priced for the view it only partly has",
+"primaryIssue": "price",
+"verdict": "A 410 square foot ocean-view studio at $689,000 is $1,680 per square foot, double the sold median for the area ($830). Price per foot is unfair to a studio, so the real test is the absolute number: nothing in the active set competes with it, which means buyers at $650,000 to $700,000 are choosing two-bedroom units in Redondo and Torrance (five of them between $639,000 and $699,000). One 4% cut in 161 days, no open houses on record, and the listing expires in nine days. The six repeated balcony photos show the view through palm trunks with a neighboring building in frame, so the photos undercut the one thing the price depends on.",
+"photoRead": "First six frames are essentially the same balcony view repeated (ocean through palm trunks, neighboring building at right), plus a sunset version. No interior in the first eight of 37. Repetition emphasizes the obstruction instead of the lifestyle.",
+"whyStuck": [
+"Price is more than double the area's sold $/sf; the Redfin estimate is $666,043, 3% below list.",
+"No direct competition in the band means buyers compare it to 2-bedroom condos at the same price.",
+"One reduction in 161 days; no open house on record.",
+"Photo order leads with the weakest version of the view."
+],
+"challenge": [
+"Who buys a 410-foot studio at $689,000: a second-home buyer, an investor, a downsizer? Where are we reaching that person?",
+"Which three interior and amenity photos would you put ahead of the balcony shot?",
+"If the listing expires next week, what do we tell the seller is different about round two?"
+],
+"moves": [
+{
+"lever": "Price band and reduction size",
+"move": "Relist at $649,000 with the renewal, below the $650,000 search break, with a clean new photo order.",
+"why": "Gets the unit into the search results of 2-bedroom shoppers and under the Redfin estimate.",
+"priority": 1
+},
+{
+"lever": "Presentation reset",
+"move": "Reorder photos: sunset view, best interior, kitchen, bath, complex pool and beach access; keep one daytime view frame.",
+"why": "Six copies of a partly obstructed view are the first thing buyers see.",
+"priority": 2
+},
+{
+"lever": "Positioning",
+"move": "Market it as a lock-and-leave beach pied-a-terre and investor unit with a rent estimate in the remarks.",
+"why": "The buyer for this product is not a primary-residence shopper.",
+"priority": 3
+},
+{
+"lever": "Open houses",
+"move": "One twilight open timed to the sunset.",
+"why": "Sell the one asset at its best hour.",
+"priority": 4
+}
+],
+"sellerSummary": "Your studio is priced at about $1,680 per square foot, more than twice what homes in the area have sold for, and buyers with $650,000 to $700,000 are seeing two-bedroom condos nearby. After 161 days and one small reduction, the listing expires next week. Our recommendation is to relist at $649,000, reorder the photos so the view is shown at its best alongside the interior, and market directly to second-home and investor buyers. Holding at $689,000 costs about $5,500 a month in carrying costs and drift.",
+"askAgent": [
+"Showings in the last 30 days and feedback on the view and the size.",
+"HOA dues and rental restrictions.",
+"Seller's decision on renewal and price."
+],
+"orlandoNote": "Rick: expiration in nine days forces the conversation. Go in with the $649,000 number and the new photo order, not with a renewal at the same terms.",
+"nextPrice": 649000,
+"photoReadDetail": "First six frames are essentially the same balcony ocean-view photo (through palm trunks, neighboring building in the frame) repeated, plus a sunset version. No interior in the first 8 of 37. The view is partially obstructed by a building and palms; repeating it six times emphasizes the obstruction. Lead with the sunset, then interiors; show the complex amenities (pool, beach access).",
+"author": "Claude, reviewed weekly",
+"voice": "Orlando Jimenez-Ford, Sales Manager"
+},
+"5266188": {
+"headline": "A duplex marketed like a tired single-family home",
+"primaryIssue": "presentation",
+"verdict": "Two homes on one lot (3/2 front, 2/1.5 rear, 3-car carport, detached garage with ADU potential) at $388 per square foot, 33% under the sold median for the area. On paper this is the best value within two miles. On screen it is an occupied, cluttered 1949 house: recliners, a holiday tree, kids' bedding, a blue-tile bathroom. Nothing in the first eight photos shows the second home, the carport or the lot. Buyers for a duplex at $1.1M are investors and multigenerational families; they are not seeing the product. Six of eight direct competitors are cheaper single-family homes, which is the wrong comparison set, and it is the one the photos invite.",
+"photoRead": "Clean exterior with a white fence and flower box, then recliners, TV trays, a holiday tree, red curtains, children's bedding and a royal-blue tiled bathroom with a shower curtain. The second unit, carport and garage never appear in the first eight of 33.",
+"whyStuck": [
+"Photos sell a lived-in single-family home while the value is the two units and the lot.",
+"153 days against an area median of 60; six cheaper competitors in the band.",
+"No open house on record; no reduction in five months.",
+"Expires December 31 with 26 days left."
+],
+"challenge": [
+"If an investor opened this listing, where would they find the rents, the unit mix and the lot layout in the first 30 seconds?",
+"Would you show your own buyer this home from these photos? Which eight frames would you lead with?",
+"Is the seller willing to let us photograph the rear unit and clear the front rooms for one day?"
+],
+"moves": [
+{
+"lever": "Presentation reset",
+"move": "Reshoot: exterior of both units, the carport and garage, an aerial, a site plan; declutter the three main rooms; lead with the duplex story in the first line of remarks with current or market rents.",
+"why": "The product buyers are paying $1.1M for is invisible.",
+"priority": 1
+},
+{
+"lever": "Positioning and outreach",
+"move": "Relist in the MLS as residential income as well as residential; send the income sheet to the investor agents who sold 829 Keenan ($880,000) and 400 Hay ($1,179,000).",
+"why": "Those agents have the buyers; the comparable duplex sales support the number.",
+"priority": 2
+},
+{
+"lever": "Open houses",
+"move": "Broker open plus one weekend open after the reshoot.",
+"why": "Zero opens in six months.",
+"priority": 3
+},
+{
+"lever": "Price band and reduction size",
+"move": "Hold $1,100,000 through the relaunch; if no offer in 21 days, $1,049,000.",
+"why": "Price is already under the comps; fix the story first.",
+"priority": 4
+}
+],
+"sellerSummary": "Your property is priced well below what similar homes in the area have sold for, but the listing is presenting it as a single house rather than two homes on one lot. Buyers who would pay $1.1M for a duplex (investors and multigenerational families) are not seeing the second unit, the carport or the garage anywhere in the first photos. The plan is a new photo shoot that shows both homes and the lot, income information in the listing, direct outreach to investor agents, and an open house. If that does not produce an offer in three weeks, we would adjust to $1,049,000. Each month costs roughly $8,800 in carrying costs and drift.",
+"askAgent": [
+"Current rents or market rents for each unit, and whether the rear unit is occupied.",
+"Showings and feedback since September.",
+"Seller's willingness to declutter and allow a reshoot.",
+"Permit status of the rear unit and garage."
+],
+"orlandoNote": "Michael: this is a product-story fix, not a price fix. I would rather spend $400 on photos than give away $50,000.",
+"nextPrice": 1100000,
+"photoReadDetail": "Cute exterior (white fence, lawn, flower box) but interiors are fully occupied: recliners, TV trays, holiday tree, red curtains, kids' bedding, a royal-blue tiled bathroom with a shower curtain. Oak kitchen with tile counters. Photos tell a $700K story at a $1.1M price (check the lot/units: may be a multi-unit or large lot that the photos never show). If the value is the lot or a second unit, lead with that; otherwise condition and price are misaligned.",
+"author": "Claude, reviewed weekly",
+"voice": "Orlando Jimenez-Ford, Sales Manager"
+},
+"5315530": {
+"headline": "Priced 15% under the market with no photos on Redfin",
+"primaryIssue": "exposure",
+"verdict": "A 3-bed, 2-bath 1981 home at $465 per square foot in a zip where the sold median is $548 and 130 homes closed in 90 days. It should have sold in the first month. Instead: 153 days, no photos or remarks visible on Redfin, no open house on record, no reduction, and the sheet's predicted close is $490,000 against an estimate of $658,917, a spread that says the data on this listing is broken. Expires in 13 days.",
+"photoRead": "No photos could be pulled from Redfin for review. The listing may be unphotographed or not syndicating.",
+"whyStuck": [
+"Zero photos and zero remarks visible to the public on Redfin.",
+"DOM is 3.9x the area median (153 vs 39) in a market with 3 months of supply and 33 new listings in two weeks.",
+"No open house, no reduction, no price signal in five months.",
+"Predicted close ($490,000) and estimate ($658,917) disagree by $169,000: the record needs cleaning."
+],
+"challenge": [
+"Open the public listing on Redfin and Zillow right now: what does a buyer see?",
+"What is the occupancy and condition? Is this a tenant-occupied or as-is sale that needs to be sold that way?",
+"Expiration is in 13 days. What is the plan you are bringing the seller: renewal, relaunch or release?"
+],
+"moves": [
+{
+"lever": "Exposure and presentation",
+"move": "Full photo shoot and remarks this week; confirm syndication to Redfin and Zillow; relaunch with the renewal.",
+"why": "A home 15% under comps with no photos is unsold because it is unseen.",
+"priority": 1
+},
+{
+"lever": "Access",
+"move": "If tenant-occupied, negotiate two fixed showing windows per week plus one open house; put them in the agent remarks.",
+"why": "Investors and first-time buyers in this zip tour on weekends.",
+"priority": 2
+},
+{
+"lever": "Price",
+"move": "Hold $580,000. If the relaunch produces showings but no offers in 14 days, test $565,000 to clear the $570,000 search band.",
+"why": "The price is already under the market; reducing an unseen listing is giving money away.",
+"priority": 3
+}
+],
+"sellerSummary": "Your home is priced about 15% below what similar homes nearby have sold for, in an area where 130 homes sold in the last three months. It has not sold because buyers cannot see it: there are no photos or description showing on the public sites and there has been no open house. The plan is a professional photo shoot and description this week, confirmation that the listing is reaching Redfin and Zillow, a relaunch, and open houses. Price is not the problem yet.",
+"askAgent": [
+"Why the listing has no photos on Redfin (syndication or never shot).",
+"Occupancy and showing restrictions.",
+"Showings and inquiries to date.",
+"Seller's renewal decision."
+],
+"orlandoNote": "Rob: an under-market house with no photos is the fastest fix on the board. I want the shoot scheduled before Thursday.",
+"nextPrice": 580000,
+"photoReadDetail": null,
+"author": "Claude, reviewed weekly",
+"voice": "Orlando Jimenez-Ford, Sales Manager"
+},
+"5348359": {
+"headline": "Priced on par with the complex, led by a garage photo",
+"primaryIssue": "presentation",
+"verdict": "A 2,152 square foot gated-community townhome at $557 per square foot, 11% under the area's sold median ($625) and in line with the building's own active (#156 at $585). The number is defensible. The presentation is not: the lead photo is a garage door from the drive aisle, repeated, then a dated kitchen with orange leather furniture. 128 days with no reduction, no open house, and an expiration in 11 days. The nearest recent sales (4100 and 4102 Spencer at $1.01M to $1.1M) set the ceiling.",
+"photoRead": "Lead and second frame are the garage door and side entry from the alley; third is a kitchen with white cabinets, black counters, oak-tone floors and orange leather chairs. Only 3 of 37 reviewed; the first impression is a garage.",
+"whyStuck": [
+"Lead photo is a garage; first three frames contain no living space, patio or amenity.",
+"128 days against an area median of 48; five direct competitors, two of them new in the last 8 days.",
+"No reduction, no open house in six months.",
+"Redfin's data tags the home as manufactured, which can misfile it in buyer searches (corrected in our comparison)."
+],
+"challenge": [
+"What would a buyer searching Torrance townhomes at $1.1M to $1.2M see first for 2801 Sepulveda #122 (8 days) versus ours?",
+"Have you checked how the property type shows on Redfin and Zillow? A mis-typed listing drops out of filters.",
+"Renewal is in 11 days: what changes on day one of the new listing period?"
+],
+"moves": [
+{
+"lever": "Presentation reset",
+"move": "Reshoot or reorder: living room, patio, community pool and gates first; refresh staging in the main room; cut the garage frames.",
+"why": "The first impression is costing showings before price is even considered.",
+"priority": 1
+},
+{
+"lever": "Data and exposure",
+"move": "Confirm the MLS property type and subtype, and that the listing appears under Townhouse on Redfin and Zillow.",
+"why": "A manufactured tag hides the home from townhouse filters.",
+"priority": 2
+},
+{
+"lever": "Price band and reduction size",
+"move": "Relist at $1,149,000 with the renewal: under #156's $1,049,000-plus-size math and under the $1.15M search break.",
+"why": "Puts the home below the complex's own active on a per-foot basis with the new photos.",
+"priority": 3
+},
+{
+"lever": "Open houses",
+"move": "Two opens in the first two weekends of the relaunch.",
+"why": "Zero in six months.",
+"priority": 4
+}
+],
+"sellerSummary": "Your home is priced in line with similar homes nearby, which means the issue is how it is being presented, not just the number. The first photo buyers see is the garage, and the listing is also mis-tagged in some public data as a manufactured home, which can keep it out of townhouse searches. With the renewal we recommend new lead photos, a corrected listing type, a relaunch at $1,149,000 and two open houses. Each month on the market costs roughly $9,600 in carrying costs and drift.",
+"askAgent": [
+"Showings and feedback, especially on the kitchen and HOA.",
+"HOA dues and what they cover.",
+"How the property type displays on Redfin and Zillow.",
+"Seller's renewal decision and openness to staging."
+],
+"orlandoNote": "Thomas: fix the first photo and the property type before the renewal. Both are free.",
+"nextPrice": 1149000,
+"photoReadDetail": "Lead is a garage door and the unit's side entry from the alley/drive aisle, repeated twice; third is a dated kitchen with white cabinets, black counters, oak-tone floors and orange leather furniture. Lead photo literally shows a garage. A $1.2M townhome needs a lifestyle lead (living room, patio, or community) and updated staging.",
+"author": "Claude, reviewed weekly",
+"voice": "Orlando Jimenez-Ford, Sales Manager"
+},
+"5304145": {
+"headline": "Twelve photos and no interiors: the inside has never been shown",
+"primaryIssue": "presentation",
+"verdict": "A top-floor 3-bed, 3-bath townhome at $435 per square foot, 15% under the area's sold median, with five open houses held and zero sign-ins. The listing has 12 photos and the first eight are the building entrance four times, a breezeway, a front door, the Kia Forum and a floor plan. There is no interior anywhere in the opening set. Five opens with nobody signing in says the marketing is not bringing people, and the photos explain why. Expires in 10 days.",
+"photoRead": "Four frames of the same entry stairs (three identical), a breezeway, the unit's front door, a Kia Forum stock-style shot and a floor plan. Zero interiors in the first eight of 12.",
+"whyStuck": [
+"No interior photos in a 12-photo set; buyers cannot picture the home.",
+"Five open houses, zero sign-ins: traffic is not reaching the listing.",
+"128 days against a 68-day area median; three of four competitors are cheaper.",
+"No reduction in four months; expires in 10 days."
+],
+"challenge": [
+"Why are there no interior photos: tenant, condition or scheduling? What does it take to get in with a photographer this week?",
+"Five opens and no sign-ins: were they advertised on Redfin and the MLS, and were signs out? What did the hosts observe?",
+"What is the comparison a buyer is making at $575,000 in Inglewood: 532 Venice Way at $549,000 with 1,320 feet?"
+],
+"moves": [
+{
+"lever": "Presentation reset",
+"move": "Full interior shoot and 25 to 30 photos; lead with the living room, then kitchen, primary bedroom, view, floor plan.",
+"why": "The home has never been shown online.",
+"priority": 1
+},
+{
+"lever": "Relaunch",
+"move": "Renew and relaunch with the new photos and fresh remarks; promote the first open on Redfin and social.",
+"why": "A new photo set deserves a day-one audience.",
+"priority": 2
+},
+{
+"lever": "Price band and reduction size",
+"move": "Relaunch at $559,000, under the $560,000 search break and below 5951 Canterbury; hold there for 21 days.",
+"why": "Combines the re-rank with the relaunch so both land as news.",
+"priority": 3
+},
+{
+"lever": "Terms",
+"move": "Offer to pay 6 months of HOA dues as a credit.",
+"why": "HOA is the first-time buyer's objection on a $575,000 condo at 7.2% rates.",
+"priority": 4
+}
+],
+"sellerSummary": "Your home is priced below similar sales in the area, but the listing does not show the inside of the unit: all of the opening photos are of the building. We have held five open houses with no visitors signing in, which tells us buyers are not choosing to come. The plan is a full interior photo shoot, a relaunch with the renewal at $559,000, promoted open houses and an HOA-dues credit for the buyer. Each month costs about $4,600 in carrying costs and drift.",
+"askAgent": [
+"Why the interior was not photographed and when it can be.",
+"Open house advertising and host observations.",
+"Showings and buyer-agent feedback.",
+"HOA dues, reserves and any litigation."
+],
+"orlandoNote": "Melanie: the photo set is the whole diagnosis. Get the shoot booked; I will approve the relaunch budget.",
+"nextPrice": 559000,
+"photoReadDetail": "Only 12 photos, and of the first 8, four are the same building entrance (three identical), one is a breezeway, one is the unit's front door, one is the Kia Forum, one is a floor plan. Zero interior photos in the first 8 of a 12-photo set. This listing is being sold without showing the inside; either the unit is tenant-occupied and unshowable or the photo shoot never happened. Fix is a full interior shoot; until then expect no traffic.",
+"author": "Claude, reviewed weekly",
+"voice": "Orlando Jimenez-Ford, Sales Manager"
+},
+"5098947": {
+"headline": "Priced at the sold median for a unit that shows as original",
+"primaryIssue": "price",
+"verdict": "At $810 per square foot the condo is priced at the area's sold median ($824) and above its two direct competitors ($759 and $673). The problem is that the sold median is set by renovated units with 1,300 to 1,500 feet, and this one is a 30-year-held, carpeted, grey-walled original with 1,295 feet. The photos confirm it: four building exteriors, a lobby, a hallway, an empty carpeted room. Five open houses produced zero sign-ins. 125 days, no reduction, and the sheet's predicted close is $1,000,000. Pricing an original at renovated-comp money with original-condition photos is why it is stuck.",
+"photoRead": "Three near-identical building exteriors, the street, the lobby, a mirrored entry hall, a corridor with a bathroom door, then an empty beige-carpeted living room with grey walls. No kitchen, bedroom or light-filled room in the first eight of 37. Reads dated and vacant at $1M+.",
+"whyStuck": [
+"Price per foot equals the renovated sold median while condition is original.",
+"Both direct competitors are cheaper ($898,000 and $949,000) and one is holding opens.",
+"Five opens, zero sign-ins; 125 days against a 54-day area median.",
+"Photo order hides the unit until frame 8."
+],
+"challenge": [
+"Which recent sale is this unit most like once you subtract the renovation: 1220 Manning at $930,000 or 1238 22nd at $1,249,000?",
+"What would it cost to carpet-to-LVP and paint the main room, and what would it do to the price conversation?",
+"After five empty opens, what did the hosts hear from the few people who came?"
+],
+"moves": [
+{
+"lever": "Price band and reduction size",
+"move": "Reduce to $949,000 now; it becomes the cheapest 2-bed-plus in Brentwood under $950,000 and matches the predicted close with room to negotiate.",
+"why": "Original condition cannot carry renovated-comp pricing.",
+"priority": 1
+},
+{
+"lever": "Presentation reset",
+"move": "Virtual staging of the living room and primary, and lead with them; move exteriors to the end; consider $6,000 to $8,000 on flooring and paint if the seller prefers to defend $1M+.",
+"why": "Buyers see carpet and grey walls before they see the floor plan.",
+"priority": 2
+},
+{
+"lever": "Positioning",
+"move": "Rewrite remarks around the two things that are rare at this price in Brentwood: 2.5 baths and in-unit laundry; name the nearby amenities.",
+"why": "The current remarks lead with 'great potential', which means work.",
+"priority": 3
+},
+{
+"lever": "Open houses",
+"move": "Stop open houses until the price or photos change; redirect the budget to a broker preview.",
+"why": "Five opens produced nobody.",
+"priority": 4
+}
+],
+"sellerSummary": "Your condo is priced in line with renovated units that have sold nearby, but it is being compared, by buyers and in the photos, to its original condition. The two closest competing listings are priced at $898,000 and $949,000, and five open houses have brought no visitors. We recommend moving to $949,000, where the home becomes the best-value option in Brentwood under $950,000, and refreshing the photos with staging. If you would rather protect a higher price, new flooring and paint in the main room would change the comparison. Waiting costs about $8,400 a month.",
+"askAgent": [
+"Showings and buyer-agent feedback on condition.",
+"HOA dues and building reserves.",
+"Seller's appetite for $949,000 versus a light refresh.",
+"Views and saves from the Owner Dashboard."
+],
+"orlandoNote": "Gregory: this is a straightforward price-to-condition conversation. The predicted close is $1,000,000; get ahead of it rather than chasing it.",
+"nextPrice": 949000,
+"photoReadDetail": "First four photos are the building exterior and street (three near-identical), then the lobby, then a hallway/entry with a mirror wall and dark console, then a corridor with bathroom door, then an empty beige-carpeted living room with a fireplace. Buyer sees no kitchen, bedroom or living space with light until photo 8. Vacant, carpet, grey walls; reads dated at $1M+ in Brentwood. Reorder (lead with the best room), stage, and consider flooring.",
+"author": "Claude, reviewed weekly",
+"voice": "Orlando Jimenez-Ford, Sales Manager"
+},
+"5100877": {
+"headline": "Corner penthouse priced 15% over the complex's own sales",
+"primaryIssue": "price",
+"verdict": "The unit is at $530 per square foot; the sold median within two miles is $460 and the complex's own recent sale (28613 Vista Madera) closed at $508. Two small cuts ($20,000 total) in four months have not changed its rank: it is still the third most expensive per foot among eight direct competitors, two of which are cheaper and one of which is brand new today (1246 Stonewood, $710,000). Vacant, carpet-free but bare, photographed with six near-identical empty living rooms and a tile entry that clashes with the new plank floor.",
+"photoRead": "Complex exterior lead; vacant rooms with vaulted ceilings, brick fireplace and new LVP; one virtually staged frame beside the same room empty; tile entry clashing with the plank floor. Six of eight frames are the same living room. No kitchen, bedroom or the panoramic view the remarks promise.",
+"whyStuck": [
+"Price per foot is 15% above sold comps and above the complex's own last sale.",
+"Eight direct competitors; the newest listed today at $710,000.",
+"Vacant and unstaged; photos repeat one room and never show the view.",
+"No open house in six months; 124 days against a 44-day median."
+],
+"challenge": [
+"The remarks sell panoramic mountain and city-light views. Which photo shows them?",
+"What does a buyer get at 1246 Stonewood for $710,000 that they do not get here for $679,900, and vice versa?",
+"If the seller will not move price, will they fund staging and a twilight shoot?"
+],
+"moves": [
+{
+"lever": "Presentation reset",
+"move": "Twilight view shoot from the balcony and windows; full virtual staging; fix or rug the entry tile transition; lead with the view.",
+"why": "The listing's main claim is unphotographed.",
+"priority": 1
+},
+{
+"lever": "Price band and reduction size",
+"move": "Move to $649,000 with the new photos; that is under the two cheapest competitors and under the complex's last sale on a per-foot basis.",
+"why": "Two token cuts have not changed its rank; one real one will.",
+"priority": 2
+},
+{
+"lever": "Open houses",
+"move": "Sunday twilight open timed to the city lights.",
+"why": "Sell the view in person; none held in six months.",
+"priority": 3
+},
+{
+"lever": "Terms",
+"move": "Seller-paid 1-year HOA credit or a rate buydown advertised in remarks.",
+"why": "San Pedro and RPV condo buyers at this price are payment-sensitive.",
+"priority": 4
+}
+],
+"sellerSummary": "Your unit is priced about 15% above what comparable units nearby, including one in your own complex, have sold for, and a new competitor came on the market today at $710,000 with more space. The two small reductions so far have not changed where buyers rank the home. The plan is a twilight photo shoot that finally shows the view, staging, a move to $649,000 so the home is the best value in its group, and a sunset open house. Each month costs about $5,400 in carrying costs and drift.",
+"askAgent": [
+"Showings and feedback on price, HOA and the view.",
+"HOA dues and any special assessments.",
+"Whether the seller will fund staging.",
+"Redfin views and saves."
+],
+"orlandoNote": "Heidi: the view is the product and it is not in the photos. Fix that and the $649,000 conversation gets easier.",
+"nextPrice": 649000,
+"photoReadDetail": "Lead is the complex exterior (palms, stairs); unit photos are vacant rooms with vaulted ceilings, brick fireplace, new LVP floor, and a tile entry that clashes with the plank floor. One virtually staged frame. Six of eight frames are the same empty living room from different angles; walls bare, no view shot even though windows show treetops/sky. Vacant and repetitive; needs staging (real or virtual throughout) and a photo order that shows kitchen, bedrooms, balcony view in the first 6.",
+"author": "Claude, reviewed weekly",
+"voice": "Orlando Jimenez-Ford, Sales Manager"
+},
+"5329856": {
+"headline": "Fifteen opens, zero sign-ins, expires in two days",
+"primaryIssue": "product",
+"verdict": "A 1,783 square foot loft condo at $588 per square foot, 16% under the area's sold median and the cheapest per foot in a set of eight direct competitors. Fifteen open houses in six months with zero sign-ins recorded, one 4.5% cut in October, and an expiration on December 7. When the price per foot is the lowest in the group and nobody comes, the product is the objection: carpet throughout, vacant, virtually staged, and a West LA buyer at $1M expects floors and light. The nearest sale (2677 Centinela #401, same size, 0.04 miles) closed at $955,000 and $537 per foot.",
+"photoRead": "Virtually staged living room lead with a prominent watermark; the same room shown empty in frames 2 and 3 with beige carpet; updated white kitchen shot narrow; virtually staged bedroom. Vacant and carpeted reads dated at $1M+.",
+"whyStuck": [
+"Fifteen opens and no sign-ins: buyers are not choosing to come, and those who do are not engaging.",
+"Carpet throughout and vacant; staged photos sit next to empty versions of the same room.",
+"The closest comparable sale ($955,000, same size, same block) is $94,000 under list.",
+"Expires December 7; one reduction in four months."
+],
+"challenge": [
+"What did 15 open houses actually produce: any visitors, any feedback, any second showings? If the hosts recorded nothing, what are we learning from the spend?",
+"Would $12,000 of flooring move this unit faster than a $50,000 price cut?",
+"Is the seller renewing, and on what terms?"
+],
+"moves": [
+{
+"lever": "Presentation reset",
+"move": "Replace carpet with LVP in the living areas and stage physically; reshoot with the loft and double-height windows as the lead.",
+"why": "Price per foot is already lowest in the set; condition is what the buyer rejects.",
+"priority": 1
+},
+{
+"lever": "Price band and reduction size",
+"move": "If the seller will not improve the unit, relist at $975,000 to sit just above the Centinela sale and under the $1M search break.",
+"why": "Matches the one true comp and resets the days-on-market clock.",
+"priority": 2
+},
+{
+"lever": "Open houses",
+"move": "Pause opens until the unit changes; convert the budget to the flooring or staging.",
+"why": "Fifteen opens with no sign-ins is spend without return.",
+"priority": 3
+},
+{
+"lever": "Terms",
+"move": "Advertise a flooring credit in remarks if the seller declines the work.",
+"why": "Lets the buyer solve the objection on their terms.",
+"priority": 4
+}
+],
+"sellerSummary": "Your home is the lowest price per square foot among its competitors and we have hosted fifteen open houses, yet buyers are not engaging. When price is already competitive and traffic does not convert, the home itself is the objection, and for this unit that is the carpet and the vacant presentation. The nearest comparable, the same size on the same block, sold for $955,000. The strongest path is new flooring and real staging with a relaunch; the alternative is relisting at $975,000 with a flooring credit. Each month costs about $8,400 in carrying costs and drift.",
+"askAgent": [
+"Open house visitor counts and comments from the hosts.",
+"Showings and buyer-agent feedback.",
+"Seller's renewal decision and budget for flooring or staging.",
+"HOA dues and reserves."
+],
+"orlandoNote": "Thomas: fifteen opens with nothing logged is the pattern I want to end teamwide. Either the sign-ins are not being recorded or the opens are not working; find out which by Thursday.",
+"nextPrice": 975000,
+"photoReadDetail": "Lead is a virtually staged living room with double-height windows and fireplace; staging watermark is prominent. Carpet throughout living areas looks dated/beige; photos 2 and 3 show the same room empty, which undercuts the staged lead. Kitchen is updated (white shakers, stainless) but photographed narrow. Bedroom virtually staged. Real staging or flooring update would change the read; vacant and carpeted at $1M+ in West LA is the issue.",
+"author": "Claude, reviewed weekly",
+"voice": "Orlando Jimenez-Ford, Sales Manager"
+},
+"5297755": {
+"headline": "Strong product, priced where Los Feliz buyers are not biting",
+"primaryIssue": "price",
+"verdict": "A remodeled mid-century view home at $849 per square foot after a 4% cut, 16% under the area's sold median ($1,015) and under three of four direct competitors. The photos are excellent, the home had 15 open houses, and the neighbor at 3664 Holboro sold in September for $2.65M at $740 per foot with 3,582 feet. Buyers at $2.4M in Los Feliz are comparing it with 1801 Baxter (7 days, $2.498M) and with houses that have more square footage per dollar. The predicted close on the sheet is $2.49M, which is above list, so the sheet is not the problem; the buyer pool at this price point in this rate environment is thin (3 months of supply, 54 of 95 actives over 60 days).",
+"photoRead": "Covered deck with a city and hills view at dusk; a digitally altered staged living room with a fireplace and view window. Professional and appealing. Only 2 of 34 reviewed; presentation is not the issue.",
+"whyStuck": [
+"Luxury segment is slow: 54 of 95 actives within two miles are over 60 days.",
+"Fifteen open houses with zero sign-ins recorded; the opens are not producing logged leads.",
+"The neighbor's sale at $740 per foot anchors buyers' expectations on this street.",
+"One reduction in four months; 122 days against a 68-day median."
+],
+"challenge": [
+"Who has toured twice? What did the agents of the two or three serious buyers say the number was?",
+"If 3664 Holboro at $740 per foot is the anchor on this street, what is our argument for $849, and does the buyer hear it?",
+"With 'digitally altered' on the lead interior, what does the room actually look like, and are we setting up a disappointment at the showing?"
+],
+"moves": [
+{
+"lever": "Price band and reduction size",
+"move": "$2,295,000: under the $2.3M search break, under all four direct competitors, and in line with the Redfin estimate ($2.33M).",
+"why": "A visible re-rank in a slow luxury segment; a second token cut will not register.",
+"priority": 1
+},
+{
+"lever": "Targeted outreach",
+"move": "Call the buyer agents from the 3664 Holboro, 3456 Ben Lomond and 2225 Hillhurst sales and the agents who showed twice.",
+"why": "The buyers for this house are already in the neighborhood's recent transaction history.",
+"priority": 2
+},
+{
+"lever": "Presentation",
+"move": "Replace the digitally altered interior with a real staged frame, or label it less prominently and move it later in the set.",
+"why": "A disclosed alteration in frame 2 invites skepticism at $2.4M.",
+"priority": 3
+},
+{
+"lever": "Terms",
+"move": "Offer a seller-paid 2-1 buydown; at $2.3M that is a $45,000 lever that lowers year-one payment by roughly $2,400 a month.",
+"why": "Jumbo buyers at 7.2% respond to payment relief more than list-price trims.",
+"priority": 4
+}
+],
+"sellerSummary": "Your home shows beautifully and is already priced below most of its competition per square foot, but the $2.3M to $2.5M segment in Los Feliz is slow right now: more than half of the homes in the area have been on the market over 60 days, and your neighbor's sale set a lower per-foot benchmark on this street. We recommend moving to $2,295,000 to be the clear value in the group, direct outreach to the agents who closed the recent neighborhood sales, and offering a rate buydown so the buyer's first-year payment is meaningfully lower. Each month on the market costs roughly $19,000 in carrying costs and drift.",
+"askAgent": [
+"Second showings and the agents' stated numbers.",
+"Open house visitor counts and comments.",
+"Seller's floor and timeline.",
+"Redfin views and saves trend since the October cut."
+],
+"orlandoNote": "Craig: product is right, price band is wrong for the moment. Bring the buyer-agent calls to Thursday and we will decide between $2.295M and the buydown.",
+"nextPrice": 2295000,
+"photoReadDetail": "Lead is a covered deck with a city/hills view at dusk; second is a digitally altered, staged living room with a fireplace and view window. Professional and appealing. Only 2 of 34 could be reviewed. Presentation of the lead frames is strong; the autopsy for this one is about price per foot vs Los Feliz hills solds and the \"digitally altered\" disclosure.",
+"author": "Claude, reviewed weekly",
+"voice": "Orlando Jimenez-Ford, Sales Manager"
+},
+"5365984": {
+"headline": "Westwood end unit, mis-typed and priced over the comps",
+"primaryIssue": "price",
+"verdict": "A 1,602 square foot end-unit townhome at $767 per square foot against a sold median of $688 within two miles and direct competitors at $536 to $672. After a $20,000 trim it is still the most expensive per foot in its set. Redfin's data tags it as a manufactured home, which can drop it out of townhouse filters, and the lead photo is a garage ramp. No open house in four months, 121 days against a 52-day median.",
+"photoRead": "Only the lead was reviewable: a 1980s stucco building with hedges and a subterranean garage ramp in the foreground. A garage ramp is a weak first frame at $1.2M.",
+"whyStuck": [
+"Highest $/sf among direct competitors; 11.5% above the sold median.",
+"Possible mis-typing as manufactured on Redfin keeps it out of townhouse searches.",
+"No open house in six months; a $20,000 trim did not change its rank.",
+"Lead photo undersells a Westwood address."
+],
+"challenge": [
+"Pull the listing on Redfin and Zillow: what property type does it show, and does it appear in a 'townhouse, Westwood, under $1.3M' search?",
+"1735 Malcolm Unit H came on two days ago at $1,295,000 with 1,709 feet. What is a buyer's reason to pick ours?",
+"Which room is the best in the unit, and why is it not the first photo?"
+],
+"moves": [
+{
+"lever": "Data and exposure",
+"move": "Correct the property type and subtype in the MLS; confirm the townhouse filter on Redfin and Zillow.",
+"why": "A hidden listing cannot sell.",
+"priority": 1
+},
+{
+"lever": "Price band and reduction size",
+"move": "$1,149,000: under the $1.15M search break and under both Westgate competitors per foot.",
+"why": "One visible re-rank instead of another trim.",
+"priority": 2
+},
+{
+"lever": "Presentation reset",
+"move": "New lead photo (best interior or courtyard), twilight exterior that hides the ramp.",
+"why": "First frame sets the price expectation.",
+"priority": 3
+},
+{
+"lever": "Open houses",
+"move": "Two consecutive weekend opens after the relaunch.",
+"why": "None held in six months.",
+"priority": 4
+}
+],
+"sellerSummary": "Your home is currently the most expensive per square foot among the townhomes it competes with in Westwood and West LA, and some public listing data is tagging it as a manufactured home, which keeps it out of the searches buyers run. We will correct the listing type, lead with a stronger photo, and recommend a move to $1,149,000 so the home ranks as the value in its group, with open houses on the first two weekends. Each month costs roughly $9,800 in carrying costs and drift.",
+"askAgent": [
+"How the property type displays on Redfin and Zillow.",
+"Showings and feedback since the October trim.",
+"HOA dues and what is included.",
+"Seller's floor."
+],
+"orlandoNote": "Heidi: check the property type first; it may explain more than the price does.",
+"nextPrice": 1149000,
+"photoReadDetail": "Only the lead could be reviewed: a 1980s stucco building with hedges and a subterranean garage ramp in the foreground. A garage ramp in the lead frame is a weak first impression at $1.2M; lead with the unit's best interior or the courtyard.",
+"author": "Claude, reviewed weekly",
+"voice": "Orlando Jimenez-Ford, Sales Manager"
+},
+"5354306": {
+"headline": "Cheapest 3-bed in the area; 'Seller reviewing all offers' is doing the opposite of its job",
+"primaryIssue": "exposure",
+"verdict": "A top-floor 3-bed with views at $391 per square foot, 16% under the sold median and below the two comparable Locust Ave sales ($695,000 and $710,000). It is the best value in its band and has an open house scheduled, yet five opens have produced zero sign-ins and the listing has been live 117 days. Remarks open with 'SELLER REVIEWING ALL OFFERS!' in a 90813 zip where buyers are financing-sensitive; that line signals a seller who will take less, not urgency. The exterior photos (trees blocking the building, a parked sedan, a low-angle facade) are the first three frames.",
+"photoRead": "Three building exteriors with trees, a parked sedan and a blue awning, one from an awkward low angle; then vacant rooms with dark laminate and an updated white kitchen. Empty living room appears three times; no view or balcony frame although it is top floor.",
+"whyStuck": [
+"Five opens, zero sign-ins: the traffic is not arriving.",
+"Three weak exterior frames before any interior; the view is never shown.",
+"Remarks headline reads as a seller discount signal rather than value.",
+"Financing friction is likely in this building (check FHA/VA approval and reserves)."
+],
+"challenge": [
+"Is the building FHA and VA approved? If not, what share of 90813 buyers at $600,000 did we just lose?",
+"Why would a 3-bed at $391 per foot with views need to say 'reviewing all offers'? What message do you want the first sentence to send?",
+"Which frame shows the view the remarks promise?"
+],
+"moves": [
+{
+"lever": "Financing and terms",
+"move": "Confirm FHA/VA approval status and advertise it, or if not approved, advertise a seller-paid 2-1 buydown and HOA credit; name a lender who can close the building.",
+"why": "At this price point, financing eligibility decides who can buy it.",
+"priority": 1
+},
+{
+"lever": "Presentation reset",
+"move": "Lead with the view from the deck, then kitchen and living room; cut to one exterior; rewrite the first line of remarks around 'top-floor 3-bed with city-to-mountain views, HOA $426'.",
+"why": "The first three frames and the first sentence are both working against the listing.",
+"priority": 2
+},
+{
+"lever": "Open houses",
+"move": "Keep the scheduled open; promote it on Redfin and in Spanish-language social; record sign-ins.",
+"why": "Five opens with no record is a measurement problem as much as a traffic problem.",
+"priority": 3
+},
+{
+"lever": "Price",
+"move": "Hold $599,900. It is already the cheapest 3-bed in the area; re-rank is not available.",
+"why": "Further cuts give money away to buyers who are not seeing it.",
+"priority": 4
+}
+],
+"sellerSummary": "Your home is the best value among three-bedroom condos in the area, priced well below the two most recent comparable sales. It has not sold because buyers are not coming: five open houses with no visitors signing in. The likely reasons are financing eligibility for the building, photos that lead with the exterior instead of the view, and a listing headline that reads as a discount signal. We will confirm the building's loan eligibility, reshuffle the photos and remarks, and run a promoted open house. Price is not the lever here.",
+"askAgent": [
+"FHA/VA approval status and HOA reserves.",
+"Open house visitor counts and host notes.",
+"Showings and feedback.",
+"Any offers received and why they fell through."
+],
+"orlandoNote": "Michelle: find out the financing eligibility before anything else; it may be the whole story.",
+"nextPrice": 599900,
+"photoReadDetail": "First three photos are the building exterior with trees blocking it, a parked sedan, and a blue awning; one is an awkward low-angle facade. Unit photos: vacant, dark laminate, white walls, updated white kitchen with stainless. The empty living room appears three times. No view/balcony shot although top-floor. Lead with the kitchen or a window view; reduce exterior shots to one.",
+"author": "Claude, reviewed weekly",
+"voice": "Orlando Jimenez-Ford, Sales Manager"
+},
+"5394217": {
+"headline": "Two tiny lots sold with four photos of dirt",
+"primaryIssue": "product",
+"verdict": "Two adjacent 25-by-63 lots (3,150 square feet combined) at $550,000 in Cerritos, where finished homes nearby sell at $560,000 to $640,000. That math only works for a builder who can put two small homes on it, and the listing gives that builder nothing: four photos of a dirt lot with rock piles and debris, no plot plan, no zoning letter, no rendering, no utilities statement. 110 days, no reduction, no open house, estimate $511,423.",
+"photoRead": "Four frames of a dirt lot with rock piles, debris, a construction fence and neighbors' two-story homes. No survey, plat or rendering.",
+"whyStuck": [
+"Price is close to the price of a finished small home nearby; only a builder buys at this number.",
+"No buildability information for that builder.",
+"Debris and rock piles in every photo.",
+"No outreach record to builders or adjacent owners."
+],
+"challenge": [
+"What does the city allow on two 25-foot lots: one home, two homes, an ADU? Do we have it in writing?",
+"Have we called the builders who did the recent new construction within a mile?",
+"Would a $1,500 conceptual site plan from a local designer change the buyer's math?"
+],
+"moves": [
+{
+"lever": "Presentation reset",
+"move": "Clear the debris; add a plat map, aerial, a conceptual site plan or rendering and a zoning summary; rewrite remarks around the two-home scenario.",
+"why": "Land is sold on paper, not on photos of dirt.",
+"priority": 1
+},
+{
+"lever": "Targeted outreach",
+"move": "Builder and investor outreach: the agents on the 11907 168th and 16644 Pioneer sales, plus a letter to adjacent owners.",
+"why": "The buyer is a professional who is not browsing portals.",
+"priority": 2
+},
+{
+"lever": "Price band and reduction size",
+"move": "If no builder interest in 30 days, $495,000 (under the $500,000 break and near the estimate).",
+"why": "Price only after the information gap is closed.",
+"priority": 3
+}
+],
+"sellerSummary": "Your lots are priced close to what finished small homes nearby sell for, so the buyer is a builder, and builders need information we have not yet given them: what can be built, utilities, a site plan. The listing currently shows four photos of the lot with debris on it. The plan is to clear the lot, add the planning documents and a concept plan, and contact local builders directly. If that produces no interest in 30 days, we would adjust toward $495,000.",
+"askAgent": [
+"Zoning determination and whether two homes are permitted.",
+"Utilities at the street.",
+"Inquiries received and from whom.",
+"Seller's floor and timeline."
+],
+"orlandoNote": "DJ: same checklist as Elmcroft Artesia and Escondido. One land playbook, three listings.",
+"nextPrice": 550000,
+"photoReadDetail": "Vacant land: four photos of a dirt lot with rock piles, debris, a construction fence and neighboring two-story homes. No survey, no plat, no rendering. A land listing needs the lot dimensions, zoning, utilities at street, and a rendering or plot plan as photos 1 to 3.",
+"author": "Claude, reviewed weekly",
+"voice": "Orlando Jimenez-Ford, Sales Manager"
+},
+"5360703": {
+"headline": "Fairly priced desert ranch photographed with the family in it",
+"primaryIssue": "presentation",
+"verdict": "At $226 per square foot the home is 5% under the sold median and 7% under actives in a slow Apple Valley market (4.7 months of supply, 71 of 119 actives over 60 days). The price is in range; the presentation and the market are the drag. Photos show a baby gate at the entry, a toy-filled playroom, dark sectionals and the family's belongings, so the 2,740 feet and 0.61-acre lot never register. No open house, no reduction in 110 days, expires December 31.",
+"photoRead": "Wide exterior of a single-story ranch on a large dirt lot, aerial, a porch with dead shrubs. Interiors occupied: baby gate, toy-filled carpeted playroom, dark sectionals, brick fireplace. Reads cluttered; the size and lot are the assets and they are not sold.",
+"whyStuck": [
+"Slow market: 4.7 months of supply, median 77 days; five of eight competitors are cheaper.",
+"Occupied, cluttered interiors hide the square footage.",
+"No open house, no reduction, no price signal in 110 days.",
+"Lot and RV access, the differentiators, are not called out in photos."
+],
+"challenge": [
+"What does a buyer get at 19590 Red Feather for $575,000 that makes them pass on 2,740 feet here for $619,900?",
+"Can the family clear the two main rooms for one morning so we can reshoot?",
+"Who buys a 0.61-acre lot in Apple Valley: horse, RV, multigenerational? Are we speaking to them?"
+],
+"moves": [
+{
+"lever": "Presentation reset",
+"move": "Declutter the living room, family room and kitchen; reshoot those three plus a lot-line aerial with dimensions and RV access marked; lead with the aerial.",
+"why": "Size and lot are the value and they are invisible.",
+"priority": 1
+},
+{
+"lever": "Price band and reduction size",
+"move": "With the renewal, $599,000: under the $600,000 search break and below Chickasaw ($609,900) which has sat 174 days.",
+"why": "Small visible re-rank in a slow market where buyers sort by price.",
+"priority": 2
+},
+{
+"lever": "Terms",
+"move": "Advertise a seller-paid rate buydown or closing-cost credit; FHA and VA friendly.",
+"why": "High Desert buyers are payment-driven.",
+"priority": 3
+},
+{
+"lever": "Open houses",
+"move": "One Saturday open with the relaunch, advertised in Victorville and Hesperia feeds.",
+"why": "None in six months.",
+"priority": 4
+}
+],
+"sellerSummary": "Your home is priced fairly for the area, which is a slow market right now with nearly five months of inventory. What is holding it back is presentation: the photos show the house as it is lived in, and the size of the home and the 0.61-acre lot do not come through. We recommend a declutter and reshoot, an aerial that shows the lot, a move to $599,000 with the renewal, and offering a rate buydown to help buyers with the payment. Each month costs about $5,000 in carrying costs and drift.",
+"askAgent": [
+"Showings and feedback.",
+"Whether the family can prepare for a reshoot.",
+"Seller's renewal decision.",
+"RV access, well or city water, and any horse zoning."
+],
+"orlandoNote": "Michael: fair price, wrong pictures. Reshoot before the renewal.",
+"nextPrice": 599000,
+"photoReadDetail": "Wide exterior of a single-story ranch on a large dirt lot, aerial, porch with dead shrubs. Interiors occupied by a family: baby gate at the entry, toy-filled playroom with carpet, dark sectionals, brick fireplace. Rooms photographed with the family's belongings; reads cluttered and lived-in. Desert market, large lot is the asset: show the lot dimensions, RV access, and declutter two main rooms for a reshoot.",
+"author": "Claude, reviewed weekly",
+"voice": "Orlando Jimenez-Ford, Sales Manager"
+},
+"5322972": {
+"headline": "A top-floor 1-bed with no competition and twelve empty opens",
+"primaryIssue": "presentation",
+"verdict": "A 959 square foot top-floor 1-bed in a seven-unit Santa Monica building with $387 HOA, at $782 per square foot against a sold median of $832. There is no other 1-bed in its band within two miles; buyers at $750,000 are choosing 2-beds in West LA at $699,900 to $799,975. Twelve open houses, zero sign-ins, one 3% cut. The lead photo is a vertical frame of a stone path under trees with no building visible; interiors are occupied with a piano, guitar and bookshelves.",
+"photoRead": "Vertical phone-style lead of a stone path and stairs under trees; occupied living room with a piano, blue sofa, guitar and bookshelves; brown dining furniture. Light is good and floors are hardwood, but the lead is a non-starter and the first eight show no kitchen or bedroom.",
+"whyStuck": [
+"Twelve opens, zero sign-ins; traffic is not arriving.",
+"Lead photo shows no home; the first impression is a path.",
+"Competes against 2-beds at the same price in West LA.",
+"One 3% reduction in 103 days; expires February 14."
+],
+"challenge": [
+"Who pays $750,000 for a 1-bed in Santa Monica: a single professional, a downsizer, a pied-a-terre buyer? Where is that person and what do they care about (low HOA, walkability, quiet building)?",
+"Would you click this listing from the lead photo?",
+"What have twelve opens taught us? If nothing was logged, how do we change that this weekend?"
+],
+"moves": [
+{
+"lever": "Presentation reset",
+"move": "Reshoot: bright living room lead, kitchen, bedroom, bath, building exterior from the street; declutter the piano corner and shelves.",
+"why": "The current set hides the home behind a path photo.",
+"priority": 1
+},
+{
+"lever": "Positioning",
+"move": "Rewrite the first line around 959 square feet, top floor, 7-unit building, $387 HOA, walk to Montana and Wilshire; target downsizers and first-time Santa Monica buyers.",
+"why": "The low HOA and size are rare in Santa Monica 1-beds and are buried.",
+"priority": 2
+},
+{
+"lever": "Price band and reduction size",
+"move": "$729,000 if the reshoot produces showings but no offers in 21 days; under the Redfin estimate ($732,538).",
+"why": "Second step, not first; price is already under the sold median.",
+"priority": 3
+},
+{
+"lever": "Open houses",
+"move": "Pause opens until the reshoot; then one promoted open with sign-in capture.",
+"why": "Twelve opens with no record.",
+"priority": 4
+}
+],
+"sellerSummary": "Your condo is priced below the area's sold average per square foot and has a rare combination for Santa Monica: nearly 960 square feet, top floor, a small building and a low HOA. Buyers are not seeing that: the first photo shows a path rather than the home, and twelve open houses have produced no recorded visitors. The plan is a new photo shoot and a rewritten listing that leads with the strengths, followed by a promoted open house. If that produces showings but no offers within three weeks, we would move to $729,000.",
+"askAgent": [
+"Showings and feedback.",
+"Open house visitor counts.",
+"Seller's willingness to declutter for a reshoot.",
+"Parking and storage details."
+],
+"orlandoNote": "Gregory: replace the lead photo today; it is the cheapest fix on your board.",
+"nextPrice": 749800,
+"photoReadDetail": "Lead is a vertical phone-style photo of a stone path and stairs under trees (no building visible). Interiors occupied: piano, blue sofa, bookshelves, guitar; dining room with brown furniture. Light is good and floors are hardwood, but the lead photo is a non-starter and the first 8 show no kitchen (except a glimpse) or bedroom. Reshoot the exterior/entry, lead with the brightest living room frame, declutter.",
+"author": "Claude, reviewed weekly",
+"voice": "Orlando Jimenez-Ford, Sales Manager"
+},
+"5406374": {
+"headline": "Updated Fox Hills unit priced under the market and leading with a 1970s facade",
+"primaryIssue": "presentation",
+"verdict": "At $497 per square foot the unit is 13% under the sold median and both direct competitors are cheaper only because they are smaller. Six open houses, zero sign-ins, 103 days against a 68-day median, no reduction. The photo set front-loads the Diplomat building sign and a dated facade, then shows the same room staged and empty, an oak kitchen with tile counters and two 1980s bathrooms, all within the first eight. The remarks describe real updates (LVP, LED, new AC, electric fireplace) that the photo order never gets to.",
+"photoRead": "Lead is the 'Diplomat' sign and a dated facade; vacant unit with dark laminate and beige walls; one virtually staged frame beside the same room empty; oak kitchen with tile counters; two older bathrooms with shower curtains in the first eight. Weakest features first.",
+"whyStuck": [
+"Photo order leads with the building's age and the unit's two weakest rooms.",
+"Six opens with no sign-ins; buyers are not arriving.",
+"Culver City condo buyers at $629,000 are comparing to 4931 Indian Wood ($665,000, 3-bed, 8 days).",
+"No price signal in 103 days."
+],
+"challenge": [
+"Which three frames would you lead with if the goal is to get a click from a Culver City buyer scanning 40 listings?",
+"Do the bathrooms belong in the first eight at all?",
+"What are the HOA dues and what do buyers say about them?"
+],
+"moves": [
+{
+"lever": "Presentation reset",
+"move": "Reorder: staged living room, treetop view, kitchen, bedroom, then amenities; move bathrooms to the end; one exterior at most; add the pool or grounds if the complex has them.",
+"why": "The current order answers 'why not' before it answers 'why'.",
+"priority": 1
+},
+{
+"lever": "Positioning",
+"move": "First line of remarks: 'Updated, move-in ready, treetop views, central air, $X HOA, Fox Hills'; name the Culver City schools and the new rail access.",
+"why": "The buyer needs a reason to tour in one line.",
+"priority": 2
+},
+{
+"lever": "Price",
+"move": "Hold $629,000 for 21 days after the reorder; then $614,900 if showings do not convert.",
+"why": "Already under comps; fix the first impression first.",
+"priority": 3
+},
+{
+"lever": "Open houses",
+"move": "One promoted open after the reorder, sign-ins captured.",
+"why": "Six opens with no record.",
+"priority": 4
+}
+],
+"sellerSummary": "Your condo is priced below comparable sales and has real updates, but the listing shows the building's age and the two bathrooms before it shows the living room and the view. Six open houses have had no recorded visitors. We will reorder the photos and rewrite the first line of the listing to lead with the updates and the view, then run a promoted open house. If that produces showings without offers in three weeks, we would move to $614,900.",
+"askAgent": [
+"HOA dues and reserves.",
+"Open house visitor counts and comments.",
+"Showings and feedback.",
+"Complex amenities to photograph."
+],
+"orlandoNote": "Michael: a photo reorder is a 20-minute fix. Do it before the weekend.",
+"nextPrice": 629000,
+"photoReadDetail": "Lead is the \"Diplomat\" building sign and a dated 1970s facade; unit is vacant with dark laminate, beige walls, one virtually staged frame beside the same room empty, an oak kitchen with tile counters, and two 1980s bathrooms (oak vanity, shower curtain) in the first 8. The set front-loads the weakest features. Lead with the staged living room, pool/amenities if any, keep bathrooms late; price must reflect original kitchen and baths.",
+"author": "Claude, reviewed weekly",
+"voice": "Orlando Jimenez-Ford, Sales Manager"
+},
+"5407844": {
+"headline": "A 30,000-foot Bel Air slope with a 15-foot frontage",
+"primaryIssue": "product",
+"verdict": "A triangular, downsloped 30,811 square foot parcel with about 15 feet of street frontage at $110,000. The Redfin estimate is $82,259 and the two nearby land sales in 90 days closed at $130,000. Land in this radius takes 146 days median with 32 months of supply, so 103 days is not unusual; the issue is that nothing in the listing (six photos, 281 characters of remarks) answers whether a house can be built and at what cost.",
+"photoRead": "Aerial of brush, a plat map, neighbor roofs, one city-lights view frame, a street-level shot of overgrown brush at a utility pole. The view frame is the only asset and it is fourth.",
+"whyStuck": [
+"Buildability is unanswered: access, slope, geology, utilities.",
+"32 months of land supply nearby; median 146 days.",
+"Remarks are 281 characters.",
+"The view, the one selling point, is buried."
+],
+"challenge": [
+"Can a house be built here, and what would a soils report and access easement cost to answer?",
+"Who are the last three buyers of comparable Bel Air slope lots and what did they do with them?",
+"Is the realistic buyer the uphill or downhill neighbor?"
+],
+"moves": [
+{
+"lever": "Presentation reset",
+"move": "Lead with the city-lights frame; add a topo overlay, the access route, and a one-page buildability summary (zoning, slope, utilities, any prior permits).",
+"why": "Land buyers need the answers before they call.",
+"priority": 1
+},
+{
+"lever": "Targeted outreach",
+"move": "Letters to the adjoining owners and to the hillside builders active in 90049.",
+"why": "Neighbors buy slope lots to protect views; builders buy them if access works.",
+"priority": 2
+},
+{
+"lever": "Price",
+"move": "Hold $110,000 while information is added; if no inquiries in 45 days, $89,000.",
+"why": "Comparable sales at $130,000 support holding if the story improves.",
+"priority": 3
+}
+],
+"sellerSummary": "Hillside lots in Bel Air take a long time to sell, and yours has the additional questions of a narrow frontage and a downslope. Buyers need to know whether and how it can be built on before they will make an offer, and the listing does not yet answer that. The plan is to add the planning information and a view-first photo set, and to contact the neighbors and hillside builders directly. Price is reasonable against the nearby sales for now.",
+"askAgent": [
+"Access and easement situation.",
+"Any soils or survey work on file.",
+"Inquiries received.",
+"Seller's goal and timeline."
+],
+"orlandoNote": "Gregory: this is a patience listing. Make it informational and let the neighbors know it is for sale.",
+"nextPrice": 110000,
+"photoReadDetail": "Vacant hillside lot: aerial of brush, a plat map, neighbor roofs, a city-lights view frame, and a street-level shot of overgrown brush at a utility pole. Only 6 photos. The one asset (the view) is photo 4; lead with it. Land buyers need the survey, slope, utilities, and buildability story in the remarks and supplements.",
+"author": "Claude, reviewed weekly",
+"voice": "Orlando Jimenez-Ford, Sales Manager"
+},
+"5383120": {
+"headline": "Main house plus permitted JADU, priced under the market, expires in two days",
+"primaryIssue": "exposure",
+"verdict": "A 2,386 square foot single-story with a permitted 426 square foot JADU on a 9,892 square foot lot at $419 per square foot, 28% under the sold median within two miles ($584). Three of eight direct competitors are holding open houses; this one has held none in six months. No reduction in 100 days, expiration December 7. The lead photo has power lines across the frame and a dry front yard; four of the first eight are aerials showing bare dirt in the back. A home this far under the comps with no traffic is a marketing and access problem.",
+"photoRead": "Wide exterior with power lines cutting the top third and a dry yard; the gray ranch with red door reads well in frame 3; four aerials show a pool and a large bare-dirt backyard; no interior in the first eight of 29.",
+"whyStuck": [
+"No open house in six months while three competitors hold them.",
+"Lead frame and aerials highlight deferred landscaping.",
+"Zero interiors in the opening set; the JADU is never shown.",
+"Expires in two days with no price signal in 100 days."
+],
+"challenge": [
+"What does the seller expect to happen in a renewal if nothing about the marketing changes?",
+"The JADU is the headline: which photo shows it?",
+"Three competitors are open this weekend. Why are we not?"
+],
+"moves": [
+{
+"lever": "Exposure",
+"move": "Renew and relaunch with two consecutive weekend opens, broker preview, and a Spanish and English social push targeting Whittier and Pico Rivera multigenerational buyers.",
+"why": "Priced 28% under comps and dark.",
+"priority": 1
+},
+{
+"lever": "Presentation reset",
+"move": "Reorder: red-door porch, living room, kitchen, JADU interior, pool, then one aerial; green the lawn (sod or retouch) and reshoot the lead without the power lines.",
+"why": "The first frame is doing damage.",
+"priority": 2
+},
+{
+"lever": "Positioning",
+"move": "First line: 'Updated single-story plus permitted JADU on nearly 10,000 square feet'; include a rent estimate for the JADU.",
+"why": "The product is multigenerational and income; say so.",
+"priority": 3
+},
+{
+"lever": "Price",
+"move": "Hold $999,000 through the relaunch; this is already the best value in the set.",
+"why": "Re-rank is not needed; traffic is.",
+"priority": 4
+}
+],
+"sellerSummary": "Your home is priced well below what comparable homes nearby have sold for, and the permitted second unit is a real advantage. It has not sold because it has not been shown: no open houses while three competing homes hold them, and photos that lead with power lines and a dry yard instead of the home and the JADU. With the renewal we will relaunch with new lead photos, open houses on two consecutive weekends, and a listing that leads with the second unit. We are not recommending a price change.",
+"askAgent": [
+"Renewal decision and showing availability.",
+"Showings and feedback to date.",
+"JADU rent potential and whether it is occupied.",
+"Seller's willingness to sod or retouch the lawn."
+],
+"orlandoNote": "Abdiel: the number is right. Renewal must come with opens and new lead photos or we are repeating the last 100 days.",
+"nextPrice": 999000,
+"photoReadDetail": "Lead is a wide exterior with power lines cutting across the top third and a dry, partly dead front yard with a raised bed; the gray ranch with red door reads well in photo 3. Aerials (4 of first 8) show a pool and a large bare-dirt backyard and neighbors' lots, which highlights deferred landscaping. No interior in first 8. Reorder: red-door porch first, then interiors; retouch lawn or green it; drop two of four aerials.",
+"author": "Claude, reviewed weekly",
+"voice": "Orlando Jimenez-Ford, Sales Manager"
+},
+"5408733": {
+"headline": "One photo, stale public record, expires in two days",
+"primaryIssue": "exposure",
+"verdict": "A 1,500 square foot 2-bed on Laurel Canyon at $643 per square foot, 33% under the area's sold median ($966). The Redfin record we matched for this address shows one photo and an old REO remark, so either the listing is not syndicating or the public record is wrong. Either way the public cannot see the home. Two reductions ($999,999 to $965,000), no open house, expiration December 7. The direct competitors at this price in 90046 are 500 to 1,089 square foot condos and cottages; a 1,500 foot house at $965,000 should be the obvious pick.",
+"photoRead": "Photos were not cached for review; the public record shows a single image.",
+"whyStuck": [
+"Public record shows one photo and stale remarks; the listing may not be syndicating.",
+"No open house; expires in two days.",
+"Laurel Canyon Blvd frontage (traffic noise) needs to be addressed in the marketing.",
+"Two reductions have not produced traffic, which points to exposure, not price."
+],
+"challenge": [
+"What does a buyer see on Redfin and Zillow for this address today? Is it our listing?",
+"What is the condition and the ADU or expansion story on a 5,800 foot lot?",
+"How are we handling the boulevard: twilight shots from the back, a sound note, a staged yard?"
+],
+"moves": [
+{
+"lever": "Exposure",
+"move": "Fix syndication and the public record (photos, remarks, status); relaunch with the renewal and 25-plus photos.",
+"why": "The home is not visible.",
+"priority": 1
+},
+{
+"lever": "Presentation",
+"move": "Shoot the private side: rear yard, interior light, canyon context; lead with them.",
+"why": "Boulevard frontage is the objection; sell what is behind the gate.",
+"priority": 2
+},
+{
+"lever": "Open houses",
+"move": "Two opens with the relaunch; broker preview.",
+"why": "None held.",
+"priority": 3
+},
+{
+"lever": "Price",
+"move": "Hold $965,000 through the relaunch; already far under comps.",
+"why": "Price is not the constraint.",
+"priority": 4
+}
+],
+"sellerSummary": "Your home is priced about a third below what similar homes in the area have sold for, yet it is not showing properly on the public sites: the record buyers see has one photo and outdated text. Until that is fixed, price changes do nothing. With the renewal we will correct the listing, add a full photo set that shows the private side of the property, and hold open houses. We are not recommending a further price change now.",
+"askAgent": [
+"What the public listing shows and why.",
+"Condition, occupancy and any ADU or permit story.",
+"Showings since the November reduction.",
+"Renewal decision."
+],
+"orlandoNote": "Amy: the public record is broken. Nothing else matters until it is fixed.",
+"nextPrice": 965000,
+"photoReadDetail": null,
+"author": "Claude, reviewed weekly",
+"voice": "Orlando Jimenez-Ford, Sales Manager"
+},
+"5414603": {
+"headline": "Designer townhome, 58 photos, no opens, slow Santa Monica condo market",
+"primaryIssue": "price",
+"verdict": "A magazine-quality renovation at $716 per square foot, 15% under the sold median and in line with its nearest competitor (1436 20th #9, same price, 1,410 feet, 44 days). Presentation is as good as it gets. The constraint is the segment: 9.4 months of supply for this product within two miles, only 7 sales in 90 days, and no open house held in six months. A $31,000 trim did not change the buyer's calculation. The sheet's predicted close ($999,000) is above list, so the data says the price is fair; the market says the buyer pool is small.",
+"photoRead": "Professionally staged: warm wood slat wall, white boucle furniture, oak stairs, patio with acapulco chairs. Excellent and consistent. The first eight are five angles of one living room; 58 photos total is heavy.",
+"whyStuck": [
+"9.4 months of supply and 7 sales in 90 days for this product.",
+"No open house in six months despite a showpiece interior.",
+"Competes directly with 1436 20th #9 at the same price with more square footage.",
+"Buyers at $950,000 are also seeing 3-bed condos in West LA at $995,000 (1320 Princeton)."
+],
+"challenge": [
+"This is the best-presented unit on your board. Why has it never been open?",
+"Which five photos do the work? Cut the set to 30.",
+"What would make a buyer choose 1,325 renovated feet here over 1,410 feet at 20th St for the same money?"
+],
+"moves": [
+{
+"lever": "Open houses and events",
+"move": "Broker open with the designer present, then two weekend opens; promote on design-focused social.",
+"why": "A design product sells in person; it has never been shown that way.",
+"priority": 1
+},
+{
+"lever": "Price band and reduction size",
+"move": "$899,000: under the $900,000 break, under both 20th and Euclid, and the clear value of the set.",
+"why": "A trim did not register; a re-rank will.",
+"priority": 2
+},
+{
+"lever": "Presentation",
+"move": "Cut to 30 photos and vary the first eight: living, kitchen, primary, patio, bath, stairs, exterior.",
+"why": "Five angles of one room in the opening set wastes attention.",
+"priority": 3
+},
+{
+"lever": "Terms",
+"move": "Seller-paid 2-1 buydown advertised in remarks.",
+"why": "Payment relief for a buyer stretching into Santa Monica.",
+"priority": 4
+}
+],
+"sellerSummary": "Your home is presented beautifully and is priced below the area's sold average per square foot. The challenge is the market for condos and townhomes in Santa Monica right now: about nine months of inventory and few sales, with a nearly identical competitor at the same price. We recommend a broker open and two public open houses to show the home in person, trimming the photo set so the best frames lead, and a move to $899,000 to become the clear value in the group. Each month costs about $7,600 in carrying costs and drift.",
+"askAgent": [
+"Showings and feedback versus 20th St.",
+"HOA dues and reserves.",
+"Seller's floor and timeline.",
+"Whether the designer will participate in a broker open."
+],
+"orlandoNote": "Gregory: best product on your board and it has never been open. Fix that this weekend.",
+"nextPrice": 899000,
+"photoReadDetail": "Professionally staged, magazine-quality: warm wood slat wall, white boucle furniture, oak stairs, patio with acapulco chairs. Photos are excellent and consistent. 58 photos is heavy; the first 8 are 5 angles of the same living room. Presentation is not the problem; this is price/HOA/competition.",
+"author": "Claude, reviewed weekly",
+"voice": "Orlando Jimenez-Ford, Sales Manager"
+},
+"5395529": {
+"headline": "Mar Vista house on a 2,499-foot lot: buyers cannot tell what it is",
+"primaryIssue": "presentation",
+"verdict": "At $721 per square foot the home is 33% under the sold median within two miles ($1,074) and cheaper per foot than six of eight competitors. That gap is the lot (2,499 square feet) and the boulevard. The photo set makes it worse: six of eight frames are the same kitchen and living space with a large sectional and TV; no exterior, no bedroom, no yard, no sense of whether this is a house, a townhome or an ADU. No open house in six months, no reduction in 100 days.",
+"photoRead": "Remodeled open plan with a white kitchen, glass tile backsplash and LVP; lived-in with a large grey sectional and a TV dominating the lead. Six of eight frames show the same space. No exterior, bedroom or outdoor area.",
+"whyStuck": [
+"Photos never establish the property type, the exterior or the outdoor space.",
+"Sawtelle Blvd frontage and a 2,499-foot lot are the objections and are not addressed.",
+"No open house in six months in a market with 29 new listings in two weeks.",
+"No reduction in 100 days."
+],
+"challenge": [
+"If you had 10 seconds with a buyer scrolling, what frame tells them this is a 4-bed house in Mar Vista at $1.479M?",
+"What is the outdoor space, and how do you make 2,499 feet feel like enough?",
+"Have you listened to the street from the primary bedroom at 8 a.m.? What is the honest answer to the noise question?"
+],
+"moves": [
+{
+"lever": "Presentation reset",
+"move": "Reshoot: exterior, the entry, each bedroom, the outdoor space (styled), twilight; vary the first eight; add a floor plan.",
+"why": "Buyers cannot tell what they are looking at.",
+"priority": 1
+},
+{
+"lever": "Positioning",
+"move": "Lead remarks with '4 beds, 3 baths, 2,050 square feet, fully refreshed, walk to Mar Vista Farmers Market'; address the lot honestly as low-maintenance.",
+"why": "Give the buyer the frame before they find the objection.",
+"priority": 2
+},
+{
+"lever": "Open houses",
+"move": "Two opens plus a broker caravan.",
+"why": "None in six months; 29 new listings nearby in two weeks compete for the same weekends.",
+"priority": 3
+},
+{
+"lever": "Price band and reduction size",
+"move": "If the reshoot produces showings but no offers in 21 days, $1,399,000 (under the $1.4M break and under 11010 Braddock).",
+"why": "Second step; price is already low per foot.",
+"priority": 4
+}
+],
+"sellerSummary": "Your home is priced well below the area's sold average per square foot, which reflects the small lot and the boulevard. The listing's photos do not yet show buyers what the property is: nearly every frame is the same kitchen and living space, with no exterior, bedrooms or outdoor area. The plan is a full reshoot with a floor plan, a rewritten listing that leads with the four bedrooms and the refresh, and two open houses. If that produces showings without offers in three weeks, we would move to $1,399,000.",
+"askAgent": [
+"Showings and feedback, especially on noise and the lot.",
+"Outdoor space description and parking.",
+"Seller's availability for a reshoot.",
+"Redfin views and saves."
+],
+"orlandoNote": "Heidi: the photos are the whole conversation this week.",
+"nextPrice": 1479000,
+"photoReadDetail": "Remodeled open-plan with white kitchen, glass tile backsplash, range hood, LVP floors; lived-in with large grey sectional and a TV that dominates the lead photo. Six of eight frames are the same kitchen/living space. No exterior, no bedroom, no yard; a buyer cannot tell what the property is (house? ADU? lot?). Sawtelle Blvd frontage (traffic) likely the objection; photos should sell the private side of the home.",
+"author": "Claude, reviewed weekly",
+"voice": "Orlando Jimenez-Ford, Sales Manager"
+},
+"5321901": {
+"headline": "One photo, $799,000, two units",
+"primaryIssue": "exposure",
+"verdict": "A 4-bed, 2-bath two-story with a detached 1-bed ADU (permit status unverified) at $366 per square foot, 38% under the area's sold median, and the listing has one photo. One. Ninety-six days, no open house, no reduction, expiration December 29. Nothing else about this listing matters until it is photographed. The remarks are good; nobody reads remarks on a one-photo listing.",
+"photoRead": "The listing has a single photo: a street shot of a small older home behind a white picket fence and a chain-link gate under a large tree. One photo at $799,000 signals an unshowable property or an unserious seller.",
+"whyStuck": [
+"One photo.",
+"No open house in six months.",
+"ADU permit status unknown, which blocks financing conversations.",
+"No price signal in 96 days."
+],
+"challenge": [
+"Why is there one photo: tenants, condition, access, or a shoot that never happened?",
+"Is the ADU permitted? If not, how do we present it honestly without killing the value?",
+"Would you show this listing to your own buyer from its online presence?"
+],
+"moves": [
+{
+"lever": "Presentation reset",
+"move": "Full photo shoot of both structures, a floor plan, an aerial; 25-plus photos; relaunch.",
+"why": "A one-photo listing is not on the market in any real sense.",
+"priority": 1
+},
+{
+"lever": "Data",
+"move": "Pull the permit history on the ADU and state it plainly in remarks; add rents or rent estimates.",
+"why": "Multigenerational and investor buyers need the answer up front.",
+"priority": 2
+},
+{
+"lever": "Open houses",
+"move": "Two opens after the shoot.",
+"why": "None held.",
+"priority": 3
+},
+{
+"lever": "Price",
+"move": "Hold $799,000; already 38% under comps per foot.",
+"why": "Price is not the problem.",
+"priority": 4
+}
+],
+"sellerSummary": "Your property is priced far below what comparable homes nearby have sold for, but the listing has only one photo and has had no open houses, so buyers have no way to evaluate it. The plan is a complete photo shoot of the main house and the second unit, confirmation of the second unit's permit status, a relaunch, and open houses. We are not recommending a price change.",
+"askAgent": [
+"Why only one photo and when the shoot can happen.",
+"ADU permit status and occupancy.",
+"Showings and inquiries to date.",
+"Seller's renewal decision."
+],
+"orlandoNote": "Heidi: one photo at $799,000. I need the shoot scheduled before our 1:1.",
+"nextPrice": 799000,
+"photoReadDetail": "The listing has ONE photo: a street shot of a small older home behind a white picket fence and a chain-link gate, with a large tree shading it. One photo at $799K tells buyers the seller is not serious or the property is unshowable. Full shoot or pull the listing until it can be presented.",
+"author": "Claude, reviewed weekly",
+"voice": "Orlando Jimenez-Ford, Sales Manager"
+},
+"5418234": {
+"headline": "Priced at the sold median against six cheaper neighbors",
+"primaryIssue": "price",
+"verdict": "A 1,187 square foot Century City-adjacent 2-bed at $716 per square foot, right at the area's sold median ($708) but above six of eight direct competitors, including two in the same Fox Hills Drive cluster at $548 and $661 per foot with more space. The building's own recent sale (#305 at 2332 Fox Hills, 1,682 feet) closed at $547 per foot. Ninety-four days, no reduction, no open house. The photo set is competent but repeats the living room five times and shows no kitchen, bedroom or view in the first eight.",
+"photoRead": "Living room from a corner with a grey sectional, repeated five times from different angles; a vertical balcony frame with black bars; dining area. No kitchen close-up, bedroom, view or amenities in the first eight of 35.",
+"whyStuck": [
+"Six of eight direct competitors are cheaper; the same-street units are bigger and cheaper per foot.",
+"No reduction in 94 days; no open house.",
+"Photo set repeats one room and never shows the building's amenities.",
+"213 actives within two miles and 30 new in two weeks: buyers have options."
+],
+"challenge": [
+"Put ours next to 2307 Fox Hills #102 ($749,000, 1,366 feet). What is the buyer's reason to pay $100,000 more for 180 fewer feet?",
+"What does the building offer (pool, gym, guard) that the photos never mention?",
+"Why no open house in a building where opens are easy to host?"
+],
+"moves": [
+{
+"lever": "Price band and reduction size",
+"move": "$799,000: under the $800,000 break, under #103 across the street, and aligned with the building's $547-to-$661 per foot range.",
+"why": "At the sold median with six cheaper peers, the home does not rank.",
+"priority": 1
+},
+{
+"lever": "Presentation reset",
+"move": "Vary the first eight: living, kitchen, primary, bath, balcony view (horizontal), pool or amenities, lobby; drop the duplicates.",
+"why": "Repetition wastes the buyer's attention.",
+"priority": 2
+},
+{
+"lever": "Open houses",
+"move": "Two Sunday opens; promote to Century City renters.",
+"why": "None held in six months.",
+"priority": 3
+},
+{
+"lever": "Terms",
+"move": "Seller-paid HOA for 12 months, advertised.",
+"why": "HOA is the objection for first-time buyers at this price.",
+"priority": 4
+}
+],
+"sellerSummary": "Your condo is priced at the area average per square foot, but six of the eight most comparable listings are cheaper, including two on your own street that offer more space for less. The building's most recent sale was also lower per foot. We recommend moving to $799,000 so the home ranks as the value in its group, refreshing the photo order to show the kitchen, bedrooms and amenities, and holding open houses on the next two Sundays. Each month costs roughly $6,800 in carrying costs and drift.",
+"askAgent": [
+"Showings and feedback versus the Fox Hills competitors.",
+"HOA dues and amenities.",
+"Seller's floor.",
+"Redfin views and saves."
+],
+"orlandoNote": "Gregory: the street-level comparison is the whole conversation. Bring the two Fox Hills listings to the seller side by side.",
+"nextPrice": 799000,
+"photoReadDetail": "Lead photo is the living room from a corner with grey sectional and dark rug; competent but generic and the same room is repeated 5 times in the first 8 (several near-duplicate angles). One balcony shot is a vertical phone-style frame with black bars. First 8 photos give no kitchen close-up, no bedroom, no view, no building amenities. Order and variety problem, not quality.",
+"author": "Claude, reviewed weekly",
+"voice": "Orlando Jimenez-Ford, Sales Manager"
+},
+"5415498": {
+"headline": "Expired yesterday: a Montana Ave 1-bed priced above every neighbor",
+"primaryIssue": "price",
+"verdict": "A 591 square foot Brentwood 1-bed at $808 per square foot, 19% above the sold median and the highest per foot among six direct competitors; the building's own #114 sold in September at $496 per foot and the Rochester Ave units sold at $558 to $578. Two token cuts ($1,000 and $500) in 93 days. No open house. The listing expired December 4. Photos lead with four building and signage frames; the unit reads cluttered (desk, bikes, rolling racks).",
+"photoRead": "First four frames are the building exterior, the Montana Terrace sign, stairs and a dark lobby door; the unit appears at frame 5: a bright, compact living and kitchen area with hardwood and a lot of furniture (desk, bikes, racks). Reads cluttered.",
+"whyStuck": [
+"Highest $/sf in its set; 19% above sold comps; the building's own sale was $496 per foot.",
+"Two reductions totaling $1,500 read as noise.",
+"Expired; no open house held.",
+"Photo order delays the unit to frame 5 and shows clutter."
+],
+"challenge": [
+"What is the argument for $808 per foot when the building sold a 2-bed at $496 and Rochester 1-beds sell at $558 to $578?",
+"If the seller relists, what changes: price, photos, both?",
+"Who is the buyer for a 591-foot pied-a-terre on Montana, and have we told the Brentwood renter population it exists?"
+],
+"moves": [
+{
+"lever": "Price band and reduction size",
+"move": "Relist at $449,000: under the $450,000 break, under 10751 Wilshire ($464,000, 9 days) and in line with the Rochester sales.",
+"why": "A real re-rank is the only move that changes the outcome.",
+"priority": 1
+},
+{
+"lever": "Presentation reset",
+"move": "Declutter and reshoot; lead with the brightest interior; one exterior frame.",
+"why": "The unit's light is its best feature and it is hidden.",
+"priority": 2
+},
+{
+"lever": "Positioning",
+"move": "Remarks: 'Walk to Montana Ave; pied-a-terre or first home; HOA $X; parking'; target Brentwood renters with a payment comparison.",
+"why": "Gives the small-unit buyer a reason.",
+"priority": 3
+},
+{
+"lever": "Open houses",
+"move": "One Saturday open on relaunch.",
+"why": "None held.",
+"priority": 4
+}
+],
+"sellerSummary": "Your condo expired yesterday after 93 days at a price per square foot roughly 19% above what comparable units nearby, including one in your own building, have sold for. Two small reductions did not change how buyers ranked it. If you relist, we recommend $449,000, which places the unit under the newest competitor and in line with recent sales, together with decluttered new photos that lead with the unit's light. Each month costs about $3,800 in carrying costs and drift.",
+"askAgent": [
+"Seller's decision on relisting.",
+"Showings and feedback.",
+"HOA dues and parking.",
+"Owner Dashboard views over the listing period."
+],
+"orlandoNote": "Reza: the relist decision is this week. Go in with $449,000 and the reshoot, not a renewal at the same number.",
+"nextPrice": 449000,
+"photoReadDetail": "First 4 photos are exterior and building signage (Montana Terrace), stairs, and a dark lobby door. Buyer doesn't see the unit until photo 5. Unit photos show a bright, compact living/kitchen with hardwood and a lot of furniture (desk, bikes, rolling racks) that reads cluttered. Lead should be the brightest interior; declutter and reshoot or crop. 26 photos.",
+"author": "Claude, reviewed weekly",
+"voice": "Orlando Jimenez-Ford, Sales Manager"
+},
+"5423203": {
+"headline": "Mandeville Canyon ranch priced 23% over the solds, expires in three days",
+"primaryIssue": "price",
+"verdict": "A 2,615 square foot 1957 ranch on 18,855 square feet at $860 per square foot: 12% under the active median but 23% above the sold median ($701) and 17% above the Redfin estimate ($1.92M). Only 17 sales in 90 days within two miles, 9.2 months of supply, 29 of 52 actives over 60 days, and four direct competitors on Mandeville Canyon Road itself between $1.999M and $2.3M. Expires December 8. No open house. The sheet shows an original price of $1,250,000, which looks like a data error and should be corrected before any seller conversation. Photos are strong inside and weak outside: the lead is a street-level shot dominated by a tree.",
+"photoRead": "Lead is a flat street-level exterior dominated by a large tree; the house reads small and set back. Interiors are strong: vaulted ceilings, skylights, stone fireplace, wide-plank hardwood, a wall of glass to greenery. The great room should lead. No twilight or aerial in the first eight of 49.",
+"whyStuck": [
+"Price per foot is 23% above sold comps and 17% above the estimate in a segment with 9 months of supply.",
+"Four competitors on the same road between $1.999M and $2.3M.",
+"No open house; expires in three days.",
+"Lead photo undersells a canyon estate."
+],
+"challenge": [
+"Three of the four houses on this road listed below us have been here 34 to 47 days. What is our story for more money than 3820 Mandeville with 4 beds at $2.3M?",
+"The estimate is $1.92M and 2900 Mandeville sold at $878 per foot for a smaller house in September. Which comp does the seller believe, and why?",
+"Renewal is in three days. What are you proposing?"
+],
+"moves": [
+{
+"lever": "Price band and reduction size",
+"move": "Relist at $1,995,000: under the $2M break, under 3588 Mandeville, and near the estimate.",
+"why": "In a 9-month-supply segment, only a visible re-rank creates urgency.",
+"priority": 1
+},
+{
+"lever": "Presentation reset",
+"move": "Lead with the great room, then a twilight exterior and an aerial of the lot; move the tree-dominated street shot later.",
+"why": "The interior is the product; the exterior frame hides it.",
+"priority": 2
+},
+{
+"lever": "Open houses and outreach",
+"move": "Broker open plus two Sunday opens; call the agents from the 2900 Mandeville and 979 Casiano sales.",
+"why": "None held; the buyer pool is small and known.",
+"priority": 3
+},
+{
+"lever": "Data",
+"move": "Correct the original price on the sheet (shows $1,250,000).",
+"why": "A wrong anchor undermines the seller conversation.",
+"priority": 4
+}
+],
+"sellerSummary": "Your home shows beautifully inside, but it is priced about 23% above what comparable canyon homes have actually sold for, and four other homes on Mandeville Canyon Road are listed between $1.999M and $2.3M. The segment is slow: about nine months of inventory and only 17 sales in three months. With the renewal we recommend relisting at $1,995,000, leading the photos with the great room and a twilight exterior, a broker open and two public opens, and direct outreach to the agents who closed the recent canyon sales. Each month costs about $18,000 in carrying costs and drift.",
+"askAgent": [
+"Renewal decision and the seller's floor.",
+"Showings and feedback.",
+"Confirm the original list price (sheet shows $1,250,000).",
+"Any offers received."
+],
+"orlandoNote": "Amy: the number has to move with the renewal. The four neighbors on the same road are the seller's competition, not the estimate.",
+"nextPrice": 1995000,
+"photoReadDetail": "Lead photo is a street-level exterior dominated by a large tree, flat light, house reads small and set back. Interiors are strong: vaulted ceilings, skylights, stone fireplace, wide-plank hardwood, wall of glass to greenery, tasteful staging. The strongest room (great room with fireplace and windows) should lead; current lead undersells a $2.25M canyon home. No twilight, no aerial in first 8. 49 photos.",
+"author": "Claude, reviewed weekly",
+"voice": "Orlando Jimenez-Ford, Sales Manager"
+},
+"5392661": {
+"headline": "Ocean Blvd corner unit with no comparable competition and no opens",
+"primaryIssue": "exposure",
+"verdict": "A 1,852 square foot 3-bed corner unit in a 2003 oceanfront building at $594 per square foot. There is no other 3-bed in its band within two miles; the two area sales in 90 days were a 2-bed at $780 per foot (20 38th Pl) and a 4-bed townhome at $456. The Redfin estimate ($1.07M) is 2.5% under list. The photos are good and include an ocean aerial. Eighty-seven days, no reduction, no open house. In a thin segment with no direct competitor, the listing has to generate its own traffic, and it has not tried.",
+"photoRead": "Bright living room lead, an aerial showing the beach a block away, navy furniture, white kitchen with granite; the dining room appears three times. Floors have an orange-maple tone that dates the unit. Photos are fine.",
+"whyStuck": [
+"Thin segment: no direct competitor, two sales in 90 days, so there is no natural traffic to borrow.",
+"No open house in six months in a building where opens draw walk-ins from Ocean Blvd.",
+"No price signal in 87 days.",
+"Maple floors and traditional furnishings date the unit against the 2999 E Ocean competitor."
+],
+"challenge": [
+"Who buys a 3-bed on Ocean Blvd at $1.1M: downsizers from Belmont Shore, Orange County second-home buyers? Where are they seeing this listing?",
+"Have we held a single open in a building that gets foot traffic from the beach path?",
+"What would the unit look like with a lighter rug, less furniture and a view-forward lead photo?"
+],
+"moves": [
+{
+"lever": "Open houses",
+"move": "Two Saturday opens with signage on Ocean Blvd and the beach path; broker open.",
+"why": "The building generates walk-ins; none captured yet.",
+"priority": 1
+},
+{
+"lever": "Targeted outreach",
+"move": "Send the listing to Belmont Shore and Naples listing agents (downsizer pipeline) and to the agents on the 20 38th Pl sale.",
+"why": "The buyer pool is specific and reachable.",
+"priority": 2
+},
+{
+"lever": "Presentation",
+"move": "Lead with the ocean aerial or a window-view frame; light staging refresh (rug, fewer pieces); cut dining duplicates.",
+"why": "Date the unit less.",
+"priority": 3
+},
+{
+"lever": "Price band and reduction size",
+"move": "$1,075,000 if 21 days of opens and outreach produce showings but no offers; matches the estimate.",
+"why": "Second step in a segment with no re-rank target.",
+"priority": 4
+}
+],
+"sellerSummary": "Your home is a rare product, a three-bedroom corner unit in an oceanfront building, and there is no comparable competing listing nearby. That also means the listing has to create its own traffic, and so far it has not had an open house. The plan is open houses on the next two Saturdays with signage on Ocean Blvd, direct outreach to the agents who work with downsizers in Belmont Shore and Naples, and a light refresh of the photo order. If that produces showings without offers in three weeks, we would move to $1,075,000.",
+"askAgent": [
+"Showings and feedback.",
+"HOA dues, parking count and view direction.",
+"Building rules on open houses and signage.",
+"Redfin views and saves."
+],
+"orlandoNote": "Paul: no competition means no borrowed traffic. Two opens and the downsizer outreach before any price talk.",
+"nextPrice": 1100000,
+"photoReadDetail": "Good set: bright living room, aerial showing the beach and ocean a block away, navy furniture, white kitchen with granite. Dining room shown three times. Lead could be the ocean aerial or a window view; floors have an orange-maple tone that dates the unit. Photos are fine; focus on HOA, parking, view direction, and price per foot vs the building's recent sales.",
+"author": "Claude, reviewed weekly",
+"voice": "Orlando Jimenez-Ford, Sales Manager"
+},
+"5418361": {
+"headline": "Unaddressed hillside lot with no data on the sheet",
+"primaryIssue": "data",
+"verdict": "A $200,000 land listing with no usable address ('0 Bronholly Dr'), no zip, no photos and no geocode, so no market read is possible from the data we have. The Redfin estimate is $177,027. At 86 days it is within normal land timelines, but a listing we cannot locate on a map is a listing buyers cannot find either.",
+"photoRead": "No photos could be pulled.",
+"whyStuck": [
+"No parcel address or APN on the sheet; cannot be mapped.",
+"No photos or remarks visible.",
+"Land buyers need buildability information that is absent."
+],
+"challenge": [
+"What is the APN and the nearest street address? Does the MLS listing carry a map pin that lands on the parcel?",
+"What can be built and what is the access?",
+"Who are the adjacent owners?"
+],
+"moves": [
+{
+"lever": "Data and presentation",
+"move": "Add APN, map pin, plat, aerial, zoning and access to the listing; confirm it maps correctly on Redfin and Zillow.",
+"why": "An unmappable lot is invisible.",
+"priority": 1
+},
+{
+"lever": "Targeted outreach",
+"move": "Letters to adjacent owners.",
+"why": "Hillside lots sell to neighbors first.",
+"priority": 2
+}
+],
+"sellerSummary": "Your lot is listed without a locatable address or photos, which means buyers cannot find it on the map-based sites they search. The first step is to add the parcel number, a map pin, an aerial and the planning facts, and to reach the neighboring owners directly.",
+"askAgent": [
+"APN and map pin.",
+"Zoning, slope and access.",
+"Inquiries received."
+],
+"orlandoNote": "DJ: part of the land checklist. Address first.",
+"nextPrice": 200000,
+"photoReadDetail": null,
+"author": "Claude, reviewed weekly",
+"voice": "Orlando Jimenez-Ford, Sales Manager"
+},
+"5419122": {
+"headline": "Westwood penthouse at the sold median after a real 10.7% cut; now compete on presentation",
+"primaryIssue": "presentation",
+"verdict": "After a $150,000 cut the unit is at $703 per square foot, exactly the active median and 3.7% above the sold median: price is now in range. What remains is execution: no open house in six months, a building-exterior lead photo, and three direct competitors including 1850 Midvale (same team, same block, 124 days). 1735 Malcolm Unit H just listed two days ago at $1,295,000. Expires December 31.",
+"photoRead": "Only the lead was reviewable: a handsome Spanish-style building with balconies and good landscaping. Acceptable as a lead; the unit's 35 photos were not reviewable this week.",
+"whyStuck": [
+"No open house in six months.",
+"Three direct competitors within the band, one new this week.",
+"Days on market 1.5x the area median; expires in 26 days.",
+"The Hollywood-sign and mountain glimpses in the remarks need a photo to back them."
+],
+"challenge": [
+"Price is fixed. What are the three things you will do in the next 14 days that you did not do in the last 86?",
+"Ours and 1850 Midvale are both Redfin listings on the same block at the same price. How do we present them as different products rather than split one buyer?",
+"Where is the view photo?"
+],
+"moves": [
+{
+"lever": "Open houses",
+"move": "Two Sunday opens before the renewal; coordinate with Midvale so they are not the same hour.",
+"why": "None held; the price work is done.",
+"priority": 1
+},
+{
+"lever": "Presentation",
+"move": "Lead with the two-level living space and a view frame; add a floor plan.",
+"why": "Penthouse buyers buy the layout and the view.",
+"priority": 2
+},
+{
+"lever": "Positioning",
+"move": "Differentiate from Midvale in remarks: two-story penthouse, private, Jacaranda street; Midvale is the end-unit townhome.",
+"why": "Two Redfin listings on one block should widen the net, not split it.",
+"priority": 3
+},
+{
+"lever": "Terms",
+"move": "Seller-paid 1-year HOA.",
+"why": "A small sweetener at parity pricing.",
+"priority": 4
+}
+],
+"sellerSummary": "Your reduction in October brought the home in line with the market: it is now priced at the area average per square foot. The work from here is exposure. The home has not had an open house, a very similar competitor listed this week, and the photos do not yet show the view the listing describes. We will hold open houses on the next two Sundays, lead with the two-level living space and the view, and add a floor plan. We are not recommending a further price change before the renewal.",
+"askAgent": [
+"Showings and feedback since the October cut.",
+"HOA dues and parking.",
+"Renewal decision.",
+"Photos of the view."
+],
+"orlandoNote": "Reza: the number is right now. Opens and the view photo before the renewal.",
+"nextPrice": 1249000,
+"photoReadDetail": "Only the lead could be reviewed: a handsome Spanish-style building facade with balconies, well-kept landscaping. Fine as a lead for a building with curb appeal; the unit itself (35 photos) was not reviewable this week.",
+"author": "Claude, reviewed weekly",
+"voice": "Orlando Jimenez-Ford, Sales Manager"
+},
+"5418366": {
+"headline": "Malibu-addressed acre near Agua Dulce: price with no comps and no photos",
+"primaryIssue": "product",
+"verdict": "A 44,689 square foot lot at $950,000 with no photos or remarks visible on Redfin. The geocode and the substitute set (Santa Clarita and Agua Dulce homes) say this parcel is in the 91390 area, not coastal Malibu; the 'Malibu' city field on the sheet may be pulling buyers who are looking for the wrong thing and repelling the right ones. Nearby land has a 263-day median and no sales in 90 days. The Redfin estimate is $878,320.",
+"photoRead": "No photos could be pulled.",
+"whyStuck": [
+"No photos or remarks on the public listing.",
+"City field reads Malibu while the location is inland 91390; the listing may be mis-targeted.",
+"No land sales nearby in 90 days; 263-day median.",
+"No buildability information."
+],
+"challenge": [
+"Where exactly is this parcel, and what city and area does the MLS show? Does a Malibu search or an Agua Dulce search find it?",
+"At $950,000, finished homes nearby sell for $879,000 to $1.04M. What is the land buyer's plan that makes this price work?",
+"What are the water, access and fire-zone facts?"
+],
+"moves": [
+{
+"lever": "Data and positioning",
+"move": "Correct the city and area in the MLS; add photos, aerial, topo, access, utilities and fire-zone notes; write remarks for an estate or equestrian buyer.",
+"why": "A mis-located, photo-less land listing has no audience.",
+"priority": 1
+},
+{
+"lever": "Price",
+"move": "Re-examine against the finished-home prices nearby; if the buyer is a custom builder, $750,000 to $800,000 is where the math starts to work.",
+"why": "Land at 90% of a finished home's price does not pencil.",
+"priority": 2
+},
+{
+"lever": "Targeted outreach",
+"move": "Equestrian and custom-home builder outreach in Agua Dulce and Santa Clarita.",
+"why": "That is the buyer.",
+"priority": 3
+}
+],
+"sellerSummary": "Your land listing currently has no photos or description on the public sites, and the city shown may be sending it to the wrong buyers. Nearby finished homes sell for roughly $880,000 to $1.04M, so a buyer paying $950,000 for the land alone needs a very specific plan. The first steps are to correct the location and add the planning facts and photos; after that we should revisit the price against what a builder can make work.",
+"askAgent": [
+"Exact location, APN and MLS city/area.",
+"Water, access, utilities, fire zone.",
+"Inquiries received.",
+"Seller's reasoning for $950,000."
+],
+"orlandoNote": "DJ: confirm the location first. If it is inland, the Malibu label is hurting, not helping.",
+"nextPrice": 950000,
+"photoReadDetail": null,
+"author": "Claude, reviewed weekly",
+"voice": "Orlando Jimenez-Ford, Sales Manager"
+},
+"5403375": {
+"headline": "Fairly priced as-is home; the lawn is the first objection",
+"primaryIssue": "presentation",
+"verdict": "A 2007-built 4-bed in a gated Compton community at $363 per square foot, 28% under the sold median, with a cheaper per-foot price than every direct competitor; the identical floor plan across the street (892 W Kemp Ct) is at $715,000 and has 18 days on market. The remarks say 'needs some work' and the photos confirm it: a dead patchy lawn and a bare driveway in the lead, then vacant rooms repeated. Five opens, zero sign-ins. Expires December 31. This is priced for condition; the presentation is costing the showings that would prove it.",
+"photoRead": "Two-story stucco exterior with a patchy, dead front lawn and a large bare driveway; vacant interiors, freshly painted with laminate floors and ceiling fans, bright; one virtually staged living room; the same empty room appears five times.",
+"whyStuck": [
+"Lead photo shows a dead lawn; curb appeal is the first objection at any price.",
+"Five opens with no sign-ins recorded.",
+"Vacant repetitive interiors; the staged frame is not the lead.",
+"'Needs some work' in remarks without saying what, which lets buyers imagine worse."
+],
+"challenge": [
+"Across the street, the same plan is asking $90,000 more. What is the $90,000 of work, specifically? Can we list it?",
+"What would $600 of sod or turf and a twilight shot do to the first impression?",
+"Five opens, nobody signed in: were they advertised, and what did the host see on the street?"
+],
+"moves": [
+{
+"lever": "Presentation reset",
+"move": "Sod or turf the front, reshoot the exterior at twilight, lead with the staged living room; cut the empty-room duplicates.",
+"why": "The dead lawn is the objection before the price is read.",
+"priority": 1
+},
+{
+"lever": "Positioning",
+"move": "Replace 'needs some work' with a specific list and an estimate, plus the solar and water system as features; name the neighbor's $715,000 as the finished value.",
+"why": "Buyers price unknown work at twice its cost.",
+"priority": 2
+},
+{
+"lever": "Terms",
+"move": "FHA and VA friendly plus a repair or rate credit advertised.",
+"why": "Compton buyers in this band finance; a credit beats a cut.",
+"priority": 3
+},
+{
+"lever": "Price",
+"move": "Hold $625,000 through the renewal; already the cheapest per foot in the set.",
+"why": "Re-rank not needed.",
+"priority": 4
+}
+],
+"sellerSummary": "Your home is priced below every comparable listing per square foot, and the same floor plan across the street is asking $90,000 more. Buyers are not coming because the first photo shows a dead lawn and the listing says the home 'needs work' without saying what. The plan is to fix the lawn, reshoot the exterior, lead with the staged living room, list the needed work with an estimate, and offer a repair or rate credit. We are not recommending a price change.",
+"askAgent": [
+"The specific repair list and estimates.",
+"Open house advertising and host notes.",
+"Showings and feedback.",
+"Renewal decision."
+],
+"orlandoNote": "Venus: $600 of sod is the highest-return spend on the board this week.",
+"nextPrice": 625000,
+"photoReadDetail": "Exterior lead: two-story stucco home with a patchy, dead front lawn and a large bare driveway; curb appeal is the first objection. Interiors are vacant, freshly painted with laminate floors, ceiling fans, bright. One virtually staged living room image. Vacant rooms repeat (empty room x5). Fix the lawn (sod or turf), add exterior evening shot, lead with staged image.",
+"author": "Claude, reviewed weekly",
+"voice": "Orlando Jimenez-Ford, Sales Manager"
+},
+"5443366": {
+"headline": "Remodeled RPV home priced under the comps; the photos never leave the kitchen",
+"primaryIssue": "presentation",
+"verdict": "At $614 per square foot the home is 10% under the sold median and under six of eight direct competitors, in a market moving at 58 days with three competitors holding opens. Sixty-nine days, no open house, no reduction, expires December 25. The photo set is all interior and all kitchen-and-living in the first eight: no exterior, no yard, no view, no sense of the lot in Rancho Palos Verdes, where the lot and the view are what buyers pay for. The finish (gold hardware, LED cove lighting, heavy furniture) will polarize; the set should open with what every buyer values.",
+"photoRead": "Fully remodeled contemporary: white kitchen with gold hardware and a waterfall island, floating staircase with glass rail, grey plank tile, LED accent lighting (a green cove light in frame 8). Furniture is heavy; rooms feel tight. No exterior, yard or view in the first eight of 35.",
+"whyStuck": [
+"No exterior, lot or view in the opening set in a lot-and-view market.",
+"No open house while three competitors hold them.",
+"Style is polarizing; leading with it narrows the audience.",
+"Expires December 25 with no price signal."
+],
+"challenge": [
+"What is the lot and the view here, and why is neither in the first eight photos?",
+"16 Stirrup Rd listed yesterday at $1,888,000 with 1,534 feet and an open house. What does their first photo show?",
+"Would you lead with the green cove light?"
+],
+"moves": [
+{
+"lever": "Presentation reset",
+"move": "Reorder and add: twilight exterior, yard, any view, then kitchen and living; remove the green-lit frame; declutter furniture for a reshoot of the main rooms.",
+"why": "Sell the lot and the light before the finish.",
+"priority": 1
+},
+{
+"lever": "Open houses",
+"move": "Two Sunday opens before the renewal, signed from Western Ave.",
+"why": "None held; competitors are open.",
+"priority": 2
+},
+{
+"lever": "Positioning",
+"move": "Remarks: lead with 'single-level 4-bed, 2,726 square feet, fully updated, RPV schools'; list the 2026 systems.",
+"why": "Give the family buyer the facts first.",
+"priority": 3
+},
+{
+"lever": "Price",
+"move": "Hold $1,675,000 through the renewal; it is already under the comps.",
+"why": "Price is not the constraint.",
+"priority": 4
+}
+],
+"sellerSummary": "Your home is priced below comparable sales and below most competing listings, but the photos show only the kitchen and living areas, with no exterior, yard or view, which is what buyers in Rancho Palos Verdes look for first. It has also not had an open house while three competitors are holding them. The plan is a new photo order that opens with the exterior and lot, a declutter and reshoot of the main rooms, and open houses on the next two Sundays. We are not recommending a price change before the renewal.",
+"askAgent": [
+"Showings and feedback, including reactions to the finish.",
+"View and lot details.",
+"Renewal decision.",
+"Open house availability."
+],
+"orlandoNote": "Gregory: exterior first, opens before Christmas.",
+"nextPrice": 1675000,
+"photoReadDetail": "Fully remodeled contemporary: white kitchen with gold hardware and waterfall island, floating staircase with glass rail, grey plank tile, LED accent lighting (green cove light in photo 8 looks like a nightclub). Furniture is heavy and rooms are tight in frame; no exterior, no view, no yard in the first 8, which is a miss in RPV. Style is polarizing; the buyer who wants this finish exists but the set should open with the lot, view or exterior and show the whole floor plan.",
+"author": "Claude, reviewed weekly",
+"voice": "Orlando Jimenez-Ford, Sales Manager"
+},
+"5443396": {
+"headline": "Downey 5-bed priced 25% under the solds and sabotaged by its own photos",
+"primaryIssue": "presentation",
+"verdict": "A 3,000 square foot 5-bed on a 7,355 foot lot at $430 per square foot, 25% under the sold median and under five of seven direct competitors; comparable 5-beds sold at $1.2M (11926 Rives, 2,759 feet) and $1.5M (7521 Cecilia). The price is right. The photo set is not: a strong twilight lead, then dense orange-walled rooms, heavy furniture, clutter, and a garage packed floor to ceiling with supplies as photo 8. Sixty-eight days against a 33-day area median, no open house, no reduction. Expires January 1.",
+"photoRead": "Virtually enhanced twilight exterior lead is strong. Then orange-walled living room with heavy furniture, cluttered family room, oak staircase, and a storage room packed floor to ceiling. Occupied and over-furnished; the storage photo should not be in the set.",
+"whyStuck": [
+"Photos 2 through 8 show clutter and a packed storage room; buyers leave the listing.",
+"DOM is 2.1x the area median in a fast Downey market (33 days).",
+"No open house in six months.",
+"Two competitors are holding opens; one new 6-bed in Paramount at $1.175M."
+],
+"challenge": [
+"Which eight photos would you show your own buyer? Is the garage one of them?",
+"The home is priced $200,000 under the solds per foot. What is the seller's reason for not spending two days decluttering?",
+"Southwest Downey sells in 33 days. What specifically is different about this house that it is at 68?"
+],
+"moves": [
+{
+"lever": "Presentation reset",
+"move": "Remove the storage and clutter frames today; declutter the living and family rooms and reshoot them; cut to 25 photos.",
+"why": "The set is actively repelling buyers.",
+"priority": 1
+},
+{
+"lever": "Open houses",
+"move": "Two weekend opens plus a broker caravan in Downey.",
+"why": "None held in a market where opens convert.",
+"priority": 2
+},
+{
+"lever": "Positioning",
+"move": "Remarks: '5 beds, 3 baths, 3,000 square feet, Southwest Downey, solar'; drop 'estate' language that the photos do not support.",
+"why": "Match the words to the product.",
+"priority": 3
+},
+{
+"lever": "Price",
+"move": "Hold $1,290,000; already under comps.",
+"why": "Re-rank not needed.",
+"priority": 4
+}
+],
+"sellerSummary": "Your home is priced well below what comparable large homes in Downey have sold for, and Southwest Downey homes are selling in about a month. The listing's photos, after the first one, show the home crowded with furniture and belongings, including a storage room, and buyers are moving on before they see the value. The plan is to remove those photos today, declutter and reshoot the main rooms, and hold open houses on the next two weekends. We are not recommending a price change.",
+"askAgent": [
+"Seller's willingness to declutter and timeline.",
+"Showings and feedback.",
+"Open house availability.",
+"Solar lease or owned."
+],
+"orlandoNote": "Ruben: pull photo 8 today. Then the declutter conversation.",
+"nextPrice": 1290000,
+"photoReadDetail": "Virtually enhanced twilight lead is strong (two-story, bougainvillea, solar). Then it falls apart: dense orange-walled living room, heavy furniture, a cluttered family room, and photo 8 is a garage/pantry packed floor to ceiling with supplies. Occupied, over-furnished, and the storage photo should not be in the set. Cut to 25 photos, remove clutter frames, declutter and reshoot main rooms.",
+"author": "Claude, reviewed weekly",
+"voice": "Orlando Jimenez-Ford, Sales Manager"
+},
+"5197630": {
+"headline": "$6M Tarzana new-build in a crowded luxury set; needs a buyer network, not a portal",
+"primaryIssue": "exposure",
+"verdict": "A 2017 gated contemporary, 6,978 square feet at $860 per square foot. The direct set is six other $5.5M to $6.75M new-build estates in Tarzana and Encino, three of them holding opens, two older than ours; the two area sales in 90 days closed at $724 and $825 per foot, both under us. The estimate is $5.74M and the predicted close $5.2M. Sixty-seven days is normal for the segment (median 54, 93 of 208 actives over 60), but no open house, no broker event and no visible luxury syndication means the listing is competing on the portal alone, which is where $6M buyers are least likely to be.",
+"photoRead": "Professional luxury photography: twilight exterior, glass garage door, double-height great room, waterfall island, designer lighting. 75 photos. Presentation is not the issue.",
+"whyStuck": [
+"Six direct competitors at the same finish level, three with opens.",
+"Both recent area sales closed under our $/sf.",
+"No open house or broker event in 67 days.",
+"Predicted close ($5.2M) is 13% under list: the sheet expects a cut."
+],
+"challenge": [
+"Which of the six competing estates would you buy at $6M, and why? What is ours that theirs is not?",
+"Where has this listing been shown off-portal: luxury broker tours, international feeds, the Rocket wealth channel?",
+"The predicted close is $5.2M. Is the seller aware, and what is their floor?"
+],
+"moves": [
+{
+"lever": "Targeted outreach and events",
+"move": "Luxury broker tour with catering; share with the agents on the 4934 Queen Florence and 5105 Oakdale sales; syndicate to luxury portals and international feeds; one appointment-only twilight event.",
+"why": "The buyer is reached through agents and networks, not search.",
+"priority": 1
+},
+{
+"lever": "Price band and reduction size",
+"move": "$5,695,000 in January if the December events produce no offers: under the $5.7M break, under the estimate, above the predicted close.",
+"why": "Creates a visible re-rank below the $6M cluster.",
+"priority": 2
+},
+{
+"lever": "Positioning",
+"move": "Define the one differentiator (flat lot, south of the Boulevard, gated, 7 beds) and lead every piece of marketing with it.",
+"why": "Six similar homes need a reason to choose.",
+"priority": 3
+},
+{
+"lever": "Terms",
+"move": "Offer a furnished option or a closing-cost credit toward a jumbo buydown.",
+"why": "Jumbo rates are the friction at this price.",
+"priority": 4
+}
+],
+"sellerSummary": "Your home is competing with six other new-build estates in Tarzana and Encino priced between $5.5M and $6.75M, and the two comparable sales in the last three months closed at lower prices per square foot. Sixty-seven days is normal for this segment, but the listing has not yet had a broker tour, a private event or luxury syndication, which is how buyers at this level are found. The plan for December is a broker tour, direct outreach to the agents who closed the recent estate sales, and a twilight event. If that produces no offers by early January, we would recommend $5,695,000 to sit below the $6M group. Each month costs roughly $48,000 in carrying costs and drift.",
+"askAgent": [
+"Showings, second showings and agent feedback.",
+"Where the listing is syndicated beyond the MLS.",
+"Seller's floor and timeline.",
+"Furniture availability."
+],
+"orlandoNote": "Michael: this one is a network sale. I want the broker tour on the calendar before the 1:1.",
+"nextPrice": 6000000,
+"photoReadDetail": "Luxury new-build contemporary: twilight exterior, glass garage door, double-height great room, waterfall island, designer lighting. Photography is professional. 75 photos. Presentation is not the issue; at $6M the buyer pool is thin and the comparison set is other new builds south of the Boulevard. The question is the finish-level and lot vs those, and whether the listing is syndicated to luxury portals and broker networks.",
+"author": "Claude, reviewed weekly",
+"voice": "Orlando Jimenez-Ford, Sales Manager"
+},
+"5446583": {
+"headline": "Estate-condition Hawthorne home priced for a renovated one",
+"primaryIssue": "price",
+"verdict": "At $610 per square foot the home is 4% under the sold median and in line with 4919 W 121st ($975,000) and 4904 W 123rd ($890,000), both renovated 3-beds that sold at $786 to $861 per foot for 1,132 feet. The problem is condition: pink dining room, floral drapes, red carpet, original white kitchen, a pickup truck on the lawn in the lead photo. The nearest sale in original condition (12222 Felton, $740,000, 1,400 feet) is the honest comp. One 4.3% cut in October, no open house, 66 days against a 56-day median.",
+"photoRead": "Exterior lead with a pickup truck parked at the lawn edge and power lines; tidy stucco ranch with porch and roses. Interiors mix two virtually staged frames with occupied rooms: pink dining walls, floral drapes, red carpet, brass chandelier, older white kitchen with laminate counters. Reads estate sale.",
+"whyStuck": [
+"Priced against renovated sales while presenting as original.",
+"The truck and power lines in the lead frame.",
+"No open house in six months.",
+"Mixed staged and occupied photos confuse the condition story."
+],
+"challenge": [
+"Is this a fixer at $849,000 or a renovated home at $899,000? The listing is trying to be both.",
+"Which comp does the seller believe: 4919 W 121st at $975,000 (renovated) or 12222 Felton at $740,000 (original)?",
+"Can the truck move and the dining room be painted before a reshoot?"
+],
+"moves": [
+{
+"lever": "Positioning",
+"move": "Pick the story: sell it as a 4-bed on a 5,696 foot lot with bones and location, priced for condition, to first-time buyers and small investors.",
+"why": "Buyers reject a listing that tells two stories.",
+"priority": 1
+},
+{
+"lever": "Price band and reduction size",
+"move": "$849,000: under the $850,000 break and under 10829 Firmona, the other 4-bed.",
+"why": "Prices the condition honestly and re-ranks against the only 4-bed competitor.",
+"priority": 2
+},
+{
+"lever": "Presentation reset",
+"move": "Reshoot the exterior without the truck; paint the dining room neutral; stage consistently (all virtual or all real); cut the mixed frames.",
+"why": "Consistency sells condition better than concealment.",
+"priority": 3
+},
+{
+"lever": "Open houses",
+"move": "Two weekend opens after the reshoot.",
+"why": "None held.",
+"priority": 4
+}
+],
+"sellerSummary": "Your home is priced close to recent sales of renovated homes nearby, but it presents as original condition, and buyers are comparing it to the nearest original-condition sale at $740,000. The listing is also sending mixed signals with staged and unstaged photos. We recommend deciding on one story, a well-located 4-bedroom on a good lot priced for its condition, moving to $849,000, a consistent reshoot with the dining room painted neutral, and open houses on the next two weekends. Each month costs about $7,200 in carrying costs and drift.",
+"askAgent": [
+"Showings and buyer-agent feedback on condition.",
+"Seller's willingness to paint and stage.",
+"Seller's floor.",
+"Any inspection or disclosure items."
+],
+"orlandoNote": "Michael: pick the story with the seller this week. Two stories at once is why it is sitting.",
+"nextPrice": 849000,
+"photoReadDetail": "Exterior lead has a pickup truck parked on the lawn-edge driveway and power lines; home is a tidy stucco ranch with a porch and roses. Interior mixes two virtually staged frames with occupied rooms: pink dining room walls, floral drapes, red carpet, brass chandelier, older white kitchen with laminate counters. The set tells the buyer \"original condition, estate sale\" while the price is $899K. Either stage the story (value, lot, bones) or price for condition; move the truck and reshoot the exterior.",
+"author": "Claude, reviewed weekly",
+"voice": "Orlando Jimenez-Ford, Sales Manager"
+},
+"ea-104272450": {
+"headline": "Priced 25% under the sold set: strong launch, protect it",
+"primaryIssue": "exposure",
+"verdict": "At $1,350,000 the exclusive is 25% under the sold median $/sf nearby. That is a launch built for multiple offers if the exposure plan matches: full photo set, two weekend opens, and a launch date that gives buyers notice. The risk is not price, it is a quiet launch.",
+"photoRead": null,
+"whyStuck": [
+"1 direct competitors already have an open house scheduled."
+],
+"challenge": [
+"Who is the buyer for this home, in one sentence, and where are they looking today?",
+"If this launched tomorrow against the 8 homes already active in its band, why does a buyer tour ours first?",
+"What would make the seller agree to a price change now rather than after 30 days on the MLS?"
+],
+"moves": [
+{
+"lever": "exposure",
+"move": "Launch with a set date, Early Access push and two opens in the first weekend",
+"why": "Under-priced homes only produce multiple offers when buyers see them at the same time.",
+"priority": 1
+},
+{
+"lever": "buyer match",
+"move": "Run the Ava buyer-match prompt against the team's active buyers before launch",
+"why": "A private showing to a matched buyer is the cheapest sale this home will ever have.",
+"priority": 2
+}
+],
+"sellerSummary": "Before 4721 Mascot St, Los Angeles goes on the MLS, here is where it stands: 8 similar homes are already for sale within two miles, priced a median $1,367,500, and comparable homes closed at a median $734/sf in the last 90 days. Our launch price of $1,350,000 is 25% below that benchmark. The first two weeks on the MLS decide how the home is perceived, so the launch plan matters more than the private period.",
+"askAgent": [
+"Confirm the launch date and the seller's reason for staying private.",
+"Report any private-showing feedback already received.",
+"Name the three competing homes the seller has already seen online."
+],
+"orlandoNote": "Pre-launch read generated from Redfin map data and the exclusives sheet. No photos or agent feedback yet; treat it as the question list for the launch meeting.",
+"nextPrice": null,
+"author": "Claude, reviewed weekly",
+"voice": "Orlando Jimenez-Ford, Sales Manager"
+},
+"ea-143861610": {
+"headline": "Priced with the market: the launch has to be flawless to stand out",
+"primaryIssue": "presentation",
+"verdict": "At $680,000 the exclusive is within 1% of what closed nearby, so it will rank on presentation and timing, not price. 4 homes in its price band are already active within two miles, median 96 days on market.",
+"photoRead": null,
+"whyStuck": [
+"Nearby actives sit a median 96 days; this is a slow pocket and launch pricing has to assume it.",
+"55 days private without a launch date; private time without a plan is just a delay."
+],
+"challenge": [
+"Who is the buyer for this home, in one sentence, and where are they looking today?",
+"If this launched tomorrow against the 4 homes already active in its band, why does a buyer tour ours first?",
+"What would make the seller agree to a price change now rather than after 30 days on the MLS?"
+],
+"moves": [
+{
+"lever": "presentation",
+"move": "Lead photo, twilight and floor plan ready before launch",
+"why": "When price is neutral, the first eight photos decide which home gets the tour.",
+"priority": 1
+},
+{
+"lever": "process",
+"move": "Set the MLS launch date this week or document why the seller is holding",
+"why": "Exclusives are a runway, not a parking lot.",
+"priority": 2
+},
+{
+"lever": "buyer match",
+"move": "Run the Ava buyer-match prompt against the team's active buyers before launch",
+"why": "A private showing to a matched buyer is the cheapest sale this home will ever have.",
+"priority": 2
+}
+],
+"sellerSummary": "Before 306 Fuente Dr, Guadalupe goes on the MLS, here is where it stands: 4 similar homes are already for sale within two miles, priced a median $715,000, and comparable homes closed at a median $418/sf in the last 90 days. Our launch price of $680,000 is 1% below that benchmark. The first two weeks on the MLS decide how the home is perceived, so the launch plan matters more than the private period.",
+"askAgent": [
+"Confirm the launch date and the seller's reason for staying private.",
+"Report any private-showing feedback already received.",
+"Name the three competing homes the seller has already seen online."
+],
+"orlandoNote": "Pre-launch read generated from Redfin map data and the exclusives sheet. No photos or agent feedback yet; treat it as the question list for the launch meeting.",
+"nextPrice": null,
+"author": "Claude, reviewed weekly",
+"voice": "Orlando Jimenez-Ford, Sales Manager"
+},
+"ea-17240231": {
+"headline": "Priced 26% under the sold set: strong launch, protect it",
+"primaryIssue": "exposure",
+"verdict": "At $1,285,000 the exclusive is 26% under the sold median $/sf nearby. That is a launch built for multiple offers if the exposure plan matches: full photo set, two weekend opens, and a launch date that gives buyers notice. The risk is not price, it is a quiet launch.",
+"photoRead": null,
+"whyStuck": [
+"1 direct competitors already have an open house scheduled."
+],
+"challenge": [
+"Who is the buyer for this home, in one sentence, and where are they looking today?",
+"If this launched tomorrow against the 8 homes already active in its band, why does a buyer tour ours first?",
+"What would make the seller agree to a price change now rather than after 30 days on the MLS?"
+],
+"moves": [
+{
+"lever": "exposure",
+"move": "Launch with a set date, Early Access push and two opens in the first weekend",
+"why": "Under-priced homes only produce multiple offers when buyers see them at the same time.",
+"priority": 1
+},
+{
+"lever": "buyer match",
+"move": "Run the Ava buyer-match prompt against the team's active buyers before launch",
+"why": "A private showing to a matched buyer is the cheapest sale this home will ever have.",
+"priority": 2
+}
+],
+"sellerSummary": "Before 7276 Valaho Dr, Tujunga goes on the MLS, here is where it stands: 8 similar homes are already for sale within two miles, priced a median $1,157,500, and comparable homes closed at a median $642/sf in the last 90 days. Our launch price of $1,285,000 is 26% below that benchmark. The first two weeks on the MLS decide how the home is perceived, so the launch plan matters more than the private period.",
+"askAgent": [
+"Confirm the launch date and the seller's reason for staying private.",
+"Report any private-showing feedback already received.",
+"Name the three competing homes the seller has already seen online."
+],
+"orlandoNote": "Pre-launch read generated from Redfin map data and the exclusives sheet. No photos or agent feedback yet; treat it as the question list for the launch meeting.",
+"nextPrice": null,
+"author": "Claude, reviewed weekly",
+"voice": "Orlando Jimenez-Ford, Sales Manager"
+},
+"ea-5850326": {
+"headline": "Priced 32% under the sold set: strong launch, protect it",
+"primaryIssue": "exposure",
+"verdict": "At $899,000 the exclusive is 32% under the sold median $/sf nearby. That is a launch built for multiple offers if the exposure plan matches: full photo set, two weekend opens, and a launch date that gives buyers notice. The risk is not price, it is a quiet launch.",
+"photoRead": null,
+"whyStuck": [
+"55 days private without a launch date; private time without a plan is just a delay."
+],
+"challenge": [
+"Who is the buyer for this home, in one sentence, and where are they looking today?",
+"If this launched tomorrow against the 8 homes already active in its band, why does a buyer tour ours first?",
+"What would make the seller agree to a price change now rather than after 30 days on the MLS?"
+],
+"moves": [
+{
+"lever": "exposure",
+"move": "Launch with a set date, Early Access push and two opens in the first weekend",
+"why": "Under-priced homes only produce multiple offers when buyers see them at the same time.",
+"priority": 1
+},
+{
+"lever": "process",
+"move": "Set the MLS launch date this week or document why the seller is holding",
+"why": "Exclusives are a runway, not a parking lot.",
+"priority": 2
+},
+{
+"lever": "buyer match",
+"move": "Run the Ava buyer-match prompt against the team's active buyers before launch",
+"why": "A private showing to a matched buyer is the cheapest sale this home will ever have.",
+"priority": 2
+}
+],
+"sellerSummary": "Before 9618 Quartz Ave, Chatsworth goes on the MLS, here is where it stands: 8 similar homes are already for sale within two miles, priced a median $1,087,000, and comparable homes closed at a median $532/sf in the last 90 days. Our launch price of $899,000 is 32% below that benchmark. The first two weeks on the MLS decide how the home is perceived, so the launch plan matters more than the private period.",
+"askAgent": [
+"Confirm the launch date and the seller's reason for staying private.",
+"Report any private-showing feedback already received.",
+"Name the three competing homes the seller has already seen online."
+],
+"orlandoNote": "Pre-launch read generated from Redfin map data and the exclusives sheet. No photos or agent feedback yet; treat it as the question list for the launch meeting.",
+"nextPrice": null,
+"author": "Claude, reviewed weekly",
+"voice": "Orlando Jimenez-Ford, Sales Manager"
+},
+"ea-6746984": {
+"headline": "Priced 48% above what closed nearby",
+"primaryIssue": "price",
+"verdict": "At $2,300,000 the exclusive sits 48% above the sold median $/sf within two miles over the last 90 days. The private period will not fix that; the MLS launch will test it in the first 14 days. Either the home has a premium the comps do not show, or the launch price needs to move before the clock starts.",
+"photoRead": null,
+"whyStuck": [
+"5 of 8 direct competitors are already priced lower."
+],
+"challenge": [
+"Who is the buyer for this home, in one sentence, and where are they looking today?",
+"If this launched tomorrow against the 8 homes already active in its band, why does a buyer tour ours first?",
+"What would make the seller agree to a price change now rather than after 30 days on the MLS?"
+],
+"moves": [
+{
+"lever": "price",
+"move": "Reset the launch price before the MLS clock starts",
+"why": "A reduction after launch costs momentum; a lower launch price costs nothing but the conversation.",
+"priority": 1
+},
+{
+"lever": "buyer match",
+"move": "Run the Ava buyer-match prompt against the team's active buyers before launch",
+"why": "A private showing to a matched buyer is the cheapest sale this home will ever have.",
+"priority": 2
+}
+],
+"sellerSummary": "Before 3731 May St, Los Angeles goes on the MLS, here is where it stands: 8 similar homes are already for sale within two miles, priced a median $2,250,000, and comparable homes closed at a median $1168/sf in the last 90 days. Our launch price of $2,300,000 is 48% above that benchmark. The first two weeks on the MLS decide how the home is perceived, so the launch plan matters more than the private period.",
+"askAgent": [
+"Confirm the launch date and the seller's reason for staying private.",
+"Report any private-showing feedback already received.",
+"Name the three competing homes the seller has already seen online."
+],
+"orlandoNote": "Pre-launch read generated from Redfin map data and the exclusives sheet. No photos or agent feedback yet; treat it as the question list for the launch meeting.",
+"nextPrice": 1559000,
+"author": "Claude, reviewed weekly",
+"voice": "Orlando Jimenez-Ford, Sales Manager"
+},
+"ea-7187137": {
+"headline": "Priced 16% under the sold set: strong launch, protect it",
+"primaryIssue": "exposure",
+"verdict": "At $1,399,000 the exclusive is 16% under the sold median $/sf nearby. That is a launch built for multiple offers if the exposure plan matches: full photo set, two weekend opens, and a launch date that gives buyers notice. The risk is not price, it is a quiet launch.",
+"photoRead": null,
+"whyStuck": [
+"55 days private without a launch date; private time without a plan is just a delay.",
+"5 direct competitors already have an open house scheduled."
+],
+"challenge": [
+"Who is the buyer for this home, in one sentence, and where are they looking today?",
+"If this launched tomorrow against the 8 homes already active in its band, why does a buyer tour ours first?",
+"What would make the seller agree to a price change now rather than after 30 days on the MLS?"
+],
+"moves": [
+{
+"lever": "exposure",
+"move": "Launch with a set date, Early Access push and two opens in the first weekend",
+"why": "Under-priced homes only produce multiple offers when buyers see them at the same time.",
+"priority": 1
+},
+{
+"lever": "process",
+"move": "Set the MLS launch date this week or document why the seller is holding",
+"why": "Exclusives are a runway, not a parking lot.",
+"priority": 2
+},
+{
+"lever": "buyer match",
+"move": "Run the Ava buyer-match prompt against the team's active buyers before launch",
+"why": "A private showing to a matched buyer is the cheapest sale this home will ever have.",
+"priority": 2
+}
+],
+"sellerSummary": "Before 930 Larker Ave, Los Angeles goes on the MLS, here is where it stands: 8 similar homes are already for sale within two miles, priced a median $1,419,500, and comparable homes closed at a median $925/sf in the last 90 days. Our launch price of $1,399,000 is 16% below that benchmark. The first two weeks on the MLS decide how the home is perceived, so the launch plan matters more than the private period.",
+"askAgent": [
+"Confirm the launch date and the seller's reason for staying private.",
+"Report any private-showing feedback already received.",
+"Name the three competing homes the seller has already seen online."
+],
+"orlandoNote": "Pre-launch read generated from Redfin map data and the exclusives sheet. No photos or agent feedback yet; treat it as the question list for the launch meeting.",
+"nextPrice": null,
+"author": "Claude, reviewed weekly",
+"voice": "Orlando Jimenez-Ford, Sales Manager"
+},
+"ea-7338150": {
+"headline": "Priced 25% above what closed nearby",
+"primaryIssue": "price",
+"verdict": "At $630,000 the exclusive sits 25% above the sold median $/sf within two miles over the last 90 days. The private period will not fix that; the MLS launch will test it in the first 14 days. Either the home has a premium the comps do not show, or the launch price needs to move before the clock starts.",
+"photoRead": null,
+"whyStuck": [
+"4 of 8 direct competitors are already priced lower.",
+"1 direct competitors already have an open house scheduled."
+],
+"challenge": [
+"Who is the buyer for this home, in one sentence, and where are they looking today?",
+"If this launched tomorrow against the 8 homes already active in its band, why does a buyer tour ours first?",
+"What would make the seller agree to a price change now rather than after 30 days on the MLS?"
+],
+"moves": [
+{
+"lever": "price",
+"move": "Reset the launch price before the MLS clock starts",
+"why": "A reduction after launch costs momentum; a lower launch price costs nothing but the conversation.",
+"priority": 1
+},
+{
+"lever": "buyer match",
+"move": "Run the Ava buyer-match prompt against the team's active buyers before launch",
+"why": "A private showing to a matched buyer is the cheapest sale this home will ever have.",
+"priority": 2
+}
+],
+"sellerSummary": "Before 2011 N Belhaven Ave, Los Angeles goes on the MLS, here is where it stands: 8 similar homes are already for sale within two miles, priced a median $650,000, and comparable homes closed at a median $546/sf in the last 90 days. Our launch price of $630,000 is 25% above that benchmark. The first two weeks on the MLS decide how the home is perceived, so the launch plan matters more than the private period.",
+"askAgent": [
+"Confirm the launch date and the seller's reason for staying private.",
+"Report any private-showing feedback already received.",
+"Name the three competing homes the seller has already seen online."
+],
+"orlandoNote": "Pre-launch read generated from Redfin map data and the exclusives sheet. No photos or agent feedback yet; treat it as the question list for the launch meeting.",
+"nextPrice": 505000,
+"author": "Claude, reviewed weekly",
+"voice": "Orlando Jimenez-Ford, Sales Manager"
+},
+"ea-7412244": {
+"headline": "Priced with the market: the launch has to be flawless to stand out",
+"primaryIssue": "presentation",
+"verdict": "At $850,000 the exclusive is within 5% of what closed nearby, so it will rank on presentation and timing, not price. 8 homes in its price band are already active within two miles, median 30 days on market.",
+"photoRead": null,
+"whyStuck": [
+"1 direct competitors already have an open house scheduled."
+],
+"challenge": [
+"Who is the buyer for this home, in one sentence, and where are they looking today?",
+"If this launched tomorrow against the 8 homes already active in its band, why does a buyer tour ours first?",
+"What would make the seller agree to a price change now rather than after 30 days on the MLS?"
+],
+"moves": [
+{
+"lever": "presentation",
+"move": "Lead photo, twilight and floor plan ready before launch",
+"why": "When price is neutral, the first eight photos decide which home gets the tour.",
+"priority": 1
+},
+{
+"lever": "buyer match",
+"move": "Run the Ava buyer-match prompt against the team's active buyers before launch",
+"why": "A private showing to a matched buyer is the cheapest sale this home will ever have.",
+"priority": 2
+}
+],
+"sellerSummary": "Before 14618 Syble Ave, Bellflower goes on the MLS, here is where it stands: 8 similar homes are already for sale within two miles, priced a median $892,500, and comparable homes closed at a median $609/sf in the last 90 days. Our launch price of $850,000 is 5% below that benchmark. The first two weeks on the MLS decide how the home is perceived, so the launch plan matters more than the private period.",
+"askAgent": [
+"Confirm the launch date and the seller's reason for staying private.",
+"Report any private-showing feedback already received.",
+"Name the three competing homes the seller has already seen online."
+],
+"orlandoNote": "Pre-launch read generated from Redfin map data and the exclusives sheet. No photos or agent feedback yet; treat it as the question list for the launch meeting.",
+"nextPrice": null,
+"author": "Claude, reviewed weekly",
+"voice": "Orlando Jimenez-Ford, Sales Manager"
+},
+"ea-7576100": {
+"headline": "Priced 29% under the sold set: strong launch, protect it",
+"primaryIssue": "exposure",
+"verdict": "At $649,000 the exclusive is 29% under the sold median $/sf nearby. That is a launch built for multiple offers if the exposure plan matches: full photo set, two weekend opens, and a launch date that gives buyers notice. The risk is not price, it is a quiet launch.",
+"photoRead": null,
+"whyStuck": [],
+"challenge": [
+"Who is the buyer for this home, in one sentence, and where are they looking today?",
+"If this launched tomorrow against the 8 homes already active in its band, why does a buyer tour ours first?",
+"What would make the seller agree to a price change now rather than after 30 days on the MLS?"
+],
+"moves": [
+{
+"lever": "exposure",
+"move": "Launch with a set date, Early Access push and two opens in the first weekend",
+"why": "Under-priced homes only produce multiple offers when buyers see them at the same time.",
+"priority": 1
+},
+{
+"lever": "buyer match",
+"move": "Run the Ava buyer-match prompt against the team's active buyers before launch",
+"why": "A private showing to a matched buyer is the cheapest sale this home will ever have.",
+"priority": 2
+}
+],
+"sellerSummary": "Before 1866 Raymond Ave, Signal Hill goes on the MLS, here is where it stands: 8 similar homes are already for sale within two miles, priced a median $849,950, and comparable homes closed at a median $700/sf in the last 90 days. Our launch price of $649,000 is 29% below that benchmark. The first two weeks on the MLS decide how the home is perceived, so the launch plan matters more than the private period.",
+"askAgent": [
+"Confirm the launch date and the seller's reason for staying private.",
+"Report any private-showing feedback already received.",
+"Name the three competing homes the seller has already seen online."
+],
+"orlandoNote": "Pre-launch read generated from Redfin map data and the exclusives sheet. No photos or agent feedback yet; treat it as the question list for the launch meeting.",
+"nextPrice": null,
+"author": "Claude, reviewed weekly",
+"voice": "Orlando Jimenez-Ford, Sales Manager"
+},
+"ea-7581264": {
+"headline": "Priced with the market: the launch has to be flawless to stand out",
+"primaryIssue": "presentation",
+"verdict": "At $1,100,000 the exclusive is within 7% of what closed nearby, so it will rank on presentation and timing, not price. 8 homes in its price band are already active within two miles, median 46 days on market.",
+"photoRead": null,
+"whyStuck": [
+"2 direct competitors already have an open house scheduled."
+],
+"challenge": [
+"Who is the buyer for this home, in one sentence, and where are they looking today?",
+"If this launched tomorrow against the 8 homes already active in its band, why does a buyer tour ours first?",
+"What would make the seller agree to a price change now rather than after 30 days on the MLS?"
+],
+"moves": [
+{
+"lever": "presentation",
+"move": "Lead photo, twilight and floor plan ready before launch",
+"why": "When price is neutral, the first eight photos decide which home gets the tour.",
+"priority": 1
+},
+{
+"lever": "buyer match",
+"move": "Run the Ava buyer-match prompt against the team's active buyers before launch",
+"why": "A private showing to a matched buyer is the cheapest sale this home will ever have.",
+"priority": 2
+}
+],
+"sellerSummary": "Before 2171 McNab Ave, Long Beach goes on the MLS, here is where it stands: 8 similar homes are already for sale within two miles, priced a median $1,296,500, and comparable homes closed at a median $734/sf in the last 90 days. Our launch price of $1,100,000 is 7% below that benchmark. The first two weeks on the MLS decide how the home is perceived, so the launch plan matters more than the private period.",
+"askAgent": [
+"Confirm the launch date and the seller's reason for staying private.",
+"Report any private-showing feedback already received.",
+"Name the three competing homes the seller has already seen online."
+],
+"orlandoNote": "Pre-launch read generated from Redfin map data and the exclusives sheet. No photos or agent feedback yet; treat it as the question list for the launch meeting.",
+"nextPrice": null,
+"author": "Claude, reviewed weekly",
+"voice": "Orlando Jimenez-Ford, Sales Manager"
+},
+"ea-7619256": {
+"headline": "Priced 25% above what closed nearby",
+"primaryIssue": "price",
+"verdict": "At $849,000 the exclusive sits 25% above the sold median $/sf within two miles over the last 90 days. The private period will not fix that; the MLS launch will test it in the first 14 days. Either the home has a premium the comps do not show, or the launch price needs to move before the clock starts.",
+"photoRead": null,
+"whyStuck": [
+"3 of 8 direct competitors are already priced lower.",
+"Nearby actives sit a median 72 days; this is a slow pocket and launch pricing has to assume it.",
+"About 6.4 months of supply in the two-mile ring: buyers have choices."
+],
+"challenge": [
+"Who is the buyer for this home, in one sentence, and where are they looking today?",
+"If this launched tomorrow against the 8 homes already active in its band, why does a buyer tour ours first?",
+"What would make the seller agree to a price change now rather than after 30 days on the MLS?"
+],
+"moves": [
+{
+"lever": "price",
+"move": "Reset the launch price before the MLS clock starts",
+"why": "A reduction after launch costs momentum; a lower launch price costs nothing but the conversation.",
+"priority": 1
+},
+{
+"lever": "buyer match",
+"move": "Run the Ava buyer-match prompt against the team's active buyers before launch",
+"why": "A private showing to a matched buyer is the cheapest sale this home will ever have.",
+"priority": 2
+}
+],
+"sellerSummary": "Before 700 E Ocean Blvd #608, Long Beach goes on the MLS, here is where it stands: 8 similar homes are already for sale within two miles, priced a median $482,500, and comparable homes closed at a median $540/sf in the last 90 days. Our launch price of $849,000 is 25% above that benchmark. The first two weeks on the MLS decide how the home is perceived, so the launch plan matters more than the private period.",
+"askAgent": [
+"Confirm the launch date and the seller's reason for staying private.",
+"Report any private-showing feedback already received.",
+"Name the three competing homes the seller has already seen online."
+],
+"orlandoNote": "Pre-launch read generated from Redfin map data and the exclusives sheet. No photos or agent feedback yet; treat it as the question list for the launch meeting.",
+"nextPrice": 680000,
+"author": "Claude, reviewed weekly",
+"voice": "Orlando Jimenez-Ford, Sales Manager"
+},
+"ea-7687529": {
+"headline": "Priced 30% above what closed nearby",
+"primaryIssue": "price",
+"verdict": "At $850,000 the exclusive sits 30% above the sold median $/sf within two miles over the last 90 days. The private period will not fix that; the MLS launch will test it in the first 14 days. Either the home has a premium the comps do not show, or the launch price needs to move before the clock starts.",
+"photoRead": null,
+"whyStuck": [
+"4 of 8 direct competitors are already priced lower.",
+"55 days private without a launch date; private time without a plan is just a delay."
+],
+"challenge": [
+"Who is the buyer for this home, in one sentence, and where are they looking today?",
+"If this launched tomorrow against the 8 homes already active in its band, why does a buyer tour ours first?",
+"What would make the seller agree to a price change now rather than after 30 days on the MLS?"
+],
+"moves": [
+{
+"lever": "price",
+"move": "Reset the launch price before the MLS clock starts",
+"why": "A reduction after launch costs momentum; a lower launch price costs nothing but the conversation.",
+"priority": 1
+},
+{
+"lever": "process",
+"move": "Set the MLS launch date this week or document why the seller is holding",
+"why": "Exclusives are a runway, not a parking lot.",
+"priority": 2
+},
+{
+"lever": "buyer match",
+"move": "Run the Ava buyer-match prompt against the team's active buyers before launch",
+"why": "A private showing to a matched buyer is the cheapest sale this home will ever have.",
+"priority": 2
+}
+],
+"sellerSummary": "Before 984 W Sepulveda St, San Pedro goes on the MLS, here is where it stands: 8 similar homes are already for sale within two miles, priced a median $1,090,000, and comparable homes closed at a median $673/sf in the last 90 days. Our launch price of $850,000 is 30% above that benchmark. The first two weeks on the MLS decide how the home is perceived, so the launch plan matters more than the private period.",
+"askAgent": [
+"Confirm the launch date and the seller's reason for staying private.",
+"Report any private-showing feedback already received.",
+"Name the three competing homes the seller has already seen online."
+],
+"orlandoNote": "Pre-launch read generated from Redfin map data and the exclusives sheet. No photos or agent feedback yet; treat it as the question list for the launch meeting.",
+"nextPrice": 656000,
+"author": "Claude, reviewed weekly",
+"voice": "Orlando Jimenez-Ford, Sales Manager"
+},
+"ea-7688771": {
+"headline": "Verify the square footage before anyone quotes a $/sf",
+"primaryIssue": "data",
+"verdict": "The sheet shows 5,357 sf for a 3-bed home, which reads like the lot. The $/sf comparison is unreliable until living area is confirmed, so the position read below is directional only.",
+"photoRead": null,
+"whyStuck": [
+"Area read is based on price band and bed count only.",
+"55 days private without a launch date; private time without a plan is just a delay."
+],
+"challenge": [
+"Who is the buyer for this home, in one sentence, and where are they looking today?",
+"If this launched tomorrow against the 8 homes already active in its band, why does a buyer tour ours first?",
+"What would make the seller agree to a price change now rather than after 30 days on the MLS?"
+],
+"moves": [
+{
+"lever": "data",
+"move": "Confirm living area from the assessor or floor plan and fix the sheet",
+"why": "A wrong square footage makes the $/sf comp set and the Redfin Estimate both wrong on launch day.",
+"priority": 1
+},
+{
+"lever": "process",
+"move": "Set the MLS launch date this week or document why the seller is holding",
+"why": "Exclusives are a runway, not a parking lot.",
+"priority": 2
+},
+{
+"lever": "buyer match",
+"move": "Run the Ava buyer-match prompt against the team's active buyers before launch",
+"why": "A private showing to a matched buyer is the cheapest sale this home will ever have.",
+"priority": 2
+}
+],
+"sellerSummary": "Before 948 W 2nd St, San Pedro goes on the MLS, here is where it stands: 8 similar homes are already for sale within two miles, priced a median $1,070,000, and comparable homes closed at a median $673/sf in the last 90 days. Our launch price of $850,000 is 76% below that benchmark. The first two weeks on the MLS decide how the home is perceived, so the launch plan matters more than the private period.",
+"askAgent": [
+"Confirm the launch date and the seller's reason for staying private.",
+"Report any private-showing feedback already received.",
+"Name the three competing homes the seller has already seen online."
+],
+"orlandoNote": "Pre-launch read generated from Redfin map data and the exclusives sheet. No photos or agent feedback yet; treat it as the question list for the launch meeting.",
+"nextPrice": null,
+"author": "Claude, reviewed weekly",
+"voice": "Orlando Jimenez-Ford, Sales Manager"
+},
+"ea-7701754": {
+"headline": "Priced with the market: the launch has to be flawless to stand out",
+"primaryIssue": "presentation",
+"verdict": "At $1,800,000 the exclusive is within 14% of what closed nearby, so it will rank on presentation and timing, not price. 5 homes in its price band are already active within two miles, median 64 days on market.",
+"photoRead": null,
+"whyStuck": [
+"Nearby actives sit a median 64 days; this is a slow pocket and launch pricing has to assume it.",
+"55 days private without a launch date; private time without a plan is just a delay."
+],
+"challenge": [
+"Who is the buyer for this home, in one sentence, and where are they looking today?",
+"If this launched tomorrow against the 5 homes already active in its band, why does a buyer tour ours first?",
+"What would make the seller agree to a price change now rather than after 30 days on the MLS?"
+],
+"moves": [
+{
+"lever": "presentation",
+"move": "Lead photo, twilight and floor plan ready before launch",
+"why": "When price is neutral, the first eight photos decide which home gets the tour.",
+"priority": 1
+},
+{
+"lever": "process",
+"move": "Set the MLS launch date this week or document why the seller is holding",
+"why": "Exclusives are a runway, not a parking lot.",
+"priority": 2
+},
+{
+"lever": "buyer match",
+"move": "Run the Ava buyer-match prompt against the team's active buyers before launch",
+"why": "A private showing to a matched buyer is the cheapest sale this home will ever have.",
+"priority": 2
+}
+],
+"sellerSummary": "Before 520 The Vlg, Redondo Beach goes on the MLS, here is where it stands: 5 similar homes are already for sale within two miles, priced a median $1,724,000, and comparable homes closed at a median $1026/sf in the last 90 days. Our launch price of $1,800,000 is 14% below that benchmark. The first two weeks on the MLS decide how the home is perceived, so the launch plan matters more than the private period.",
+"askAgent": [
+"Confirm the launch date and the seller's reason for staying private.",
+"Report any private-showing feedback already received.",
+"Name the three competing homes the seller has already seen online."
+],
+"orlandoNote": "Pre-launch read generated from Redfin map data and the exclusives sheet. No photos or agent feedback yet; treat it as the question list for the launch meeting.",
+"nextPrice": null,
+"author": "Claude, reviewed weekly",
+"voice": "Orlando Jimenez-Ford, Sales Manager"
+},
+"ea-8089024": {
+"headline": "No launch price yet",
+"primaryIssue": "data",
+"verdict": "This exclusive cannot be positioned until it carries a price. Get the number on the sheet, then rerun the check.",
+"photoRead": null,
+"whyStuck": [],
+"challenge": [
+"What price would make this the obvious pick against the homes a buyer tours the same weekend?"
+],
+"moves": [
+{
+"lever": "data",
+"move": "Price the exclusive and resubmit",
+"why": "Every other read depends on it.",
+"priority": 1
+}
+],
+"sellerSummary": null,
+"askAgent": [
+"Confirm the intended launch price and the seller's floor.",
+"Confirm living area, beds and baths from the MLS input sheet."
+],
+"orlandoNote": "Pre-launch read generated from Redfin map data and the exclusives sheet. No photos or agent feedback yet; treat it as the question list for the launch meeting.",
+"nextPrice": null,
+"author": "Claude, reviewed weekly",
+"voice": "Orlando Jimenez-Ford, Sales Manager"
+},
+"ea-8092139": {
+"headline": "Priced 17% under the sold set: strong launch, protect it",
+"primaryIssue": "exposure",
+"verdict": "At $775,000 the exclusive is 17% under the sold median $/sf nearby. That is a launch built for multiple offers if the exposure plan matches: full photo set, two weekend opens, and a launch date that gives buyers notice. The risk is not price, it is a quiet launch.",
+"photoRead": null,
+"whyStuck": [
+"Nearby actives sit a median 70 days; this is a slow pocket and launch pricing has to assume it.",
+"55 days private without a launch date; private time without a plan is just a delay."
+],
+"challenge": [
+"Who is the buyer for this home, in one sentence, and where are they looking today?",
+"If this launched tomorrow against the 8 homes already active in its band, why does a buyer tour ours first?",
+"What would make the seller agree to a price change now rather than after 30 days on the MLS?"
+],
+"moves": [
+{
+"lever": "exposure",
+"move": "Launch with a set date, Early Access push and two opens in the first weekend",
+"why": "Under-priced homes only produce multiple offers when buyers see them at the same time.",
+"priority": 1
+},
+{
+"lever": "process",
+"move": "Set the MLS launch date this week or document why the seller is holding",
+"why": "Exclusives are a runway, not a parking lot.",
+"priority": 2
+},
+{
+"lever": "buyer match",
+"move": "Run the Ava buyer-match prompt against the team's active buyers before launch",
+"why": "A private showing to a matched buyer is the cheapest sale this home will ever have.",
+"priority": 2
+}
+],
+"sellerSummary": "Before 27707 Clio Ln, Canyon Country goes on the MLS, here is where it stands: 8 similar homes are already for sale within two miles, priced a median $875,023, and comparable homes closed at a median $412/sf in the last 90 days. Our launch price of $775,000 is 17% below that benchmark. The first two weeks on the MLS decide how the home is perceived, so the launch plan matters more than the private period.",
+"askAgent": [
+"Confirm the launch date and the seller's reason for staying private.",
+"Report any private-showing feedback already received.",
+"Name the three competing homes the seller has already seen online."
+],
+"orlandoNote": "Pre-launch read generated from Redfin map data and the exclusives sheet. No photos or agent feedback yet; treat it as the question list for the launch meeting.",
+"nextPrice": null,
+"author": "Claude, reviewed weekly",
+"voice": "Orlando Jimenez-Ford, Sales Manager"
+},
+"ea-8151723": {
+"headline": "Priced 78% above what closed nearby",
+"primaryIssue": "price",
+"verdict": "At $3,549,000 the exclusive sits 78% above the sold median $/sf within two miles over the last 90 days. The private period will not fix that; the MLS launch will test it in the first 14 days. Either the home has a premium the comps do not show, or the launch price needs to move before the clock starts.",
+"photoRead": null,
+"whyStuck": [
+"0 of 0 direct competitors are already priced lower.",
+"Nearby actives sit a median 69 days; this is a slow pocket and launch pricing has to assume it."
+],
+"challenge": [
+"Who is the buyer for this home, in one sentence, and where are they looking today?",
+"If this launched tomorrow against the 0 homes already active in its band, why does a buyer tour ours first?",
+"What would make the seller agree to a price change now rather than after 30 days on the MLS?"
+],
+"moves": [
+{
+"lever": "price",
+"move": "Reset the launch price before the MLS clock starts",
+"why": "A reduction after launch costs momentum; a lower launch price costs nothing but the conversation.",
+"priority": 1
+},
+{
+"lever": "buyer match",
+"move": "Run the Ava buyer-match prompt against the team's active buyers before launch",
+"why": "A private showing to a matched buyer is the cheapest sale this home will ever have.",
+"priority": 2
+}
+],
+"sellerSummary": "Before 62 8th St Unit A, Hermosa Beach goes on the MLS, here is where it stands: 0 similar homes are already for sale within two miles, priced a median $1,149,000, and comparable homes closed at a median $780/sf in the last 90 days. Our launch price of $3,549,000 is 78% above that benchmark. The first two weeks on the MLS decide how the home is perceived, so the launch plan matters more than the private period.",
+"askAgent": [
+"Confirm the launch date and the seller's reason for staying private.",
+"Report any private-showing feedback already received.",
+"Name the three competing homes the seller has already seen online."
+],
+"orlandoNote": "Pre-launch read generated from Redfin map data and the exclusives sheet. No photos or agent feedback yet; treat it as the question list for the launch meeting.",
+"nextPrice": 1997000,
+"author": "Claude, reviewed weekly",
+"voice": "Orlando Jimenez-Ford, Sales Manager"
+}
+}

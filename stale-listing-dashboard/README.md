@@ -46,6 +46,9 @@ stale-listing-dashboard/
     openhouse.py          open house sheet (+ optional event export) -> openhouses/ docs + weekly rollup
     early_access.py       exclusive sheet + Redfin.com coming-soon crawl -> earlyaccess/ docs + weekly rollup
     pin_batches.py        adds version pins to push batches (data/db/versions.json)
+    refetch_photos.py     re-pulls thin photo sets (Redfin CDN index patterns differ by data source) into photos/ docs
+    autopsy.py            per-listing market-position dossier -> autopsies/ docs (area 2 mi, direct comps, substitutes, solds, pricing paths, traffic, gaps);
+                          --exclusives builds pre-launch checks for private exclusives as autopsies/ea-<propertyId>; --merge-narratives adds Claude's written read
 ```
 
 ## Report scope (since November 2026)
@@ -88,7 +91,17 @@ market-wide numbers are kept under `marketWide` in each week doc.
    (Deal ID, Open House Date, Host, Host Role, Sign Ins, Estimated OH Costs, ...) and passed with `--events`; only events in
    the trailing six months before the sheet date are attached, and paid opens come from associate-hosted events.
 
-Sending Claude the new sheet links (listings + open houses + exclusives, Sundays) runs steps 1 to 7.
+10. Autopsies: `python3 pipeline/autopsy.py --db data/db/<date> --coaching-dir <export of live coaching docs>` computes the dossier for every
+    active listing (map-search results cache in `data/raw/autopsy/`); `--exclusives` adds the pre-launch position checks. Claude then reviews
+    the photo contact sheets for every 60+ listing and writes the narratives (headline, verdict, photo read, why stuck, Socratic questions,
+    ranked moves, seller version, asks) to `data/narratives/<date>.json`, merged with `--merge-narratives`; push `batches/batch-ax*.json`
+    (new docs unpinned, existing ones pinned from versions.json) and bump with `--bump`.
+11. Deliverables: on the page, the Deliverables tab builds one weekly packet per agent (HTML email, Slack post, PDF), seller packs per stale
+    listing (plain-English email, text, one-pager PDF), the pre-launch exclusive briefs and the team brief, all from live data. Orlando
+    approves each packet; Claude creates the Gmail drafts and Slack DMs (Orlando copied) and marks them sent, which writes `comms/` docs.
+    Wednesday: the Routine tab lists agents with 60+ listings and no feedback logged, with a nudge to copy.
+
+Sending Claude the new sheet links (listings + open houses + exclusives, Sundays) runs steps 1 to 11.
 
 ## Database layout
 
@@ -106,6 +119,9 @@ Sending Claude the new sheet links (listings + open houses + exclusives, Sundays
 | `eameta/<propertyId>` | the page | editable listing agent, prompt-copy counts, activity tally (matches, outreach, showings, offers), buyer feedback, activity log |
 | `launches/<dealId>` | pipeline | one team launch from the internal Early Access & Coming Soon report: stage dates, current stage, days in stage, pre-market days, usedExclusive / usedEarlyAccess / usedComingSoon, match to the active listing |
 | `launchweeks/<date>` | pipeline | weekly launch rollup: pre-market now, adoption shares, median pre-market days, by agent, by month |
+| `autopsies/<dealId>` | pipeline + Claude | market-position dossier: subject facts and price history, traffic (opens, showings from feedback), launch path, photo stats, area (2 mi active and 90-day sold medians, months of supply, DOM and $/sf vs area), competition (direct, substitutes, recent solds, rank), pricing paths, market (rate, payment, buying power), cost of waiting, gaps, and Claude's `narrative`; `ea-<propertyId>` docs are pre-launch checks for private exclusives |
+| `coaching/<dealId>.feedback` | the page | structured agent feedback: showings (30 d, since list), views, saves, buyer-agent / consumer / other-agent feedback, seller stance, agent's read, weekly commitment with status and history |
+| `comms/<week>_<kind>_<key>` | the page | deliverables log: agent packets and seller packs with status (draft, approved, sent), approver, channels, timestamps |
 | `market/current` | Claude | rates, stats, narrative, talking points |
 | `playbook/current` | Claude | moves, diagnostics, tier plays, pricing rules, scripts, stats |
 

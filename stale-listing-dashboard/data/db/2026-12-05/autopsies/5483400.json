@@ -1,0 +1,200 @@
+{
+"dealId": "5483400",
+"asOf": "2026-12-05",
+"address": "25651 Pine Creek Ln",
+"city": "Wilmington",
+"zip": "90744",
+"agent": "Michelle Zabukovec",
+"tier": "watch",
+"depth": "brief",
+"status": "Active Listing",
+"dealUrl": "https://www.redfin.com/tools/new/deals/sell/5483400",
+"redfinUrl": "https://www.redfin.com/CA/Wilmington/25651-Pine-Creek-Ln-90744/home/7673984",
+"subject": {
+"price": 375000,
+"originalPrice": 399000,
+"totalReductionPct": -6.0,
+"reductions": [
+{
+"between": [
+"2026-11-22",
+"2026-12-05"
+],
+"from": 399000,
+"to": 375000,
+"pct": -6.0
+}
+],
+"lastReductionDate": "2026-12-01",
+"dom": 16,
+"listDate": "2026-11-20",
+"expirationDate": "2027-05-15",
+"daysToExpiration": 161,
+"beds": 1,
+"baths": 1.0,
+"sqft": 849,
+"ppsf": 442,
+"yearBuilt": 1980,
+"lot": 224736,
+"type": "Townhouse",
+"estimate": 372396,
+"predictedClose": 399000,
+"suggestedPrice": 399000,
+"hot": false,
+"photoCount": 26,
+"remarksLength": 699,
+"remarks": "Welcome to 25651 Pine Creek Lane, a two-level end-unit condo in the gated Harbor Pine Creek community. This one-bedroom, one-bath home offers approximately 849 square feet, with laminate flooring, paint, and appliances. The open lower-level layout includes a living room with a fireplace and sliding-door access to the patio. The kitchen is open to the living and dining areas and includes quartz counters and stainless steel appliances. Upstairs, the bedroom has a walk-in closet and remodeled bathroom. Light and bright floor plan, vaulted ceiling in living room and an end unit - only sharing one ",
+"listedBy": ""
+},
+"gaps": [
+"No open house on record in the last six months.",
+"Showing count is not on file. Agent to enter showings since list date and last 30 days.",
+"Redfin page views and saves are not available to the pipeline. Agent to pull them from the listing's Owner Dashboard.",
+"No buyer-agent or consumer feedback logged."
+],
+"traffic": {
+"openHouses6mo": null,
+"openHouseSignIns": null,
+"openHouseCost": null,
+"lastOpenHouse": null,
+"openHouseEvents": [],
+"nextOpenHouseOnRedfin": false,
+"hotHome": false,
+"views": null,
+"saves": null,
+"showings": null,
+"showingsSource": null,
+"buyerFeedback": null,
+"sellerStance": null
+},
+"launch": {
+"stage": "live",
+"preMarketDays": 0,
+"usedExclusive": false,
+"usedEarlyAccess": false,
+"usedComingSoon": false,
+"dates": {
+"exclusiveStart": null,
+"earlyAccess": null,
+"mlsComingSoon": null,
+"redfinLaunch": "2026-11-20",
+"publicLaunch": "2026-11-20"
+}
+},
+"photos": {
+"onRedfin": 26,
+"reviewed": 1,
+"meanBrightness": 128,
+"darkShare": 0.06,
+"lowRes": 1,
+"leadWidth": 623
+},
+"area": {
+"miles": 2,
+"activeCount": 21,
+"activeMedianDom": 57,
+"activeMedianPpsf": 501,
+"activeMedianPrice": 779000,
+"newLast14": 3,
+"activeOver60": 9,
+"sold90Count": 17,
+"soldMedianPpsf": 467,
+"soldMedianPrice": 722000,
+"soldMedianDom": null,
+"monthsOfSupply": 3.7,
+"domVsArea": 0.3,
+"ppsfVsActivePct": -11.8,
+"ppsfVsSoldPct": -5.4,
+"fetchErrors": []
+},
+"competition": {
+"direct": [],
+"substitutes": [
+{
+"address": "1275 W Capitol #113",
+"city": "San Pedro",
+"zip": "90732",
+"price": 399999,
+"sqft": 711,
+"ppsf": 563,
+"beds": 1.0,
+"baths": 1.0,
+"yearBuilt": 1983,
+"dom": 20,
+"hoa": 594.0,
+"propertyType": "Condo/Co-op",
+"mlsStatus": "Active",
+"soldDate": null,
+"url": "https://www.redfin.com/CA/San-Pedro/1275-W-Capitol-Dr-90732/unit-113/home/7686221",
+"mls": "PV26198980",
+"lat": 33.7546793,
+"lng": -118.3053925,
+"distance": 2.85,
+"isRedfin": false,
+"openHouse": false
+},
+{
+"address": "1432 227th #11",
+"city": "Torrance",
+"zip": "90501",
+"price": 399000,
+"sqft": 865,
+"ppsf": 461,
+"beds": 2.0,
+"baths": 1.0,
+"yearBuilt": 1984,
+"dom": 69,
+"hoa": 150.0,
+"propertyType": "Condo/Co-op",
+"mlsStatus": "Active",
+"soldDate": null,
+"url": "https://www.redfin.com/CA/Torrance/1432-W-227th-St-90501/unit-11/home/7647233",
+"mls": "PV26206116",
+"lat": 33.8198448,
+"lng": -118.3027849,
+"distance": 2.22,
+"isRedfin": false,
+"openHouse": false
+}
+],
+"recentSolds": [],
+"directCount": 0,
+"cheaperThanSubject": 0,
+"newerThanSubject": 0,
+"redfinListed": 0,
+"withOpenHouse": 0,
+"subjectRankByPpsf": null,
+"soldAbsorption90": 0
+},
+"pricing": {
+"paths": [
+{
+"name": "Comp-supported",
+"price": 396000,
+"basis": "Sold median $467/sf within 2 miles, last 90 days, times 849 sf",
+"changePct": 5.6
+},
+{
+"name": "Estimate",
+"price": 372000,
+"basis": "Redfin Estimate or predicted close on the sheet",
+"changePct": -0.8
+}
+]
+},
+"market": {
+"rate30": 7.21,
+"rateAsOf": "week of Dec 3, 2026",
+"rate30YearAgo": 6.19,
+"paymentAt20Down": 2038,
+"paymentYearAgo": 1835,
+"buyingPowerLostPct": 10.0
+},
+"costOfWaiting": {
+"driftPctPerMonth": -0.4,
+"per30Days": 3000,
+"basis": "Market drift from the market document plus roughly 0.4% of price per month in carrying cost (mortgage, tax, insurance, HOA, upkeep)."
+},
+"narrative": null,
+"narrativeAt": null
+}

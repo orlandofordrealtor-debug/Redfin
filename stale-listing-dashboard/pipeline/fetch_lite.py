@@ -191,7 +191,7 @@ def main():
                         misses = 0
                         for k, pu in enumerate(photo_urls(h, a.photo_limit)):
                             t = None
-                            for cand in ((pu, pu.replace("_0.jpg", ".jpg") if k else pu) if k else (pu,)):
+                            for cand in ((pu, pu.replace("_0.jpg", ".jpg"), pu.replace("_0.jpg", "_1.jpg")) if k else (pu,)):
                                 try:
                                     t = thumb_data_uri(cand, 960 if k == 0 else 480, 70)
                                     if t:

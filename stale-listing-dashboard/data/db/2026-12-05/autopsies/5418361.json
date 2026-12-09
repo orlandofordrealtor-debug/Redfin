@@ -1,0 +1,140 @@
+{
+"dealId": "5418361",
+"asOf": "2026-12-05",
+"address": "0 Bronholly Dr",
+"city": "Los Angeles",
+"zip": null,
+"agent": "Dj Bonner",
+"tier": "ultra",
+"depth": "full",
+"status": "Active Listing",
+"dealUrl": "https://www.redfin.com/tools/new/deals/sell/5418361",
+"redfinUrl": null,
+"subject": {
+"price": 200000,
+"originalPrice": 200000,
+"totalReductionPct": 0.0,
+"reductions": [],
+"lastReductionDate": null,
+"dom": 86,
+"listDate": "2026-09-11",
+"expirationDate": "2027-03-11",
+"daysToExpiration": 96,
+"beds": null,
+"baths": null,
+"sqft": null,
+"ppsf": null,
+"yearBuilt": null,
+"lot": null,
+"type": null,
+"estimate": 177027,
+"predictedClose": 200000,
+"suggestedPrice": 200000,
+"hot": false,
+"photoCount": null,
+"remarksLength": null,
+"remarks": "",
+"listedBy": null
+},
+"gaps": [
+"No open house on record in the last six months.",
+"Showing count is not on file. Agent to enter showings since list date and last 30 days.",
+"Redfin page views and saves are not available to the pipeline. Agent to pull them from the listing's Owner Dashboard.",
+"No buyer-agent or consumer feedback logged.",
+"No photos could be pulled from Redfin for review.",
+"Address could not be geocoded; no area or competition read."
+],
+"traffic": {
+"openHouses6mo": null,
+"openHouseSignIns": null,
+"openHouseCost": null,
+"lastOpenHouse": null,
+"openHouseEvents": [],
+"nextOpenHouseOnRedfin": false,
+"hotHome": false,
+"views": null,
+"saves": null,
+"showings": null,
+"showingsSource": null,
+"buyerFeedback": null,
+"sellerStance": null
+},
+"launch": {
+"stage": "live",
+"preMarketDays": 0,
+"usedExclusive": false,
+"usedEarlyAccess": false,
+"usedComingSoon": false,
+"dates": {
+"exclusiveStart": null,
+"earlyAccess": null,
+"mlsComingSoon": null,
+"redfinLaunch": "2026-09-11",
+"publicLaunch": "2026-09-11"
+}
+},
+"photos": {
+"onRedfin": null,
+"reviewed": 0
+},
+"area": null,
+"competition": null,
+"pricing": {
+"paths": []
+},
+"market": {
+"rate30": 7.21,
+"rateAsOf": "week of Dec 3, 2026",
+"rate30YearAgo": 6.19,
+"paymentAt20Down": 1087,
+"paymentYearAgo": 979,
+"buyingPowerLostPct": 10.0
+},
+"costOfWaiting": {
+"driftPctPerMonth": -0.4,
+"per30Days": 1600,
+"basis": "Market drift from the market document plus roughly 0.4% of price per month in carrying cost (mortgage, tax, insurance, HOA, upkeep)."
+},
+"narrative": {
+"headline": "Unaddressed hillside lot with no data on the sheet",
+"primaryIssue": "data",
+"verdict": "A $200,000 land listing with no usable address ('0 Bronholly Dr'), no zip, no photos and no geocode, so no market read is possible from the data we have. The Redfin estimate is $177,027. At 86 days it is within normal land timelines, but a listing we cannot locate on a map is a listing buyers cannot find either.",
+"photoRead": "No photos could be pulled.",
+"whyStuck": [
+"No parcel address or APN on the sheet; cannot be mapped.",
+"No photos or remarks visible.",
+"Land buyers need buildability information that is absent."
+],
+"challenge": [
+"What is the APN and the nearest street address? Does the MLS listing carry a map pin that lands on the parcel?",
+"What can be built and what is the access?",
+"Who are the adjacent owners?"
+],
+"moves": [
+{
+"lever": "Data and presentation",
+"move": "Add APN, map pin, plat, aerial, zoning and access to the listing; confirm it maps correctly on Redfin and Zillow.",
+"why": "An unmappable lot is invisible.",
+"priority": 1
+},
+{
+"lever": "Targeted outreach",
+"move": "Letters to adjacent owners.",
+"why": "Hillside lots sell to neighbors first.",
+"priority": 2
+}
+],
+"sellerSummary": "Your lot is listed without a locatable address or photos, which means buyers cannot find it on the map-based sites they search. The first step is to add the parcel number, a map pin, an aerial and the planning facts, and to reach the neighboring owners directly.",
+"askAgent": [
+"APN and map pin.",
+"Zoning, slope and access.",
+"Inquiries received."
+],
+"orlandoNote": "DJ: part of the land checklist. Address first.",
+"nextPrice": 200000,
+"photoReadDetail": null,
+"author": "Claude, reviewed weekly",
+"voice": "Orlando Jimenez-Ford, Sales Manager"
+},
+"narrativeAt": "2026-12-05"
+}

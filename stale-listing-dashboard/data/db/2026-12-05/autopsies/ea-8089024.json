@@ -1,0 +1,76 @@
+{
+"dealId": "ea-8089024",
+"propertyId": "8089024",
+"kind": "exclusive",
+"asOf": "2026-12-05",
+"address": "20925 Pasco Ct",
+"city": "Diamond Bar",
+"zip": "91765",
+"agent": null,
+"tier": "prelaunch",
+"depth": "prelaunch",
+"status": "exclusive",
+"redfinUrl": "https://www.redfin.com/xx/home/8089024",
+"subject": {
+"price": null,
+"beds": 5.0,
+"baths": 3.0,
+"sqft": 2109.0,
+"ppsf": null,
+"type": "Single Family Residential",
+"firstSeen": "2026-10-15",
+"daysPrivate": 55,
+"description": "Redfin Exclusive: 20925 Pasco Ct, Diamond Bar, CA 91765. 5 beds / 3.0 baths,"
+},
+"gaps": [
+"No price on the exclusives sheet; position check needs a launch price.",
+"55 days private without a launch; private time is counting against momentum even if the MLS clock has not started."
+],
+"traffic": null,
+"launch": {
+"stage": "exclusive",
+"firstSeen": "2026-10-15"
+},
+"photos": {
+"onRedfin": null,
+"reviewed": 0
+},
+"area": null,
+"competition": null,
+"pricing": {
+"paths": []
+},
+"market": {
+"rate30": 7.21,
+"rateAsOf": "week of Dec 3, 2026"
+},
+"costOfWaiting": null,
+"narrative": {
+"headline": "No launch price yet",
+"primaryIssue": "data",
+"verdict": "This exclusive cannot be positioned until it carries a price. Get the number on the sheet, then rerun the check.",
+"photoRead": null,
+"whyStuck": [],
+"challenge": [
+"What price would make this the obvious pick against the homes a buyer tours the same weekend?"
+],
+"moves": [
+{
+"lever": "data",
+"move": "Price the exclusive and resubmit",
+"why": "Every other read depends on it.",
+"priority": 1
+}
+],
+"sellerSummary": null,
+"askAgent": [
+"Confirm the intended launch price and the seller's floor.",
+"Confirm living area, beds and baths from the MLS input sheet."
+],
+"orlandoNote": "Pre-launch read generated from Redfin map data and the exclusives sheet. No photos or agent feedback yet; treat it as the question list for the launch meeting.",
+"nextPrice": null,
+"author": "Claude, reviewed weekly",
+"voice": "Orlando Jimenez-Ford, Sales Manager"
+},
+"narrativeAt": "2026-12-05"
+}

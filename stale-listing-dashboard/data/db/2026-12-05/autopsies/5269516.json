@@ -1,0 +1,199 @@
+{
+"dealId": "5269516",
+"asOf": "2026-12-05",
+"address": "0 Elmcroft Ave",
+"city": "Artesia",
+"zip": "90703",
+"agent": "Dj Bonner",
+"tier": "extreme",
+"depth": "full",
+"status": "Active Listing",
+"dealUrl": "https://www.redfin.com/tools/new/deals/sell/5269516",
+"redfinUrl": "https://www.redfin.com/CA/Artesia/7016-014-022-Elmcroft-Ave-90703/home/179527021",
+"subject": {
+"price": 55000,
+"originalPrice": 145000,
+"totalReductionPct": -62.1,
+"reductions": [
+{
+"between": [
+"2026-10-26",
+"2026-11-22"
+],
+"from": 120000,
+"to": 70000,
+"pct": -41.7
+},
+{
+"between": [
+"2026-11-22",
+"2026-12-05"
+],
+"from": 70000,
+"to": 55000,
+"pct": -21.4
+}
+],
+"lastReductionDate": "2026-12-01",
+"dom": 200,
+"listDate": "2026-05-20",
+"expirationDate": "2027-02-26",
+"daysToExpiration": 83,
+"beds": null,
+"baths": null,
+"sqft": null,
+"ppsf": null,
+"yearBuilt": null,
+"lot": null,
+"type": "Vacant Land",
+"estimate": 48789,
+"predictedClose": 100000,
+"suggestedPrice": 145000,
+"hot": false,
+"photoCount": 0,
+"remarksLength": 0,
+"remarks": "",
+"listedBy": ""
+},
+"gaps": [
+"No open house on record in the last six months.",
+"Showing count is not on file. Agent to enter showings since list date and last 30 days.",
+"Redfin page views and saves are not available to the pipeline. Agent to pull them from the listing's Owner Dashboard.",
+"No buyer-agent or consumer feedback logged.",
+"No photos could be pulled from Redfin for review."
+],
+"traffic": {
+"openHouses6mo": null,
+"openHouseSignIns": null,
+"openHouseCost": null,
+"lastOpenHouse": null,
+"openHouseEvents": [],
+"nextOpenHouseOnRedfin": false,
+"hotHome": false,
+"views": null,
+"saves": null,
+"showings": null,
+"showingsSource": null,
+"buyerFeedback": null,
+"sellerStance": null
+},
+"launch": {
+"stage": "live",
+"preMarketDays": 0,
+"usedExclusive": false,
+"usedEarlyAccess": false,
+"usedComingSoon": false,
+"dates": {
+"exclusiveStart": null,
+"earlyAccess": null,
+"mlsComingSoon": null,
+"redfinLaunch": "2026-05-20",
+"publicLaunch": "2026-05-20"
+}
+},
+"photos": {
+"onRedfin": 0,
+"reviewed": 0
+},
+"area": {
+"miles": 2,
+"activeCount": 4,
+"activeMedianDom": 84,
+"activeMedianPpsf": null,
+"activeMedianPrice": 512500,
+"newLast14": 1,
+"activeOver60": 2,
+"sold90Count": 0,
+"soldMedianPpsf": null,
+"soldMedianPrice": null,
+"soldMedianDom": null,
+"monthsOfSupply": null,
+"domVsArea": 2.4,
+"ppsfVsActivePct": null,
+"ppsfVsSoldPct": null,
+"fetchErrors": []
+},
+"competition": {
+"direct": [],
+"substitutes": [],
+"recentSolds": [],
+"directCount": 0,
+"cheaperThanSubject": 0,
+"newerThanSubject": 0,
+"redfinListed": 0,
+"withOpenHouse": 0,
+"subjectRankByPpsf": null,
+"soldAbsorption90": 0
+},
+"pricing": {
+"paths": [
+{
+"name": "Estimate",
+"price": 49000,
+"basis": "Redfin Estimate or predicted close on the sheet",
+"changePct": -10.9
+}
+]
+},
+"market": {
+"rate30": 7.21,
+"rateAsOf": "week of Dec 3, 2026",
+"rate30YearAgo": 6.19,
+"paymentAt20Down": 299,
+"paymentYearAgo": 269,
+"buyingPowerLostPct": 10.0
+},
+"costOfWaiting": {
+"driftPctPerMonth": -0.4,
+"per30Days": 440,
+"basis": "Market drift from the market document plus roughly 0.4% of price per month in carrying cost (mortgage, tax, insurance, HOA, upkeep)."
+},
+"narrative": {
+"headline": "Land listing cut 62% with no story attached",
+"primaryIssue": "product",
+"verdict": "A vacant Artesia parcel that started at $145,000 and is now $55,000 after two cuts in three weeks, with zero photos on Redfin and no remarks. Two 40%-plus reductions with no marketing tells the land market the seller is distressed; it does not create demand. At $55,000 the Redfin estimate is $48,789, so price is no longer the issue. The listing has nothing a land buyer needs: dimensions, zoning, utilities, access, a plot map.",
+"photoRead": "No photos could be pulled from Redfin.",
+"whyStuck": [
+"200 days on market against 4 active land parcels nearby, median 84 days.",
+"No photos, no remarks, no survey or zoning information on the listing.",
+"Two reductions (-41.7% then -21.4%) in three weeks signal distress instead of value."
+],
+"challenge": [
+"What can a buyer build on this parcel, and where does the listing say so?",
+"Who is the buyer: the neighbor, a small builder, an investor? Have we called the adjacent owners?",
+"Would you rather cut again, or spend $300 on a plot map and a drone photo?"
+],
+"moves": [
+{
+"lever": "Presentation reset",
+"move": "Add a plot map, aerial, lot dimensions, zoning, and utilities-at-street to the listing; write remarks that answer buildability.",
+"why": "Land sells on information, not on price cuts.",
+"priority": 1
+},
+{
+"lever": "Targeted outreach",
+"move": "Letter and door-knock the adjacent owners and the two or three builders active in Artesia.",
+"why": "Small infill lots are bought by neighbors and local builders, not by portal browsers.",
+"priority": 2
+},
+{
+"lever": "Hold price",
+"move": "Stop reducing. $55,000 is already at the estimate; the next move is marketing, not price.",
+"why": "A third cut would push below any defensible value.",
+"priority": 3
+}
+],
+"sellerSummary": "We have reduced the price by more than half in three weeks, and the price is now in line with the estimate. The parcel still is not selling because buyers cannot see what it is: no photos, no map, no zoning or utility information. The next step is to put the facts on the listing and reach the buyers most likely to want it, which are the neighbors and local builders. Another price cut without that would only signal distress.",
+"askAgent": [
+"Zoning, parcel dimensions and utilities status.",
+"Any inquiries received and what they asked.",
+"Seller's timeline and whether they would carry financing."
+],
+"orlandoNote": "DJ: three land listings on your board share the same gap. Let's build one land-listing checklist and apply it to all three this week.",
+"nextPrice": 55000,
+"photoReadDetail": null,
+"author": "Claude, reviewed weekly",
+"voice": "Orlando Jimenez-Ford, Sales Manager"
+},
+"narrativeAt": "2026-12-05"
+}

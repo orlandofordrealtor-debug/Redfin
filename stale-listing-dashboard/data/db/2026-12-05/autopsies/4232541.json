@@ -1,0 +1,114 @@
+{
+"dealId": "4232541",
+"asOf": "2026-12-05",
+"address": "-",
+"city": "-",
+"zip": null,
+"agent": "Erik Miles",
+"tier": "extreme",
+"depth": "full",
+"status": "Active Listing",
+"dealUrl": "https://www.redfin.com/tools/new/deals/sell/4232541",
+"redfinUrl": null,
+"subject": {
+"price": 0,
+"originalPrice": 0,
+"totalReductionPct": 0,
+"reductions": [],
+"lastReductionDate": null,
+"dom": 987,
+"listDate": "2024-03-24",
+"expirationDate": "2024-08-14",
+"daysToExpiration": -843,
+"beds": null,
+"baths": null,
+"sqft": null,
+"ppsf": null,
+"yearBuilt": null,
+"lot": null,
+"type": null,
+"estimate": null,
+"predictedClose": 32500,
+"suggestedPrice": 3300,
+"hot": false,
+"photoCount": null,
+"remarksLength": null,
+"remarks": "",
+"listedBy": null
+},
+"gaps": [
+"No open house on record in the last six months.",
+"Showing count is not on file. Agent to enter showings since list date and last 30 days.",
+"Redfin page views and saves are not available to the pipeline. Agent to pull them from the listing's Owner Dashboard.",
+"No buyer-agent or consumer feedback logged.",
+"No photos could be pulled from Redfin for review.",
+"Address could not be geocoded; no area or competition read."
+],
+"traffic": {
+"openHouses6mo": null,
+"openHouseSignIns": null,
+"openHouseCost": null,
+"lastOpenHouse": null,
+"openHouseEvents": [],
+"nextOpenHouseOnRedfin": false,
+"hotHome": false,
+"views": null,
+"saves": null,
+"showings": null,
+"showingsSource": null,
+"buyerFeedback": null,
+"sellerStance": null
+},
+"launch": null,
+"photos": {
+"onRedfin": null,
+"reviewed": 0
+},
+"area": null,
+"competition": null,
+"pricing": {
+"paths": []
+},
+"market": {
+"rate30": 7.21,
+"rateAsOf": "week of Dec 3, 2026"
+},
+"costOfWaiting": {
+"driftPctPerMonth": -0.4,
+"per30Days": null,
+"basis": "Market drift from the market document plus roughly 0.4% of price per month in carrying cost (mortgage, tax, insurance, HOA, upkeep)."
+},
+"narrative": {
+"headline": "Placeholder record, not a listing",
+"primaryIssue": "data",
+"verdict": "This row has no address, no price and an expiration date in 2024. It is a dead deal record carried on the report for 987 days, not a home we are marketing. It inflates the team's stale count every week.",
+"photoRead": "No property to review.",
+"whyStuck": [
+"No address, price or MLS data on the sheet.",
+"Expired August 2024; 843 days past expiration.",
+"Still counted in the 60+ day inventory and the Extreme tier."
+],
+"challenge": [
+"What is this deal in the CRM, and why is it still open?",
+"Who owns closing it out so the team's numbers are clean?"
+],
+"moves": [
+{
+"lever": "Data hygiene",
+"move": "Close or archive the deal record this week and confirm it drops off the next Listing Details export.",
+"why": "Every stale-inventory percentage we publish is overstated while it stays.",
+"priority": 1
+}
+],
+"sellerSummary": null,
+"askAgent": [
+"Confirm the deal ID and client; close it out in the deal tool."
+],
+"orlandoNote": "Not coaching; housekeeping. Erik to close the record by Friday.",
+"nextPrice": null,
+"photoReadDetail": null,
+"author": "Claude, reviewed weekly",
+"voice": "Orlando Jimenez-Ford, Sales Manager"
+},
+"narrativeAt": "2026-12-05"
+}

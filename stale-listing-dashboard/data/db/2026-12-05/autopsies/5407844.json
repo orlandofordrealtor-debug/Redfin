@@ -1,0 +1,232 @@
+{
+"dealId": "5407844",
+"asOf": "2026-12-05",
+"address": "1220 Linda Flora",
+"city": "Bel Air",
+"zip": "90049",
+"agent": "Gregory Eubanks",
+"tier": "extreme",
+"depth": "full",
+"status": "Active Listing",
+"dealUrl": "https://www.redfin.com/tools/new/deals/sell/5407844",
+"redfinUrl": "https://www.redfin.com/CA/Bel-Air/1220-Linda-Flora-90077/home/160746499",
+"subject": {
+"price": 110000,
+"originalPrice": 110000,
+"totalReductionPct": 0.0,
+"reductions": [],
+"lastReductionDate": null,
+"dom": 103,
+"listDate": "2026-08-25",
+"expirationDate": "2027-02-24",
+"daysToExpiration": 81,
+"beds": null,
+"baths": null,
+"sqft": null,
+"ppsf": null,
+"yearBuilt": null,
+"lot": 30811,
+"type": "Vacant Land",
+"estimate": 82259,
+"predictedClose": 299000,
+"suggestedPrice": 175000,
+"hot": false,
+"photoCount": 6,
+"remarksLength": 281,
+"remarks": "Experience this 30 , 811 sq ft vacant lot of vast canyon located off of Linda Flora Drive in Bel Air! Triangular land with an approximate 15 ft frontage from the street & public access . The parcel is downsloped with an exclusive enclave setup surrounded by prestigious residences.",
+"listedBy": "Gregory Eubanks"
+},
+"gaps": [
+"No open house on record in the last six months.",
+"Showing count is not on file. Agent to enter showings since list date and last 30 days.",
+"Redfin page views and saves are not available to the pipeline. Agent to pull them from the listing's Owner Dashboard.",
+"No buyer-agent or consumer feedback logged."
+],
+"traffic": {
+"openHouses6mo": null,
+"openHouseSignIns": null,
+"openHouseCost": null,
+"lastOpenHouse": null,
+"openHouseEvents": [],
+"nextOpenHouseOnRedfin": false,
+"hotHome": false,
+"views": null,
+"saves": null,
+"showings": null,
+"showingsSource": null,
+"buyerFeedback": null,
+"sellerStance": null
+},
+"launch": {
+"stage": "live",
+"preMarketDays": 0,
+"usedExclusive": false,
+"usedEarlyAccess": false,
+"usedComingSoon": false,
+"dates": {
+"exclusiveStart": null,
+"earlyAccess": null,
+"mlsComingSoon": null,
+"redfinLaunch": "2026-08-25",
+"publicLaunch": "2026-08-25"
+}
+},
+"photos": {
+"onRedfin": 6,
+"reviewed": 6,
+"meanBrightness": 131,
+"darkShare": 0.15,
+"lowRes": 0,
+"leadWidth": 2160
+},
+"area": {
+"miles": 2,
+"activeCount": 43,
+"activeMedianDom": 146,
+"activeMedianPpsf": null,
+"activeMedianPrice": 350000,
+"newLast14": 1,
+"activeOver60": 34,
+"sold90Count": 4,
+"soldMedianPpsf": null,
+"soldMedianPrice": 130000,
+"soldMedianDom": null,
+"monthsOfSupply": 32.2,
+"domVsArea": 0.7,
+"ppsfVsActivePct": null,
+"ppsfVsSoldPct": null,
+"fetchErrors": []
+},
+"competition": {
+"direct": [],
+"substitutes": [],
+"recentSolds": [
+{
+"address": "2260 Benedict Canyon Dr",
+"city": "Beverly Hills",
+"zip": "90210",
+"price": 130000,
+"sqft": null,
+"ppsf": null,
+"beds": null,
+"baths": null,
+"yearBuilt": null,
+"dom": null,
+"hoa": null,
+"propertyType": "Vacant Land",
+"mlsStatus": "Sold",
+"soldDate": "2026-10-23",
+"url": "https://www.redfin.com/CA/Beverly-Hills/2260-Benedict-Canyon-Dr-90210/home/206653122",
+"mls": "26636191",
+"lat": 34.11141,
+"lng": -118.4353,
+"distance": 2.15,
+"isRedfin": false,
+"openHouse": false
+},
+{
+"address": "2260 Benedict Canyon Dr",
+"city": "Beverly Hills",
+"zip": "90210",
+"price": 130000,
+"sqft": null,
+"ppsf": null,
+"beds": null,
+"baths": null,
+"yearBuilt": null,
+"dom": null,
+"hoa": null,
+"propertyType": "Vacant Land",
+"mlsStatus": "",
+"soldDate": null,
+"url": "https://www.redfin.com/CA/Beverly-Hills/2260-Benedict-Canyon-Dr-90210/home/22843343",
+"mls": "",
+"lat": 34.11141,
+"lng": -118.4353,
+"distance": 2.15,
+"isRedfin": false,
+"openHouse": false
+}
+],
+"directCount": 0,
+"cheaperThanSubject": 0,
+"newerThanSubject": 0,
+"redfinListed": 0,
+"withOpenHouse": 0,
+"subjectRankByPpsf": null,
+"soldAbsorption90": 2
+},
+"pricing": {
+"paths": [
+{
+"name": "Estimate",
+"price": 82000,
+"basis": "Redfin Estimate or predicted close on the sheet",
+"changePct": -25.5
+}
+]
+},
+"market": {
+"rate30": 7.21,
+"rateAsOf": "week of Dec 3, 2026",
+"rate30YearAgo": 6.19,
+"paymentAt20Down": 598,
+"paymentYearAgo": 538,
+"buyingPowerLostPct": 10.0
+},
+"costOfWaiting": {
+"driftPctPerMonth": -0.4,
+"per30Days": 880,
+"basis": "Market drift from the market document plus roughly 0.4% of price per month in carrying cost (mortgage, tax, insurance, HOA, upkeep)."
+},
+"narrative": {
+"headline": "A 30,000-foot Bel Air slope with a 15-foot frontage",
+"primaryIssue": "product",
+"verdict": "A triangular, downsloped 30,811 square foot parcel with about 15 feet of street frontage at $110,000. The Redfin estimate is $82,259 and the two nearby land sales in 90 days closed at $130,000. Land in this radius takes 146 days median with 32 months of supply, so 103 days is not unusual; the issue is that nothing in the listing (six photos, 281 characters of remarks) answers whether a house can be built and at what cost.",
+"photoRead": "Aerial of brush, a plat map, neighbor roofs, one city-lights view frame, a street-level shot of overgrown brush at a utility pole. The view frame is the only asset and it is fourth.",
+"whyStuck": [
+"Buildability is unanswered: access, slope, geology, utilities.",
+"32 months of land supply nearby; median 146 days.",
+"Remarks are 281 characters.",
+"The view, the one selling point, is buried."
+],
+"challenge": [
+"Can a house be built here, and what would a soils report and access easement cost to answer?",
+"Who are the last three buyers of comparable Bel Air slope lots and what did they do with them?",
+"Is the realistic buyer the uphill or downhill neighbor?"
+],
+"moves": [
+{
+"lever": "Presentation reset",
+"move": "Lead with the city-lights frame; add a topo overlay, the access route, and a one-page buildability summary (zoning, slope, utilities, any prior permits).",
+"why": "Land buyers need the answers before they call.",
+"priority": 1
+},
+{
+"lever": "Targeted outreach",
+"move": "Letters to the adjoining owners and to the hillside builders active in 90049.",
+"why": "Neighbors buy slope lots to protect views; builders buy them if access works.",
+"priority": 2
+},
+{
+"lever": "Price",
+"move": "Hold $110,000 while information is added; if no inquiries in 45 days, $89,000.",
+"why": "Comparable sales at $130,000 support holding if the story improves.",
+"priority": 3
+}
+],
+"sellerSummary": "Hillside lots in Bel Air take a long time to sell, and yours has the additional questions of a narrow frontage and a downslope. Buyers need to know whether and how it can be built on before they will make an offer, and the listing does not yet answer that. The plan is to add the planning information and a view-first photo set, and to contact the neighbors and hillside builders directly. Price is reasonable against the nearby sales for now.",
+"askAgent": [
+"Access and easement situation.",
+"Any soils or survey work on file.",
+"Inquiries received.",
+"Seller's goal and timeline."
+],
+"orlandoNote": "Gregory: this is a patience listing. Make it informational and let the neighbors know it is for sale.",
+"nextPrice": 110000,
+"photoReadDetail": "Vacant hillside lot: aerial of brush, a plat map, neighbor roofs, a city-lights view frame, and a street-level shot of overgrown brush at a utility pole. Only 6 photos. The one asset (the view) is photo 4; lead with it. Land buyers need the survey, slope, utilities, and buildability story in the remarks and supplements.",
+"author": "Claude, reviewed weekly",
+"voice": "Orlando Jimenez-Ford, Sales Manager"
+},
+"narrativeAt": "2026-12-05"
+}
