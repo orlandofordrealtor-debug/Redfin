@@ -125,6 +125,37 @@
 "leadWidth": 623
 },
 "area": {
+"pendingCount": 0,
+"pendingMedianPrice": null,
+"pendingMedianPpsf": null,
+"pendingMedianDom": null,
+"absorption": 0,
+"soldByMonth": [
+{
+"window": "0-30d",
+"label": "Last 30 days",
+"count": 0,
+"medianPpsf": null,
+"medianPrice": null,
+"medianDom": null
+},
+{
+"window": "31-60d",
+"label": "31 to 60 days ago",
+"count": 3,
+"medianPpsf": 460,
+"medianPrice": 710000,
+"medianDom": null
+},
+{
+"window": "61-90d",
+"label": "61 to 90 days ago",
+"count": 1,
+"medianPpsf": 614,
+"medianPrice": 785000,
+"medianDom": null
+}
+],
 "miles": 2,
 "activeCount": 2,
 "activeMedianDom": 92,
@@ -400,6 +431,62 @@
 "distance": 0.55,
 "isRedfin": false,
 "openHouse": false
+}
+],
+"pendings": [],
+"position": [
+{
+"kind": "sold",
+"address": "1336 Locust Ave #5",
+"city": "Long Beach",
+"price": 710000,
+"ppsf": 460,
+"sqft": 1543,
+"beds": 3.0,
+"dom": null,
+"distance": 0.55,
+"url": "https://www.redfin.com/CA/Long-Beach/1336-Locust-Ave-90813/unit-5/home/206088058",
+"soldDate": "2026-10-09",
+"rank": 1
+},
+{
+"kind": "sold",
+"address": "1336 Locust Ave #3",
+"city": "Long Beach",
+"price": 695000,
+"ppsf": 475,
+"sqft": 1464,
+"beds": 3.0,
+"dom": null,
+"distance": 0.55,
+"url": "https://www.redfin.com/CA/Long-Beach/1336-Locust-Ave-90813/unit-3/home/203592792",
+"soldDate": "2026-11-04",
+"rank": 2
+},
+{
+"kind": "active",
+"address": "2535 California Ave #1",
+"city": "Signal Hill",
+"price": 678000,
+"ppsf": 555,
+"sqft": 1222,
+"beds": 2.0,
+"dom": 87,
+"distance": 1.92,
+"url": "https://www.redfin.com/CA/Signal-Hill/2535-California-Ave-90755/unit-1/home/206155523",
+"rank": 3
+},
+{
+"kind": "subject",
+"address": "726 Elm Ave # 403",
+"city": "Long Beach",
+"price": 599900,
+"ppsf": 391,
+"sqft": 1536,
+"beds": 3,
+"dom": 117,
+"distance": 0,
+"rank": 4
 }
 ],
 "directCount": 1,

@@ -115,6 +115,37 @@
 "leadWidth": 623
 },
 "area": {
+"pendingCount": 2,
+"pendingMedianPrice": 650000,
+"pendingMedianPpsf": 448,
+"pendingMedianDom": 120,
+"absorption": 25,
+"soldByMonth": [
+{
+"window": "0-30d",
+"label": "Last 30 days",
+"count": 4,
+"medianPpsf": 480,
+"medianPrice": 667500,
+"medianDom": null
+},
+{
+"window": "31-60d",
+"label": "31 to 60 days ago",
+"count": 1,
+"medianPpsf": 562,
+"medianPrice": 837000,
+"medianDom": null
+},
+{
+"window": "61-90d",
+"label": "61 to 90 days ago",
+"count": 0,
+"medianPpsf": null,
+"medianPrice": null,
+"medianDom": null
+}
+],
 "miles": 2,
 "activeCount": 6,
 "activeMedianDom": 68,
@@ -459,6 +490,139 @@
 "distance": 1.74,
 "isRedfin": false,
 "openHouse": false
+}
+],
+"pendings": [
+{
+"address": "515 E Hazel #6",
+"city": "Inglewood",
+"zip": "90302",
+"price": 575000,
+"sqft": 1288,
+"ppsf": 446,
+"beds": 3.0,
+"baths": 2.0,
+"yearBuilt": 1988,
+"dom": 60,
+"hoa": 250.0,
+"propertyType": "Townhouse",
+"mlsStatus": "Contingent",
+"soldDate": null,
+"url": "https://www.redfin.com/CA/Inglewood/515-E-Hazel-St-90302/unit-6/home/6433650",
+"mls": "PW26219266",
+"lat": 33.9731418,
+"lng": -118.3487638,
+"distance": 0.96,
+"isRedfin": false,
+"openHouse": false
+}
+],
+"position": [
+{
+"kind": "sold",
+"address": "3500 W Manchester #130",
+"city": "Inglewood",
+"price": 685000,
+"ppsf": 556,
+"sqft": 1233,
+"beds": 2.0,
+"dom": null,
+"distance": 1.66,
+"url": "https://www.redfin.com/CA/Inglewood/3500-W-Manchester-Blvd-90305/unit-130/home/6461559",
+"soldDate": "2026-11-14",
+"rank": 1
+},
+{
+"kind": "sold",
+"address": "3500 W Manchester Blvd #195",
+"city": "Inglewood",
+"price": 650000,
+"ppsf": 358,
+"sqft": 1816,
+"beds": 3.0,
+"dom": null,
+"distance": 1.74,
+"url": "https://www.redfin.com/CA/Inglewood/3500-W-Manchester-Blvd-90305/unit-195/home/6460987",
+"soldDate": "2026-12-04",
+"rank": 2
+},
+{
+"kind": "active",
+"address": "5951 Canterbury Dr #20",
+"city": "Culver City",
+"price": 599000,
+"ppsf": 616,
+"sqft": 972,
+"beds": 2.0,
+"dom": 72,
+"distance": 1.98,
+"url": "https://www.redfin.com/CA/Culver-City/5951-Canterbury-Dr-90230/unit-20/home/6650475",
+"rank": 3
+},
+{
+"kind": "subject",
+"address": "321 W Queen St # 20",
+"city": "Inglewood",
+"price": 575000,
+"ppsf": 435,
+"sqft": 1322,
+"beds": 3,
+"dom": 128,
+"distance": 0,
+"rank": 4
+},
+{
+"kind": "pending",
+"address": "515 E Hazel #6",
+"city": "Inglewood",
+"price": 575000,
+"ppsf": 446,
+"sqft": 1288,
+"beds": 3.0,
+"dom": 60,
+"distance": 0.96,
+"url": "https://www.redfin.com/CA/Inglewood/515-E-Hazel-St-90302/unit-6/home/6433650",
+"status": "Contingent",
+"rank": 5
+},
+{
+"kind": "active",
+"address": "532 Venice Way #4",
+"city": "Inglewood",
+"price": 549000,
+"ppsf": 416,
+"sqft": 1320,
+"beds": 2.0,
+"dom": 72,
+"distance": 0.57,
+"url": "https://www.redfin.com/CA/Inglewood/532-Venice-Way-90302/unit-4/home/6443769",
+"rank": 6
+},
+{
+"kind": "active",
+"address": "534 E Hazel St #6",
+"city": "Inglewood",
+"price": 519000,
+"ppsf": 441,
+"sqft": 1177,
+"beds": 2.0,
+"dom": 48,
+"distance": 0.97,
+"url": "https://www.redfin.com/CA/Inglewood/534-E-Hazel-St-90302/unit-6/home/6434033",
+"rank": 7
+},
+{
+"kind": "active",
+"address": "312 E Plymouth St #4",
+"city": "Inglewood",
+"price": 489000,
+"ppsf": 481,
+"sqft": 1017,
+"beds": 2.0,
+"dom": 63,
+"distance": 0.84,
+"url": "https://www.redfin.com/CA/Inglewood/312-E-Plymouth-St-90302/unit-4/home/6436878",
+"rank": 8
 }
 ],
 "directCount": 4,

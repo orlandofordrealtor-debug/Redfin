@@ -90,6 +90,37 @@
 "leadWidth": 623
 },
 "area": {
+"pendingCount": 8,
+"pendingMedianPrice": 849495,
+"pendingMedianPpsf": 490,
+"pendingMedianDom": 41,
+"absorption": 28,
+"soldByMonth": [
+{
+"window": "0-30d",
+"label": "Last 30 days",
+"count": 5,
+"medianPpsf": 467,
+"medianPrice": 725000,
+"medianDom": null
+},
+{
+"window": "31-60d",
+"label": "31 to 60 days ago",
+"count": 6,
+"medianPpsf": 456,
+"medianPrice": 766000,
+"medianDom": null
+},
+{
+"window": "61-90d",
+"label": "61 to 90 days ago",
+"count": 8,
+"medianPpsf": 472,
+"medianPrice": 783500,
+"medianDom": null
+}
+],
 "miles": 2,
 "activeCount": 21,
 "activeMedianDom": 44,
@@ -365,6 +396,62 @@
 "distance": 1.19,
 "isRedfin": false,
 "openHouse": false
+}
+],
+"pendings": [],
+"position": [
+{
+"kind": "sold",
+"address": "1351 W 7th #3",
+"city": "San Pedro",
+"price": 573000,
+"ppsf": 425,
+"sqft": 1348,
+"beds": 2.0,
+"dom": null,
+"distance": 1.19,
+"url": "https://www.redfin.com/CA/San-Pedro/1351-W-7th-St-90732/unit-3/home/7692931",
+"soldDate": "2026-10-23",
+"rank": 1
+},
+{
+"kind": "sold",
+"address": "28613 Vista Madera",
+"city": "Rancho Palos Verdes",
+"price": 570000,
+"ppsf": 508,
+"sqft": 1122,
+"beds": 2.0,
+"dom": null,
+"distance": 0.44,
+"url": "https://www.redfin.com/CA/Rancho-Palos-Verdes/28613-Vista-Madera-90275/home/7729885",
+"soldDate": "2026-09-25",
+"rank": 2
+},
+{
+"kind": "subject",
+"address": "1380 W Capitol Dr # 325",
+"city": "San Pedro",
+"price": 535000,
+"ppsf": 476,
+"sqft": 1123,
+"beds": 2,
+"dom": 38,
+"distance": 0,
+"rank": 3
+},
+{
+"kind": "active",
+"address": "426 W 12th St #4",
+"city": "San Pedro",
+"price": 519000,
+"ppsf": 489,
+"sqft": 1062,
+"beds": 2.0,
+"dom": 44,
+"distance": 1.93,
+"url": "https://www.redfin.com/CA/San-Pedro/426-W-12th-St-90731/unit-4/home/7691111",
+"rank": 4
 }
 ],
 "directCount": 1,

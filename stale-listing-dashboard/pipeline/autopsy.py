@@ -61,18 +61,48 @@ def shape_row(g, lat0, lng0, sold):
 def area_fetch(did, asof, lat, lng, refresh):
     os.makedirs(RAW, exist_ok=True)
     p = os.path.join(RAW, f"{did}-{asof}.json")
-    if os.path.exists(p) and not refresh:
-        return json.load(open(p))
-    out = {}
-    for key, miles, sold in (("active2", 2.0, None), ("sold2", 2.0, 90), ("active3", 3.0, None)):
+    out = json.load(open(p)) if os.path.exists(p) and not refresh else {}
+    todo = [k for k in ("active2", "sold2", "active3", "pending2") if k not in out]
+    for key in todo:
+        miles = 3.0 if key == "active3" else 2.0; sold = 90 if key == "sold2" else None; status = 130 if key == "pending2" else None
         try:
-            rows = gis_csv(lat, lng, miles, sold_days=sold)
+            rows = gis_csv(lat, lng, miles, sold_days=sold, status=status)
             out[key] = [shape_row(r, lat, lng, bool(sold)) for r in rows]
+            out.pop(key + "Error", None)
         except Exception as e:  # noqa
             out[key] = None; out[key + "Error"] = str(e)[:80]
         time.sleep(0.4)
-    json.dump(out, open(p, "w"))
+    if todo:
+        json.dump(out, open(p, "w"))
     return out
+
+
+def month_buckets(sold, asof):
+    """Sold homes grouped into trailing 30-day windows: [0-30, 31-60, 61-90] days before asof."""
+    d0 = dt.date.fromisoformat(asof); out = []
+    for i, (lo, hi) in enumerate(((0, 30), (31, 60), (61, 90))):
+        rows = []
+        for x in sold:
+            if not x.get("soldDate"):
+                continue
+            age = (d0 - dt.date.fromisoformat(x["soldDate"])).days
+            if lo <= age <= hi:
+                rows.append(x)
+        out.append({"window": f"{lo}-{hi}d", "label": ["Last 30 days", "31 to 60 days ago", "61 to 90 days ago"][i], "count": len(rows),
+                    "medianPpsf": med([x["ppsf"] for x in rows]), "medianPrice": med([x["price"] for x in rows]), "medianDom": med([x["dom"] for x in rows])})
+    return out
+
+
+def position_rows(subject, direct, pendings, solds):
+    """One ranked list for the ladder and band map: subject, direct actives, pendings and solds, sorted by price."""
+    rows = [{"kind": "subject", **subject}]
+    rows += [{"kind": "active", "address": x["address"], "city": x.get("city"), "price": x["price"], "ppsf": x.get("ppsf"), "sqft": x.get("sqft"), "beds": x.get("beds"), "dom": x.get("dom"), "distance": x.get("distance"), "url": x.get("url")} for x in direct]
+    rows += [{"kind": "pending", "address": x["address"], "city": x.get("city"), "price": x["price"], "ppsf": x.get("ppsf"), "sqft": x.get("sqft"), "beds": x.get("beds"), "dom": x.get("dom"), "distance": x.get("distance"), "url": x.get("url"), "status": x.get("mlsStatus")} for x in pendings]
+    rows += [{"kind": "sold", "address": x["address"], "city": x.get("city"), "price": x["price"], "ppsf": x.get("ppsf"), "sqft": x.get("sqft"), "beds": x.get("beds"), "dom": x.get("dom"), "distance": x.get("distance"), "url": x.get("url"), "soldDate": x.get("soldDate")} for x in solds]
+    rows.sort(key=lambda r: (r.get("price") or 0), reverse=True)
+    for i, r in enumerate(rows):
+        r["rank"] = i + 1
+    return rows
 
 
 def same_type(a, b):
@@ -167,9 +197,13 @@ def build(l, ph, oh, ln, co, mk, asof, refresh):
         act = [x for x in act if not (x["address"].lower().split(" unit")[0].split(" #")[0] == (l.get("address") or "").lower().split(" unit")[0].split(" #")[0] and (x.get("sqft") == sqft or not sqft))]
         sold = [x for x in (A.get("sold2") or []) if same_type(x.get("propertyType"), doc["subject"]["type"]) and x.get("price")]
         act3 = [x for x in (A.get("active3") or []) if x.get("price")]
+        pend = [x for x in (A.get("pending2") or []) if same_type(x.get("propertyType"), doc["subject"]["type"]) and x.get("price")]
         a_dom = med([x["dom"] for x in act]); a_ppsf = med([x["ppsf"] for x in act]); s_ppsf = med([x["ppsf"] for x in sold])
         sold_per_month = len(sold) / 3 if sold else 0
         doc["area"] = {
+            "pendingCount": len(pend), "pendingMedianPrice": med([x["price"] for x in pend]), "pendingMedianPpsf": med([x["ppsf"] for x in pend]), "pendingMedianDom": med([x["dom"] for x in pend]),
+            "absorption": round(len(pend) / (len(pend) + len(act)) * 100) if (pend or act) else None,
+            "soldByMonth": month_buckets(sold, asof),
             "miles": 2, "activeCount": len(act), "activeMedianDom": a_dom, "activeMedianPpsf": a_ppsf, "activeMedianPrice": med([x["price"] for x in act]),
             "newLast14": sum(1 for x in act if (x.get("dom") or 999) <= 14), "activeOver60": sum(1 for x in act if (x.get("dom") or 0) >= 60),
             "sold90Count": len(sold), "soldMedianPpsf": s_ppsf, "soldMedianPrice": med([x["price"] for x in sold]),
@@ -186,9 +220,11 @@ def build(l, ph, oh, ln, co, mk, asof, refresh):
         direct = sorted([x for x in act if near(x)], key=lambda x: (x.get("distance") or 9, abs(x["price"] - price)))[:8]
         subs = sorted([x for x in act3 if near(x, 0.10, 1) and x["address"] != l.get("address") and x not in direct], key=lambda x: ((x.get("dom") or 999), x["price"]))[:8]
         solds = sorted([x for x in sold if near(x, 0.20, 1)], key=lambda x: (x.get("distance") or 9))[:6]
+        pends = sorted([x for x in pend if near(x, 0.20, 1)], key=lambda x: (x.get("distance") or 9))[:6]
         cheaper = sum(1 for x in direct if x["price"] < price); newer = sum(1 for x in direct if (x.get("dom") or 999) < dom)
         doc["competition"] = {
-            "direct": direct, "substitutes": subs, "recentSolds": solds,
+            "direct": direct, "substitutes": subs, "recentSolds": solds, "pendings": pends,
+            "position": position_rows({"address": l.get("address"), "city": l.get("city"), "price": price, "ppsf": ppsf, "sqft": sqft, "beds": doc["subject"]["beds"], "dom": dom, "distance": 0}, direct, pends, solds),
             "directCount": len(direct), "cheaperThanSubject": cheaper, "newerThanSubject": newer,
             "redfinListed": sum(1 for x in direct if x.get("isRedfin")), "withOpenHouse": sum(1 for x in direct if x.get("openHouse")),
             "subjectRankByPpsf": (sorted([x["ppsf"] for x in direct if x.get("ppsf")] + [ppsf], reverse=True).index(ppsf) + 1) if ppsf and direct else None,
@@ -262,9 +298,11 @@ def build_exclusive(e, mk, asof, refresh):
         act = [x for x in (A.get("active2") or []) if same_type(x.get("propertyType"), ptype) and x.get("price") and x["address"].lower() != (e.get("address") or "").lower()]
         sold = [x for x in (A.get("sold2") or []) if same_type(x.get("propertyType"), ptype) and x.get("price")]
         act3 = [x for x in (A.get("active3") or []) if x.get("price")]
+        pend = [x for x in (A.get("pending2") or []) if same_type(x.get("propertyType"), ptype) and x.get("price")]
         a_dom = med([x["dom"] for x in act]); a_ppsf = med([x["ppsf"] for x in act]); s_ppsf = med([x["ppsf"] for x in sold])
         spm = len(sold) / 3 if sold else 0
-        doc["area"] = {"miles": 2, "activeCount": len(act), "activeMedianDom": a_dom, "activeMedianPpsf": a_ppsf, "activeMedianPrice": med([x["price"] for x in act]),
+        doc["area"] = {"pendingCount": len(pend), "pendingMedianPrice": med([x["price"] for x in pend]), "pendingMedianPpsf": med([x["ppsf"] for x in pend]), "pendingMedianDom": med([x["dom"] for x in pend]),
+                       "absorption": round(len(pend) / (len(pend) + len(act)) * 100) if (pend or act) else None, "soldByMonth": month_buckets(sold, asof), "miles": 2, "activeCount": len(act), "activeMedianDom": a_dom, "activeMedianPpsf": a_ppsf, "activeMedianPrice": med([x["price"] for x in act]),
                        "newLast14": sum(1 for x in act if (x.get("dom") or 999) <= 14), "activeOver60": sum(1 for x in act if (x.get("dom") or 0) >= 60),
                        "sold90Count": len(sold), "soldMedianPpsf": s_ppsf, "soldMedianPrice": med([x["price"] for x in sold]), "soldMedianDom": med([x["dom"] for x in sold]),
                        "monthsOfSupply": round(len(act) / spm, 1) if spm else None, "domVsArea": None,
@@ -275,7 +313,9 @@ def build_exclusive(e, mk, asof, refresh):
         direct = sorted([x for x in act if near(x)], key=lambda x: (x.get("distance") or 9, abs(x["price"] - price)))[:8]
         subs = sorted([x for x in act3 if near(x, 0.10, 1) and x not in direct and x["address"].lower() != (e.get("address") or "").lower()], key=lambda x: ((x.get("dom") or 999), x["price"]))[:8]
         solds = sorted([x for x in sold if near(x, 0.20, 1)], key=lambda x: (x.get("distance") or 9))[:6]
-        doc["competition"] = {"direct": direct, "substitutes": subs, "recentSolds": solds, "directCount": len(direct),
+        pends = sorted([x for x in pend if near(x, 0.20, 1)], key=lambda x: (x.get("distance") or 9))[:6]
+        doc["competition"] = {"direct": direct, "substitutes": subs, "recentSolds": solds, "pendings": pends, "directCount": len(direct),
+                              "position": position_rows({"address": e.get("address"), "city": e.get("city"), "price": price, "ppsf": ppsf, "sqft": sqft, "beds": beds, "dom": 0, "distance": 0}, direct, pends, solds),
                               "cheaperThanSubject": sum(1 for x in direct if x["price"] < price), "newerThanSubject": sum(1 for x in direct if (x.get("dom") or 999) <= 14),
                               "redfinListed": sum(1 for x in direct if x.get("isRedfin")), "withOpenHouse": sum(1 for x in direct if x.get("openHouse")),
                               "subjectRankByPpsf": (sorted([x["ppsf"] for x in direct if x.get("ppsf")] + [ppsf], reverse=True).index(ppsf) + 1) if ppsf and direct else None,

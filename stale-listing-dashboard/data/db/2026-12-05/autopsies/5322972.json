@@ -146,6 +146,37 @@
 "leadWidth": 310
 },
 "area": {
+"pendingCount": 2,
+"pendingMedianPrice": 2224500,
+"pendingMedianPpsf": 1230,
+"pendingMedianDom": 102,
+"absorption": 10,
+"soldByMonth": [
+{
+"window": "0-30d",
+"label": "Last 30 days",
+"count": 4,
+"medianPpsf": 818,
+"medianPrice": 1452000,
+"medianDom": null
+},
+{
+"window": "31-60d",
+"label": "31 to 60 days ago",
+"count": 0,
+"medianPpsf": null,
+"medianPrice": null,
+"medianDom": null
+},
+{
+"window": "61-90d",
+"label": "61 to 90 days ago",
+"count": 6,
+"medianPpsf": 875,
+"medianPrice": 1540000,
+"medianDom": null
+}
+],
 "miles": 2,
 "activeCount": 18,
 "activeMedianDom": 54,
@@ -376,6 +407,34 @@
 }
 ],
 "recentSolds": [],
+"pendings": [],
+"position": [
+{
+"kind": "active",
+"address": "1834 11th St #2",
+"city": "Santa Monica",
+"price": 849000,
+"ppsf": 626,
+"sqft": 1356,
+"beds": 2.0,
+"dom": 6,
+"distance": 1.78,
+"url": "https://www.redfin.com/CA/Santa-Monica/1834-11th-St-90404/unit-2/home/6774550",
+"rank": 1
+},
+{
+"kind": "subject",
+"address": "1240 Franklin St # 5",
+"city": "Santa Monica",
+"price": 749800,
+"ppsf": 782,
+"sqft": 959,
+"beds": 1,
+"dom": 103,
+"distance": 0,
+"rank": 2
+}
+],
 "directCount": 1,
 "cheaperThanSubject": 0,
 "newerThanSubject": 1,

@@ -122,6 +122,37 @@
 "leadWidth": 623
 },
 "area": {
+"pendingCount": 1,
+"pendingMedianPrice": 724999,
+"pendingMedianPpsf": 449,
+"pendingMedianDom": 181,
+"absorption": 11,
+"soldByMonth": [
+{
+"window": "0-30d",
+"label": "Last 30 days",
+"count": 1,
+"medianPpsf": 445,
+"medianPrice": 410000,
+"medianDom": null
+},
+{
+"window": "31-60d",
+"label": "31 to 60 days ago",
+"count": 1,
+"medianPpsf": 562,
+"medianPrice": 837000,
+"medianDom": null
+},
+{
+"window": "61-90d",
+"label": "61 to 90 days ago",
+"count": 1,
+"medianPpsf": 697,
+"medianPrice": 1000000,
+"medianDom": null
+}
+],
 "miles": 2,
 "activeCount": 8,
 "activeMedianDom": 68,
@@ -375,6 +406,85 @@
 }
 ],
 "recentSolds": [],
+"pendings": [
+{
+"address": "645 W Regent",
+"city": "Inglewood",
+"zip": "90301",
+"price": 724999,
+"sqft": 1615,
+"ppsf": 449,
+"beds": 3.0,
+"baths": 2.5,
+"yearBuilt": 1999,
+"dom": 181,
+"hoa": 460.0,
+"propertyType": "Townhouse",
+"mlsStatus": "Contingent",
+"soldDate": null,
+"url": "https://www.redfin.com/CA/Inglewood/645-W-Regent-St-90301/home/8101653",
+"mls": "SR26125493",
+"lat": 33.9644546,
+"lng": -118.3669621,
+"distance": 1.78,
+"isRedfin": false,
+"openHouse": false
+}
+],
+"position": [
+{
+"kind": "pending",
+"address": "645 W Regent",
+"city": "Inglewood",
+"price": 724999,
+"ppsf": 449,
+"sqft": 1615,
+"beds": 3.0,
+"dom": 181,
+"distance": 1.78,
+"url": "https://www.redfin.com/CA/Inglewood/645-W-Regent-St-90301/home/8101653",
+"status": "Contingent",
+"rank": 1
+},
+{
+"kind": "subject",
+"address": "5845 Doverwood Dr # 106",
+"city": "Culver City",
+"price": 629000,
+"ppsf": 497,
+"sqft": 1265,
+"beds": 2,
+"dom": 103,
+"distance": 0,
+"rank": 2
+},
+{
+"kind": "active",
+"address": "5951 Canterbury Dr #20",
+"city": "Culver City",
+"price": 599000,
+"ppsf": 616,
+"sqft": 972,
+"beds": 2.0,
+"dom": 72,
+"distance": 0.48,
+"url": "https://www.redfin.com/CA/Culver-City/5951-Canterbury-Dr-90230/unit-20/home/6650475",
+"rank": 3
+},
+{
+"kind": "active",
+"address": "532 Venice Way #4",
+"city": "Inglewood",
+"price": 549000,
+"ppsf": 416,
+"sqft": 1320,
+"beds": 2.0,
+"dom": 72,
+"distance": 1.63,
+"url": "https://www.redfin.com/CA/Inglewood/532-Venice-Way-90302/unit-4/home/6443769",
+"rank": 4
+}
+],
 "directCount": 2,
 "cheaperThanSubject": 2,
 "newerThanSubject": 2,

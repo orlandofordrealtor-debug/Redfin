@@ -92,11 +92,13 @@ market-wide numbers are kept under `marketWide` in each week doc.
    the trailing six months before the sheet date are attached, and paid opens come from associate-hosted events.
 
 10. Autopsies: `python3 pipeline/autopsy.py --db data/db/<date> --coaching-dir <export of live coaching docs>` computes the dossier for every
-    active listing (map-search results cache in `data/raw/autopsy/`); `--exclusives` adds the pre-launch position checks. Claude then reviews
+    active listing: active, pending (status 130) and 90-day sold homes within two miles, the ranked position set, monthly sold trend,
+    pricing paths and gaps (map-search results cache in `data/raw/autopsy/`); `--exclusives` adds the pre-launch position checks. Claude then reviews
     the photo contact sheets for every 60+ listing and writes the narratives (headline, verdict, photo read, why stuck, Socratic questions,
     ranked moves, seller version, asks) to `data/narratives/<date>.json`, merged with `--merge-narratives`; push `batches/batch-ax*.json`
     (new docs unpinned, existing ones pinned from versions.json) and bump with `--bump`.
-11. Deliverables: on the page, the Deliverables tab builds one weekly packet per agent (HTML email, Slack post, PDF), seller packs per stale
+11. Deliverables: on the page, the Deliverables tab builds one weekly brief per agent (HTML email with tier track, price band map, ladder,
+    sold trend, pricing paths, cost of waiting, moves and questions; Slack post with text scorecards; PDF with one section per listing), seller packs per stale
     listing (plain-English email, text, one-pager PDF), the pre-launch exclusive briefs and the team brief, all from live data. Orlando
     approves each packet; Claude creates the Gmail drafts and Slack DMs (Orlando copied) and marks them sent, which writes `comms/` docs.
     Wednesday: the Routine tab lists agents with 60+ listings and no feedback logged, with a nudge to copy.

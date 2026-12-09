@@ -90,6 +90,37 @@
 "leadWidth": 623
 },
 "area": {
+"pendingCount": 1,
+"pendingMedianPrice": 1099000,
+"pendingMedianPpsf": 651,
+"pendingMedianDom": 63,
+"absorption": 8,
+"soldByMonth": [
+{
+"window": "0-30d",
+"label": "Last 30 days",
+"count": 3,
+"medianPpsf": 668,
+"medianPrice": 930000,
+"medianDom": null
+},
+{
+"window": "31-60d",
+"label": "31 to 60 days ago",
+"count": 0,
+"medianPpsf": null,
+"medianPrice": null,
+"medianDom": null
+},
+{
+"window": "61-90d",
+"label": "61 to 90 days ago",
+"count": 3,
+"medianPpsf": 688,
+"medianPrice": 1150000,
+"medianDom": null
+}
+],
 "miles": 2,
 "activeCount": 11,
 "activeMedianDom": 59,
@@ -434,6 +465,140 @@
 "distance": 1.79,
 "isRedfin": false,
 "openHouse": false
+}
+],
+"pendings": [
+{
+"address": "1925 S Beverly Glen Blvd #39",
+"city": "Los Angeles",
+"zip": "90025",
+"price": 1099000,
+"sqft": 1689,
+"ppsf": 651,
+"beds": 2.0,
+"baths": 3.0,
+"yearBuilt": 1974,
+"dom": 63,
+"hoa": 945.0,
+"propertyType": "Townhouse",
+"mlsStatus": "Contingent",
+"soldDate": null,
+"url": "https://www.redfin.com/CA/Los-Angeles/1925-S-Beverly-Glen-Blvd-90025/unit-39/home/6796405",
+"mls": "26997277",
+"lat": 34.0544378,
+"lng": -118.4233412,
+"distance": 0.43,
+"isRedfin": false,
+"openHouse": false
+}
+],
+"position": [
+{
+"kind": "sold",
+"address": "1840 Butler Ave #105",
+"city": "Los Angeles",
+"price": 1339000,
+"ppsf": 724,
+"sqft": 1850,
+"beds": 3.0,
+"dom": null,
+"distance": 1.31,
+"url": "https://www.redfin.com/CA/Los-Angeles/1840-Butler-Ave-90025/unit-105/home/12289074",
+"soldDate": "2026-11-12",
+"rank": 1
+},
+{
+"kind": "active",
+"address": "1740 S Westgate Unit B",
+"city": "Los Angeles",
+"price": 1299000,
+"ppsf": 541,
+"sqft": 2403,
+"beds": 4.0,
+"dom": 84,
+"distance": 1.77,
+"url": "https://www.redfin.com/CA/Los-Angeles/1740-S-Westgate-Ave-90025/unit-B/home/8126860",
+"rank": 2
+},
+{
+"kind": "subject",
+"address": "10630 Eastborne Ave # 306",
+"city": "Los Angeles",
+"price": 1249000,
+"ppsf": 703,
+"sqft": 1777,
+"beds": 3,
+"dom": 86,
+"distance": 0,
+"rank": 3
+},
+{
+"kind": "active",
+"address": "1850 Midvale Ave #13",
+"city": "Los Angeles",
+"price": 1229000,
+"ppsf": 767,
+"sqft": 1602,
+"beds": 3.0,
+"dom": 124,
+"distance": 0.52,
+"url": "https://www.redfin.com/CA/Los-Angeles/1850-Midvale-Ave-90025/unit-13/home/6800887",
+"rank": 4
+},
+{
+"kind": "active",
+"address": "1734 S Westgate Ave #3",
+"city": "Los Angeles",
+"price": 1214999,
+"ppsf": 672,
+"sqft": 1807,
+"beds": 3.0,
+"dom": 51,
+"distance": 1.77,
+"url": "https://www.redfin.com/CA/Los-Angeles/1734-S-Westgate-Ave-90025/unit-3/home/6758094",
+"rank": 5
+},
+{
+"kind": "sold",
+"address": "10770 National Blvd",
+"city": "Los Angeles",
+"price": 1150000,
+"ppsf": 662,
+"sqft": 1737,
+"beds": 3.0,
+"dom": null,
+"distance": 1.73,
+"url": "https://www.redfin.com/CA/Los-Angeles/10770-National-Blvd-90064/home/6752488",
+"soldDate": "2026-09-11",
+"rank": 6
+},
+{
+"kind": "pending",
+"address": "1925 S Beverly Glen Blvd #39",
+"city": "Los Angeles",
+"price": 1099000,
+"ppsf": 651,
+"sqft": 1689,
+"beds": 2.0,
+"dom": 63,
+"distance": 0.43,
+"url": "https://www.redfin.com/CA/Los-Angeles/1925-S-Beverly-Glen-Blvd-90025/unit-39/home/6796405",
+"status": "Contingent",
+"rank": 7
+},
+{
+"kind": "sold",
+"address": "10976 1/2 National Blvd",
+"city": "Los Angeles",
+"price": 1080000,
+"ppsf": 688,
+"sqft": 1570,
+"beds": 3.0,
+"dom": null,
+"distance": 1.79,
+"url": "https://www.redfin.com/CA/Los-Angeles/10976-1-2-National-Blvd-90064/home/6751038",
+"soldDate": "2026-09-17",
+"rank": 8
 }
 ],
 "directCount": 3,

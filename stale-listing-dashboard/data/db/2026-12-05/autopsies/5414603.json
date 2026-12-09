@@ -67,6 +67,37 @@
 "leadWidth": 623
 },
 "area": {
+"pendingCount": 2,
+"pendingMedianPrice": 2224500,
+"pendingMedianPpsf": 1230,
+"pendingMedianDom": 102,
+"absorption": 8,
+"soldByMonth": [
+{
+"window": "0-30d",
+"label": "Last 30 days",
+"count": 2,
+"medianPpsf": 818,
+"medianPrice": 1407000,
+"medianDom": null
+},
+{
+"window": "31-60d",
+"label": "31 to 60 days ago",
+"count": 0,
+"medianPpsf": null,
+"medianPrice": null,
+"medianDom": null
+},
+{
+"window": "61-90d",
+"label": "61 to 90 days ago",
+"count": 5,
+"medianPpsf": 926,
+"medianPrice": 1455000,
+"medianDom": null
+}
+],
 "miles": 2,
 "activeCount": 22,
 "activeMedianDom": 54,
@@ -366,6 +397,73 @@
 }
 ],
 "recentSolds": [],
+"pendings": [],
+"position": [
+{
+"kind": "subject",
+"address": "1228 14th St # 103",
+"city": "Santa Monica",
+"price": 949000,
+"ppsf": 716,
+"sqft": 1325,
+"beds": 2,
+"dom": 97,
+"distance": 0,
+"rank": 1
+},
+{
+"kind": "active",
+"address": "1436 20th St #9",
+"city": "Santa Monica",
+"price": 949000,
+"ppsf": 673,
+"sqft": 1410,
+"beds": 2.0,
+"dom": 44,
+"distance": 0.31,
+"url": "https://www.redfin.com/CA/Santa-Monica/1436-20th-St-90404/unit-9/home/6767672",
+"rank": 2
+},
+{
+"kind": "active",
+"address": "2016 Euclid St #13",
+"city": "Santa Monica",
+"price": 899000,
+"ppsf": 769,
+"sqft": 1169,
+"beds": 2.0,
+"dom": 98,
+"distance": 1.08,
+"url": "https://www.redfin.com/CA/Santa-Monica/2016-Euclid-St-90405/unit-13/home/6775087",
+"rank": 3
+},
+{
+"kind": "active",
+"address": "1541 Stoner Ave #5",
+"city": "Los Angeles",
+"price": 898000,
+"ppsf": 759,
+"sqft": 1183,
+"beds": 2.0,
+"dom": 30,
+"distance": 1.85,
+"url": "https://www.redfin.com/CA/Los-Angeles/1541-Stoner-Ave-90025/unit-5/home/6757922",
+"rank": 4
+},
+{
+"kind": "active",
+"address": "1834 11th St #2",
+"city": "Santa Monica",
+"price": 849000,
+"ppsf": 626,
+"sqft": 1356,
+"beds": 2.0,
+"dom": 6,
+"distance": 0.97,
+"url": "https://www.redfin.com/CA/Santa-Monica/1834-11th-St-90404/unit-2/home/6774550",
+"rank": 5
+}
+],
 "directCount": 4,
 "cheaperThanSubject": 3,
 "newerThanSubject": 3,

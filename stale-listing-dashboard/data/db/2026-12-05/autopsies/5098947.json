@@ -102,6 +102,37 @@
 "leadWidth": 623
 },
 "area": {
+"pendingCount": 2,
+"pendingMedianPrice": 2224500,
+"pendingMedianPpsf": 1230,
+"pendingMedianDom": 102,
+"absorption": 12,
+"soldByMonth": [
+{
+"window": "0-30d",
+"label": "Last 30 days",
+"count": 5,
+"medianPpsf": 794,
+"medianPrice": 1339000,
+"medianDom": null
+},
+{
+"window": "31-60d",
+"label": "31 to 60 days ago",
+"count": 0,
+"medianPpsf": null,
+"medianPrice": null,
+"medianDom": null
+},
+{
+"window": "61-90d",
+"label": "61 to 90 days ago",
+"count": 6,
+"medianPpsf": 875,
+"medianPrice": 1540000,
+"medianDom": null
+}
+],
 "miles": 2,
 "activeCount": 15,
 "activeMedianDom": 54,
@@ -423,6 +454,89 @@
 "distance": 2.01,
 "isRedfin": false,
 "openHouse": false
+}
+],
+"pendings": [],
+"position": [
+{
+"kind": "sold",
+"address": "1238 22nd St #3",
+"city": "Santa Monica",
+"price": 1249000,
+"ppsf": 841,
+"sqft": 1485,
+"beds": 2.0,
+"dom": null,
+"distance": 1.31,
+"url": "https://www.redfin.com/CA/Santa-Monica/1238-22nd-St-90404/unit-3/home/8114602",
+"soldDate": "2026-12-01",
+"rank": 1
+},
+{
+"kind": "sold",
+"address": "925 14th St #19",
+"city": "Santa Monica",
+"price": 1220000,
+"ppsf": 926,
+"sqft": 1317,
+"beds": 2.0,
+"dom": null,
+"distance": 1.88,
+"url": "https://www.redfin.com/CA/Santa-Monica/925-14th-St-90403/unit-19/home/6772370",
+"soldDate": "2026-09-29",
+"rank": 2
+},
+{
+"kind": "subject",
+"address": "12000 Goshen Ave # 203",
+"city": "Los Angeles",
+"price": 1049000,
+"ppsf": 810,
+"sqft": 1295,
+"beds": 2,
+"dom": 125,
+"distance": 0,
+"rank": 3
+},
+{
+"kind": "active",
+"address": "1436 20th St #9",
+"city": "Santa Monica",
+"price": 949000,
+"ppsf": 673,
+"sqft": 1410,
+"beds": 2.0,
+"dom": 44,
+"distance": 1.5,
+"url": "https://www.redfin.com/CA/Santa-Monica/1436-20th-St-90404/unit-9/home/6767672",
+"rank": 4
+},
+{
+"kind": "sold",
+"address": "1220 Manning Ave #3",
+"city": "Los Angeles",
+"price": 930000,
+"ppsf": 668,
+"sqft": 1392,
+"beds": 2.0,
+"dom": null,
+"distance": 2.01,
+"url": "https://www.redfin.com/CA/Los-Angeles/1220-Manning-Ave-90024/unit-3/home/6804166",
+"soldDate": "2026-11-13",
+"rank": 5
+},
+{
+"kind": "active",
+"address": "1541 Stoner Ave #5",
+"city": "Los Angeles",
+"price": 898000,
+"ppsf": 759,
+"sqft": 1183,
+"beds": 2.0,
+"dom": 30,
+"distance": 0.62,
+"url": "https://www.redfin.com/CA/Los-Angeles/1541-Stoner-Ave-90025/unit-5/home/6757922",
+"rank": 6
 }
 ],
 "directCount": 2,

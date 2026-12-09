@@ -33,6 +33,37 @@
 "reviewed": 0
 },
 "area": {
+"pendingCount": 11,
+"pendingMedianPrice": 1050000,
+"pendingMedianPpsf": 879,
+"pendingMedianDom": 43,
+"absorption": 22,
+"soldByMonth": [
+{
+"window": "0-30d",
+"label": "Last 30 days",
+"count": 8,
+"medianPpsf": 798,
+"medianPrice": 1195000,
+"medianDom": null
+},
+{
+"window": "31-60d",
+"label": "31 to 60 days ago",
+"count": 6,
+"medianPpsf": 874,
+"medianPrice": 950500,
+"medianDom": null
+},
+{
+"window": "61-90d",
+"label": "61 to 90 days ago",
+"count": 9,
+"medianPpsf": 736,
+"medianPrice": 1000000,
+"medianDom": null
+}
+],
 "miles": 2,
 "activeCount": 39,
 "activeMedianDom": 69,
@@ -147,7 +178,22 @@
 }
 ],
 "recentSolds": [],
+"pendings": [],
 "directCount": 0,
+"position": [
+{
+"kind": "subject",
+"address": "62 8th St Unit A",
+"city": "Hermosa Beach",
+"price": 3549000.0,
+"ppsf": 1386,
+"sqft": 2560.0,
+"beds": 3.0,
+"dom": 0,
+"distance": 0,
+"rank": 1
+}
+],
 "cheaperThanSubject": 0,
 "newerThanSubject": 0,
 "redfinListed": 0,

@@ -80,6 +80,37 @@
 "leadWidth": 2160
 },
 "area": {
+"pendingCount": 0,
+"pendingMedianPrice": null,
+"pendingMedianPpsf": null,
+"pendingMedianDom": null,
+"absorption": 0,
+"soldByMonth": [
+{
+"window": "0-30d",
+"label": "Last 30 days",
+"count": 0,
+"medianPpsf": null,
+"medianPrice": null,
+"medianDom": null
+},
+{
+"window": "31-60d",
+"label": "31 to 60 days ago",
+"count": 1,
+"medianPpsf": null,
+"medianPrice": 130000,
+"medianDom": null
+},
+{
+"window": "61-90d",
+"label": "61 to 90 days ago",
+"count": 0,
+"medianPpsf": null,
+"medianPrice": null,
+"medianDom": null
+}
+],
 "miles": 2,
 "activeCount": 43,
 "activeMedianDom": 146,
@@ -146,6 +177,49 @@
 "distance": 2.15,
 "isRedfin": false,
 "openHouse": false
+}
+],
+"pendings": [],
+"position": [
+{
+"kind": "sold",
+"address": "2260 Benedict Canyon Dr",
+"city": "Beverly Hills",
+"price": 130000,
+"ppsf": null,
+"sqft": null,
+"beds": null,
+"dom": null,
+"distance": 2.15,
+"url": "https://www.redfin.com/CA/Beverly-Hills/2260-Benedict-Canyon-Dr-90210/home/206653122",
+"soldDate": "2026-10-23",
+"rank": 1
+},
+{
+"kind": "sold",
+"address": "2260 Benedict Canyon Dr",
+"city": "Beverly Hills",
+"price": 130000,
+"ppsf": null,
+"sqft": null,
+"beds": null,
+"dom": null,
+"distance": 2.15,
+"url": "https://www.redfin.com/CA/Beverly-Hills/2260-Benedict-Canyon-Dr-90210/home/22843343",
+"soldDate": null,
+"rank": 2
+},
+{
+"kind": "subject",
+"address": "1220 Linda Flora",
+"city": "Bel Air",
+"price": 110000,
+"ppsf": null,
+"sqft": null,
+"beds": null,
+"dom": 103,
+"distance": 0,
+"rank": 3
 }
 ],
 "directCount": 0,

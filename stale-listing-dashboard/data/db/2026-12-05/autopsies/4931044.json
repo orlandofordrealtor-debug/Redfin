@@ -146,6 +146,37 @@
 "leadWidth": 623
 },
 "area": {
+"pendingCount": 0,
+"pendingMedianPrice": null,
+"pendingMedianPpsf": null,
+"pendingMedianDom": null,
+"absorption": 0,
+"soldByMonth": [
+{
+"window": "0-30d",
+"label": "Last 30 days",
+"count": 2,
+"medianPpsf": 259,
+"medianPrice": 125000,
+"medianDom": null
+},
+{
+"window": "31-60d",
+"label": "31 to 60 days ago",
+"count": 0,
+"medianPpsf": null,
+"medianPrice": null,
+"medianDom": null
+},
+{
+"window": "61-90d",
+"label": "61 to 90 days ago",
+"count": 1,
+"medianPpsf": 1068,
+"medianPrice": 598000,
+"medianDom": null
+}
+],
 "miles": 2,
 "activeCount": 8,
 "activeMedianDom": 54,
@@ -352,6 +383,21 @@
 }
 ],
 "recentSolds": [],
+"pendings": [],
+"position": [
+{
+"kind": "subject",
+"address": "2216 Pullman Ln Unit B",
+"city": "Redondo Beach",
+"price": 1729000,
+"ppsf": 772,
+"sqft": 2240,
+"beds": 4,
+"dom": 46,
+"distance": 0,
+"rank": 1
+}
+],
 "directCount": 0,
 "cheaperThanSubject": 0,
 "newerThanSubject": 0,

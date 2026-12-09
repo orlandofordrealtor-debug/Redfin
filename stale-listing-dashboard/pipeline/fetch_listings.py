@@ -217,7 +217,7 @@ def haversine(lat1, lon1, lat2, lon2):
     return 2 * r * math.asin(math.sqrt(a))
 
 
-def gis_csv(lat, lng, miles=1.0, sold_days=None):
+def gis_csv(lat, lng, miles=1.0, sold_days=None, status=None):
     """Redfin map search inside a square of +/- `miles` around the subject.
     Returns rows (dicts) with LATITUDE/LONGITUDE so distance can be computed."""
     dlat = miles / 69.0
@@ -226,7 +226,7 @@ def gis_csv(lat, lng, miles=1.0, sold_days=None):
     poly = ",".join(f"{x:.6f} {y:.6f}" for x, y in pts)
     q = {"al": 1, "market": "socal", "num_homes": 350, "ord": "redfin-recommended-asc", "page_number": 1,
          "poly": poly, "v": 8, "include_nearby_homes": "true", "mpt": 99,
-         "status": 9 if sold_days else 1}
+         "status": status or (9 if sold_days else 1)}
     if sold_days:
         q["sold_within_days"] = sold_days
     else:

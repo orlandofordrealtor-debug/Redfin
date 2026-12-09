@@ -80,6 +80,37 @@
 "leadWidth": 623
 },
 "area": {
+"pendingCount": 0,
+"pendingMedianPrice": null,
+"pendingMedianPpsf": null,
+"pendingMedianDom": null,
+"absorption": 0,
+"soldByMonth": [
+{
+"window": "0-30d",
+"label": "Last 30 days",
+"count": 0,
+"medianPpsf": null,
+"medianPrice": null,
+"medianDom": null
+},
+{
+"window": "31-60d",
+"label": "31 to 60 days ago",
+"count": 5,
+"medianPpsf": 475,
+"medianPrice": 789998,
+"medianDom": null
+},
+{
+"window": "61-90d",
+"label": "61 to 90 days ago",
+"count": 1,
+"medianPpsf": 614,
+"medianPrice": 785000,
+"medianDom": null
+}
+],
 "miles": 2,
 "activeCount": 2,
 "activeMedianDom": 102,
@@ -331,6 +362,49 @@
 "distance": 2.56,
 "isRedfin": false,
 "openHouse": false
+}
+],
+"pendings": [],
+"position": [
+{
+"kind": "sold",
+"address": "20 38th Pl #26",
+"city": "Long Beach",
+"price": 1190000,
+"ppsf": 780,
+"sqft": 1526,
+"beds": 2.0,
+"dom": null,
+"distance": 1.92,
+"url": "https://www.redfin.com/CA/Long-Beach/20-38th-Pl-90803/unit-26/home/7600986",
+"soldDate": "2026-10-15",
+"rank": 1
+},
+{
+"kind": "subject",
+"address": "1000 E Ocean Blvd # 510",
+"city": "Long Beach",
+"price": 1100000,
+"ppsf": 594,
+"sqft": 1852,
+"beds": 3,
+"dom": 87,
+"distance": 0,
+"rank": 2
+},
+{
+"kind": "sold",
+"address": "3301 Terrace Rdg",
+"city": "Long Beach",
+"price": 1049999,
+"ppsf": 456,
+"sqft": 2301,
+"beds": 4.0,
+"dom": null,
+"distance": 2.56,
+"url": "https://www.redfin.com/CA/Long-Beach/3301-Terrace-Ridge-Ln-90804/home/39540077",
+"soldDate": "2026-10-28",
+"rank": 3
 }
 ],
 "directCount": 0,

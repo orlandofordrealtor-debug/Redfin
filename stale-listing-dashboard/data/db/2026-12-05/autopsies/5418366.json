@@ -77,6 +77,37 @@
 "reviewed": 0
 },
 "area": {
+"pendingCount": 0,
+"pendingMedianPrice": null,
+"pendingMedianPpsf": null,
+"pendingMedianDom": null,
+"absorption": 0,
+"soldByMonth": [
+{
+"window": "0-30d",
+"label": "Last 30 days",
+"count": 0,
+"medianPpsf": null,
+"medianPrice": null,
+"medianDom": null
+},
+{
+"window": "31-60d",
+"label": "31 to 60 days ago",
+"count": 0,
+"medianPpsf": null,
+"medianPrice": null,
+"medianDom": null
+},
+{
+"window": "61-90d",
+"label": "61 to 90 days ago",
+"count": 0,
+"medianPpsf": null,
+"medianPrice": null,
+"medianDom": null
+}
+],
 "miles": 2,
 "activeCount": 12,
 "activeMedianDom": 263,
@@ -214,6 +245,21 @@
 }
 ],
 "recentSolds": [],
+"pendings": [],
+"position": [
+{
+"kind": "subject",
+"address": "0 Escondido Dr",
+"city": "Malibu",
+"price": 950000,
+"ppsf": null,
+"sqft": null,
+"beds": null,
+"dom": 86,
+"distance": 0,
+"rank": 1
+}
+],
 "directCount": 0,
 "cheaperThanSubject": 0,
 "newerThanSubject": 0,

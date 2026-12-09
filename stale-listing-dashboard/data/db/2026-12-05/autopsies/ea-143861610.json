@@ -35,6 +35,37 @@
 "reviewed": 0
 },
 "area": {
+"pendingCount": 1,
+"pendingMedianPrice": 570000,
+"pendingMedianPpsf": 543,
+"pendingMedianDom": 6,
+"absorption": 17,
+"soldByMonth": [
+{
+"window": "0-30d",
+"label": "Last 30 days",
+"count": 1,
+"medianPpsf": 596,
+"medianPrice": 448750,
+"medianDom": null
+},
+{
+"window": "31-60d",
+"label": "31 to 60 days ago",
+"count": 3,
+"medianPpsf": 412,
+"medianPrice": 684000,
+"medianDom": null
+},
+{
+"window": "61-90d",
+"label": "61 to 90 days ago",
+"count": 1,
+"medianPpsf": 418,
+"medianPrice": 577000,
+"medianDom": null
+}
+],
 "miles": 2,
 "activeCount": 5,
 "activeMedianDom": 96,
@@ -219,7 +250,154 @@
 "openHouse": false
 }
 ],
+"pendings": [
+{
+"address": "4476 Elm St",
+"city": "Guadalupe",
+"zip": "93434",
+"price": 570000,
+"sqft": 1050,
+"ppsf": 543,
+"beds": 3.0,
+"baths": 1.5,
+"yearBuilt": 1962,
+"dom": 6,
+"hoa": null,
+"propertyType": "Single Family Residential",
+"mlsStatus": "Pending",
+"soldDate": null,
+"url": "https://www.redfin.com/CA/Guadalupe/4476-Elm-St-93434/home/21545698",
+"mls": "26002263",
+"lat": 34.9615462,
+"lng": -120.5698522,
+"distance": 0.46,
+"isRedfin": false,
+"openHouse": false
+}
+],
 "directCount": 4,
+"position": [
+{
+"kind": "sold",
+"address": "155 Surf Bird Ct",
+"city": "Guadalupe",
+"price": 730000,
+"ppsf": 352,
+"sqft": 2074,
+"beds": 4.0,
+"dom": null,
+"distance": 0.72,
+"url": "https://www.redfin.com/CA/Guadalupe/155-Surf-Bird-Ct-93434/home/21546021",
+"soldDate": "2026-11-03",
+"rank": 1
+},
+{
+"kind": "active",
+"address": "4506 Esperanza",
+"city": "Guadalupe",
+"price": 729500,
+"ppsf": 362,
+"sqft": 2015,
+"beds": 4.0,
+"dom": 6,
+"distance": 0.06,
+"url": "https://www.redfin.com/CA/Guadalupe/4506-Esperanza-Dr-93434/home/144114525",
+"rank": 2
+},
+{
+"kind": "active",
+"address": "4365 Herado",
+"city": "Guadalupe",
+"price": 715000,
+"ppsf": 385,
+"sqft": 1856,
+"beds": 3.0,
+"dom": 96,
+"distance": 0.58,
+"url": "https://www.redfin.com/CA/Guadalupe/4365-Herado-Dr-93434/home/181250642",
+"rank": 3
+},
+{
+"kind": "sold",
+"address": "5099 Pacific Dunes Cir",
+"city": "Guadalupe",
+"price": 684000,
+"ppsf": 412,
+"sqft": 1661,
+"beds": 4.0,
+"dom": null,
+"distance": 0.87,
+"url": "https://www.redfin.com/CA/Guadalupe/5099-Pacific-Dunes-Cir-93434/home/21522773",
+"soldDate": "2026-10-09",
+"rank": 4
+},
+{
+"kind": "subject",
+"address": "306 Fuente Dr",
+"city": "Guadalupe",
+"price": 680000.0,
+"ppsf": 414,
+"sqft": 1641.0,
+"beds": 3.0,
+"dom": 0,
+"distance": 0,
+"rank": 5
+},
+{
+"kind": "active",
+"address": "4437 La Joya",
+"city": "Guadalupe",
+"price": 624500,
+"ppsf": 521,
+"sqft": 1198,
+"beds": 3.0,
+"dom": 136,
+"distance": 0.13,
+"url": "https://www.redfin.com/CA/Guadalupe/4437-La-Joya-Dr-93434/home/169207739",
+"rank": 6
+},
+{
+"kind": "active",
+"address": "4406 Cedar",
+"city": "Guadalupe",
+"price": 609900,
+"ppsf": 601,
+"sqft": 1015,
+"beds": 3.0,
+"dom": 85,
+"distance": 0.39,
+"url": "https://www.redfin.com/CA/Guadalupe/4406-Cedar-St-93434/home/21545380",
+"rank": 7
+},
+{
+"kind": "sold",
+"address": "156 Pelican Ln",
+"city": "Guadalupe",
+"price": 577000,
+"ppsf": 418,
+"sqft": 1382,
+"beds": 2.0,
+"dom": null,
+"distance": 0.96,
+"url": "https://www.redfin.com/CA/Guadalupe/156-Pelican-Ln-93434/home/21546423",
+"soldDate": "2026-09-25",
+"rank": 8
+},
+{
+"kind": "pending",
+"address": "4476 Elm St",
+"city": "Guadalupe",
+"price": 570000,
+"ppsf": 543,
+"sqft": 1050,
+"beds": 3.0,
+"dom": 6,
+"distance": 0.46,
+"url": "https://www.redfin.com/CA/Guadalupe/4476-Elm-St-93434/home/21545698",
+"status": "Pending",
+"rank": 9
+}
+],
 "cheaperThanSubject": 2,
 "newerThanSubject": 1,
 "redfinListed": 0,

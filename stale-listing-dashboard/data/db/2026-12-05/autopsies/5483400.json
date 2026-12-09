@@ -90,6 +90,37 @@
 "leadWidth": 623
 },
 "area": {
+"pendingCount": 9,
+"pendingMedianPrice": 898000,
+"pendingMedianPpsf": 504,
+"pendingMedianDom": 42,
+"absorption": 30,
+"soldByMonth": [
+{
+"window": "0-30d",
+"label": "Last 30 days",
+"count": 4,
+"medianPpsf": 484,
+"medianPrice": 713500,
+"medianDom": null
+},
+{
+"window": "31-60d",
+"label": "31 to 60 days ago",
+"count": 4,
+"medianPpsf": 507,
+"medianPrice": 731000,
+"medianDom": null
+},
+{
+"window": "61-90d",
+"label": "61 to 90 days ago",
+"count": 9,
+"medianPpsf": 452,
+"medianPrice": 740000,
+"medianDom": null
+}
+],
 "miles": 2,
 "activeCount": 21,
 "activeMedianDom": 57,
@@ -158,6 +189,21 @@
 }
 ],
 "recentSolds": [],
+"pendings": [],
+"position": [
+{
+"kind": "subject",
+"address": "25651 Pine Creek Ln",
+"city": "Wilmington",
+"price": 375000,
+"ppsf": 442,
+"sqft": 849,
+"beds": 1,
+"dom": 16,
+"distance": 0,
+"rank": 1
+}
+],
 "directCount": 0,
 "cheaperThanSubject": 0,
 "newerThanSubject": 0,

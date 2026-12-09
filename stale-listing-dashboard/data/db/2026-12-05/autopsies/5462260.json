@@ -80,6 +80,37 @@
 "leadWidth": 623
 },
 "area": {
+"pendingCount": 2,
+"pendingMedianPrice": 693445,
+"pendingMedianPpsf": 569,
+"pendingMedianDom": 18,
+"absorption": 6,
+"soldByMonth": [
+{
+"window": "0-30d",
+"label": "Last 30 days",
+"count": 0,
+"medianPpsf": null,
+"medianPrice": null,
+"medianDom": null
+},
+{
+"window": "31-60d",
+"label": "31 to 60 days ago",
+"count": 4,
+"medianPpsf": 426,
+"medianPrice": 692495,
+"medianDom": null
+},
+{
+"window": "61-90d",
+"label": "61 to 90 days ago",
+"count": 1,
+"medianPpsf": 435,
+"medianPrice": 741888,
+"medianDom": null
+}
+],
 "miles": 2,
 "activeCount": 31,
 "activeMedianDom": 106,
@@ -217,6 +248,21 @@
 }
 ],
 "recentSolds": [],
+"pendings": [],
+"position": [
+{
+"kind": "subject",
+"address": "11827 Beverly Blvd # 15",
+"city": "Whittier",
+"price": 349999,
+"ppsf": 595,
+"sqft": 588,
+"beds": 1,
+"dom": 9,
+"distance": 0,
+"rank": 1
+}
+],
 "directCount": 0,
 "cheaperThanSubject": 0,
 "newerThanSubject": 0,

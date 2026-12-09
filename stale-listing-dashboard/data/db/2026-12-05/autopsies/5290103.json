@@ -80,6 +80,37 @@
 "leadWidth": 623
 },
 "area": {
+"pendingCount": 11,
+"pendingMedianPrice": 1699000,
+"pendingMedianPpsf": 837,
+"pendingMedianDom": 30,
+"absorption": 21,
+"soldByMonth": [
+{
+"window": "0-30d",
+"label": "Last 30 days",
+"count": 13,
+"medianPpsf": 869,
+"medianPrice": 1311000,
+"medianDom": null
+},
+{
+"window": "31-60d",
+"label": "31 to 60 days ago",
+"count": 23,
+"medianPpsf": 817,
+"medianPrice": 1800000,
+"medianDom": null
+},
+{
+"window": "61-90d",
+"label": "61 to 90 days ago",
+"count": 13,
+"medianPpsf": 793,
+"medianPrice": 1750000,
+"medianDom": null
+}
+],
 "miles": 2,
 "activeCount": 41,
 "activeMedianDom": 55,
@@ -286,6 +317,21 @@
 }
 ],
 "recentSolds": [],
+"pendings": [],
+"position": [
+{
+"kind": "subject",
+"address": "620 The Vlg # 302",
+"city": "Redondo Beach",
+"price": 689000,
+"ppsf": 1680,
+"sqft": 410,
+"beds": 1,
+"dom": 161,
+"distance": 0,
+"rank": 1
+}
+],
 "directCount": 0,
 "cheaperThanSubject": 0,
 "newerThanSubject": 0,

@@ -80,6 +80,37 @@
 "leadWidth": 623
 },
 "area": {
+"pendingCount": 2,
+"pendingMedianPrice": 814000,
+"pendingMedianPpsf": 682,
+"pendingMedianDom": 109,
+"absorption": 25,
+"soldByMonth": [
+{
+"window": "0-30d",
+"label": "Last 30 days",
+"count": 1,
+"medianPpsf": 613,
+"medianPrice": 940000,
+"medianDom": null
+},
+{
+"window": "31-60d",
+"label": "31 to 60 days ago",
+"count": 0,
+"medianPpsf": null,
+"medianPrice": null,
+"medianDom": null
+},
+{
+"window": "61-90d",
+"label": "61 to 90 days ago",
+"count": 1,
+"medianPpsf": 807,
+"medianPrice": 1550000,
+"medianDom": null
+}
+],
 "miles": 2,
 "activeCount": 6,
 "activeMedianDom": 35,
@@ -286,6 +317,59 @@
 }
 ],
 "recentSolds": [],
+"pendings": [
+{
+"address": "1221 N Sycamore #5",
+"city": "Los Angeles",
+"zip": "90038",
+"price": 679000,
+"sqft": 918,
+"ppsf": 740,
+"beds": 2.0,
+"baths": 2.5,
+"yearBuilt": 1985,
+"dom": 135,
+"hoa": 350.0,
+"propertyType": "Townhouse",
+"mlsStatus": "Pending",
+"soldDate": null,
+"url": "https://www.redfin.com/CA/Los-Angeles/1221-N-Sycamore-Ave-90038/unit-5/home/7107268",
+"mls": "CV26159890",
+"lat": 34.093165,
+"lng": -118.3431628,
+"distance": 1.61,
+"isRedfin": false,
+"openHouse": false
+}
+],
+"position": [
+{
+"kind": "pending",
+"address": "1221 N Sycamore #5",
+"city": "Los Angeles",
+"price": 679000,
+"ppsf": 740,
+"sqft": 918,
+"beds": 2.0,
+"dom": 135,
+"distance": 1.61,
+"url": "https://www.redfin.com/CA/Los-Angeles/1221-N-Sycamore-Ave-90038/unit-5/home/7107268",
+"status": "Pending",
+"rank": 1
+},
+{
+"kind": "subject",
+"address": "1200 N Flores St # 111",
+"city": "West Hollywood",
+"price": 620000,
+"ppsf": 689,
+"sqft": 900,
+"beds": 1,
+"dom": 26,
+"distance": 0,
+"rank": 2
+}
+],
 "directCount": 0,
 "cheaperThanSubject": 0,
 "newerThanSubject": 0,
