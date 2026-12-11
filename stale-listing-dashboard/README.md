@@ -49,6 +49,7 @@ stale-listing-dashboard/
     refetch_photos.py     re-pulls thin photo sets (Redfin CDN index patterns differ by data source) into photos/ docs
     autopsy.py            per-listing market-position dossier -> autopsies/ docs (area 2 mi, direct comps, substitutes, solds, pricing paths, traffic, gaps);
                           --exclusives builds pre-launch checks for private exclusives as autopsies/ea-<propertyId>; --merge-narratives adds Claude's written read
+    roster.py             roster CSV -> roster/current document (agent, team, tenure, area, market) for the Command center's team and agent filters
 ```
 
 ## Report scope (since November 2026)
@@ -73,6 +74,8 @@ market-wide numbers are kept under `marketWide` in each week doc.
 4. Push `data/db/<date>/manifest.json` to the artifact database (Claude does this
    with the ArtifactData batch tool, 50 documents per call).
 5. Refresh `data/market.json` rates and stats; it is pushed as `market/current`.
+5b. Roster: when the roster changes, `python3 pipeline/roster.py --roster data/team/roster-<date>.csv --asof <date> --extra "Name=Team"`
+   and push `data/db/<date>/roster.json` as `roster/current` (sheet agents missing from the roster show as "Not on roster").
 6. Open houses: save the trailing-six-month sheet as `data/weekly/openhouse-<date>.csv`
    (and the event-level export as `openhouse-events-<date>.csv` when available), then
    `python3 pipeline/openhouse.py --csv data/weekly/openhouse-<date>.csv --db data/db/<date> [--events ...]`
@@ -105,6 +108,19 @@ market-wide numbers are kept under `marketWide` in each week doc.
 
 Sending Claude the new sheet links (listings + open houses + exclusives, Sundays) runs steps 1 to 11.
 
+## Command center (the Agents tab)
+
+The sales manager's view. A left rail filters everything on the page by team (from the roster), agent, tier,
+city, price band and primary issue; clicking a leaderboard row drills into one agent. The page then shows:
+KPI tiles with deltas and sparklines (team rollups from `weeks/` when unfiltered, each listing's own `history[]`
+when filtered), a market strip (rate, share of comparable homes in escrow, sold $/sf trend, our $/sf and DOM
+against the area), an embedded Leaflet map of the listings (OpenStreetMap tiles; a schematic SVG map takes over
+if tiles cannot load), the tier stack and 60+ listings by city, the agent leaderboard (listings, tier mix,
+volume, 60+ count and share, average DOM against the area median, health, priced under or over nearby solds,
+dark 60+ listings with no open house in six months, feedback logged, commitments kept, packet status, next move),
+charts (listings by agent and tier, DOM vs area, twelve-week active vs 60+ trend, primary issue mix, coaching
+funnel), the ranked move queue, and the launch pipeline.
+
 ## Database layout
 
 | Collection | Written by | Holds |
@@ -124,6 +140,7 @@ Sending Claude the new sheet links (listings + open houses + exclusives, Sundays
 | `autopsies/<dealId>` | pipeline + Claude | market-position dossier: subject facts and price history, traffic (opens, showings from feedback), launch path, photo stats, area (2 mi active and 90-day sold medians, months of supply, DOM and $/sf vs area), competition (direct, substitutes, recent solds, rank), pricing paths, market (rate, payment, buying power), cost of waiting, gaps, and Claude's `narrative`; `ea-<propertyId>` docs are pre-launch checks for private exclusives |
 | `coaching/<dealId>.feedback` | the page | structured agent feedback: showings (30 d, since list), views, saves, buyer-agent / consumer / other-agent feedback, seller stance, agent's read, weekly commitment with status and history |
 | `comms/<week>_<kind>_<key>` | the page | deliverables log: agent packets and seller packs with status (draft, approved, sent), approver, channels, timestamps |
+| `roster/current` | pipeline | the team roster: agent, team, tenure, business area and market; drives the Command center's Team filter and leaderboard columns |
 | `market/current` | Claude | rates, stats, narrative, talking points |
 | `playbook/current` | Claude | moves, diagnostics, tier plays, pricing rules, scripts, stats |
 

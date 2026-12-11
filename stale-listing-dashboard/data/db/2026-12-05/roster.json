@@ -1,0 +1,245 @@
+{
+ "asOf": "2026-12-05",
+ "source": "roster-2026-11-29.csv",
+ "teams": [
+  "Long Beach",
+  "South Bay Los Angeles",
+  "South Los Angeles",
+  "Southeast Los Angeles",
+  "West Los Angeles"
+ ],
+ "agents": [
+  {
+   "name": "Abdiel Hernandez",
+   "team": "Southeast Los Angeles",
+   "tenure": "0 - 6 months",
+   "area": "Los Angeles - South",
+   "market": "Los Angeles"
+  },
+  {
+   "name": "Alex Lumukanda",
+   "team": "West Los Angeles",
+   "tenure": "2 - 3 years",
+   "area": "Los Angeles - South",
+   "market": "Los Angeles"
+  },
+  {
+   "name": "Amy Black",
+   "team": "West Los Angeles",
+   "tenure": "4+ years",
+   "area": "Los Angeles - South",
+   "market": "Los Angeles"
+  },
+  {
+   "name": "Anabella Ertel",
+   "team": "South Bay Los Angeles",
+   "tenure": "6 - 12 months",
+   "area": "Los Angeles - South",
+   "market": "Los Angeles"
+  },
+  {
+   "name": "Aubrey Myers Jr",
+   "team": "South Los Angeles",
+   "tenure": "6 - 12 months",
+   "area": "Los Angeles - South",
+   "market": "Los Angeles"
+  },
+  {
+   "name": "Brian Layne",
+   "team": "West Los Angeles",
+   "tenure": "2 - 3 years",
+   "area": "Los Angeles - South",
+   "market": "Los Angeles"
+  },
+  {
+   "name": "Craig Shapiro",
+   "team": "West Los Angeles",
+   "tenure": "2 - 3 years",
+   "area": "Los Angeles - South",
+   "market": "Los Angeles"
+  },
+  {
+   "name": "Dj Bonner",
+   "team": "Southeast Los Angeles",
+   "tenure": "6 - 12 months",
+   "area": "Los Angeles - South",
+   "market": "Los Angeles"
+  },
+  {
+   "name": "Gregory Eubanks",
+   "team": "West Los Angeles",
+   "tenure": "4+ years",
+   "area": "Los Angeles - South",
+   "market": "Los Angeles"
+  },
+  {
+   "name": "Heidi Ludwig",
+   "team": "South Bay Los Angeles",
+   "tenure": "4+ years",
+   "area": "Los Angeles - South",
+   "market": "Los Angeles"
+  },
+  {
+   "name": "Joe Royds",
+   "team": "South Bay Los Angeles",
+   "tenure": "4+ years",
+   "area": "Los Angeles - South",
+   "market": "Los Angeles"
+  },
+  {
+   "name": "Justin Vold",
+   "team": "West Los Angeles",
+   "tenure": "4+ years",
+   "area": "Los Angeles - South",
+   "market": "Los Angeles"
+  },
+  {
+   "name": "Lisbeth Bitar",
+   "team": "South Bay Los Angeles",
+   "tenure": "1 - 2 years",
+   "area": "Los Angeles - South",
+   "market": "Los Angeles"
+  },
+  {
+   "name": "Marianna Smith",
+   "team": "South Bay Los Angeles",
+   "tenure": "4+ years",
+   "area": "Los Angeles - South",
+   "market": "Los Angeles"
+  },
+  {
+   "name": "Melanie Gonzalez",
+   "team": "South Bay Los Angeles",
+   "tenure": "3 - 4 years",
+   "area": "Los Angeles - South",
+   "market": "Los Angeles"
+  },
+  {
+   "name": "Michael Berlin",
+   "team": "West Los Angeles",
+   "tenure": "2 - 3 years",
+   "area": "Los Angeles - South",
+   "market": "Los Angeles"
+  },
+  {
+   "name": "Michael Henderson",
+   "team": "West Los Angeles",
+   "tenure": "0 - 6 months",
+   "area": "Los Angeles - South",
+   "market": "Los Angeles"
+  },
+  {
+   "name": "Michele Lopez",
+   "team": "South Los Angeles",
+   "tenure": "1 - 2 years",
+   "area": "Los Angeles - South",
+   "market": "Los Angeles"
+  },
+  {
+   "name": "Michelle Zabukovec",
+   "team": "South Bay Los Angeles",
+   "tenure": "4+ years",
+   "area": "Los Angeles - South",
+   "market": "Los Angeles"
+  },
+  {
+   "name": "Paul Vieyra",
+   "team": "South Los Angeles",
+   "tenure": "4+ years",
+   "area": "Los Angeles - South",
+   "market": "Los Angeles"
+  },
+  {
+   "name": "Peter Lim",
+   "team": "South Bay Los Angeles",
+   "tenure": "1 - 2 years",
+   "area": "Los Angeles - South",
+   "market": "Los Angeles"
+  },
+  {
+   "name": "Rachel Adkins",
+   "team": "Long Beach",
+   "tenure": "4+ years",
+   "area": "Los Angeles - South",
+   "market": "Los Angeles"
+  },
+  {
+   "name": "Renata Fallon",
+   "team": "Long Beach",
+   "tenure": "4+ years",
+   "area": "Los Angeles - South",
+   "market": "Los Angeles"
+  },
+  {
+   "name": "Reza Marashi",
+   "team": "West Los Angeles",
+   "tenure": "1 - 2 years",
+   "area": "Los Angeles - South",
+   "market": "Los Angeles"
+  },
+  {
+   "name": "Rick Wilkinson",
+   "team": "South Bay Los Angeles",
+   "tenure": "4+ years",
+   "area": "Los Angeles - South",
+   "market": "Los Angeles"
+  },
+  {
+   "name": "Rob Sterling",
+   "team": "West Los Angeles",
+   "tenure": "2 - 3 years",
+   "area": "Los Angeles - South",
+   "market": "Los Angeles"
+  },
+  {
+   "name": "Ruben Martinez",
+   "team": "Southeast Los Angeles",
+   "tenure": "2 - 3 years",
+   "area": "Los Angeles - South",
+   "market": "Los Angeles"
+  },
+  {
+   "name": "Sheila Terrell",
+   "team": "South Bay Los Angeles",
+   "tenure": "1 - 2 years",
+   "area": "Los Angeles - South",
+   "market": "Los Angeles"
+  },
+  {
+   "name": "Thomas Royds",
+   "team": "South Bay Los Angeles",
+   "tenure": "4+ years",
+   "area": "Los Angeles - South",
+   "market": "Los Angeles"
+  },
+  {
+   "name": "Tonya Williams",
+   "team": "South Los Angeles",
+   "tenure": "0 - 6 months",
+   "area": "Los Angeles - South",
+   "market": "Los Angeles"
+  },
+  {
+   "name": "Vanessa Neiberg",
+   "team": "South Bay Los Angeles",
+   "tenure": "1 - 2 years",
+   "area": "Los Angeles - South",
+   "market": "Los Angeles"
+  },
+  {
+   "name": "Venus Martinez",
+   "team": "South Los Angeles",
+   "tenure": "4+ years",
+   "area": "Los Angeles - South",
+   "market": "Los Angeles"
+  },
+  {
+   "name": "Erik Miles",
+   "team": "South Los Angeles",
+   "tenure": null,
+   "area": null,
+   "market": null,
+   "extra": true
+  }
+ ]
+}
