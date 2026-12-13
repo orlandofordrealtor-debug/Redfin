@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sold Standard handoff roadmap</title>
+<style>
+:root{--bg:#fbfaf8;--fg:#1d1f22;--mute:#5c6168;--line:#e3e0da;--card:#ffffff;--red:#de3341;--ink:#0f1d2e;--soft:#f3efe9;--good:#1f7a4d;--amber:#b86b00}
+*{box-sizing:border-box} body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.55 Inter,-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif}
+.wrap{max-width:980px;margin:0 auto;padding-block:32px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.hero{background:var(--ink);color:#fff;border-radius:14px;padding:32px 28px;margin-bottom:28px}
+.hero .eyebrow{color:#ffb3b9;font-size:12px;letter-spacing:.12em;text-transform:uppercase;font-weight:600}
+.hero h1{margin:8px 0 10px;font-size:34px;line-height:1.15;text-wrap:balance}
+.hero p{margin:0;color:#d8dee8;max-width:66ch}
+.hero .cta{display:inline-block;margin-top:18px;background:var(--red);color:#fff;text-decoration:none;font-weight:600;padding:10px 16px;border-radius:8px}
+h2{font-size:22px;margin:36px 0 10px;padding-top:8px;border-top:3px solid var(--red);display:inline-block}
+h3{font-size:16px;margin:22px 0 6px}
+p{max-width:72ch}
+table{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden;font-size:14px}
+th,td{text-align:left;padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{background:var(--soft);font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--mute)}
+tr:last-child td{border-bottom:0} td.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+a{color:#0b5bd3} code{background:var(--soft);padding:1px 5px;border-radius:4px;font-size:13px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px;margin:14px 0}
+.tile{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px}
+.tile .k{font-size:12px;color:var(--mute);text-transform:uppercase;letter-spacing:.06em}
+.tile .v{font-size:28px;font-weight:700;font-variant-numeric:tabular-nums;margin-top:2px}
+.tile .s{font-size:13px;color:var(--mute)}
+.steps{counter-reset:s;list-style:none;padding:0;margin:0}
+.steps li{counter-increment:s;position:relative;padding:10px 0 10px 44px;border-bottom:1px dashed var(--line)}
+.steps li::before{content:counter(s);position:absolute;left:0;top:10px;width:30px;height:30px;border-radius:50%;background:var(--red);color:#fff;font-weight:700;display:flex;align-items:center;justify-content:center;font-size:14px}
+.phases{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px}
+.phase{background:var(--card);border:1px solid var(--line);border-left:6px solid var(--red);border-radius:10px;padding:14px 16px}
+.phase.p2{border-left-color:var(--amber)} .phase.p3{border-left-color:var(--good)}
+.phase h3{margin:0 0 6px} .phase .when{font-size:12px;color:var(--mute);text-transform:uppercase;letter-spacing:.06em}
+.phase ul{margin:8px 0 0;padding-left:18px} .phase li{margin:3px 0}
+.arch{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;margin:14px 0}
+.box{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px;text-align:center}
+.box b{display:block;margin-bottom:4px} .box small{color:var(--mute)}
+.note{background:#fff4f5;border:1px solid #f3c2c7;border-radius:10px;padding:12px 16px;margin:14px 0}
+.foot{color:var(--mute);font-size:13px;margin-top:40px;border-top:1px solid var(--line);padding-top:14px}
+@media (max-width:640px){.hero h1{font-size:26px} table{display:block;overflow-x:auto}}
+</style></head><body><div class="wrap">
+
+<div class="hero">
+<div class="eyebrow">Redfin Powered by Rocket · South LA · handoff packet</div>
+<h1>Redfin's Sold Standard: rebuild roadmap for the Enterprise account</h1>
+<p>Everything needed to reconstruct the stale-listing coaching dashboard, its database history and its weekly routine on the Redfin Claude Enterprise account, from Google Drive files alone. Prepared December 13, 2026 from dashboard version 21 and a live database export of 1,070 documents.</p>
+<a class="cta" href="https://drive.google.com/drive/folders/1vsuIJAmbIJ7XnYTVZA4URrholSHyaKeq">Open the Drive folder</a>
+</div>
+
+<h2>1. Start here: three steps</h2>
+<ol class="steps">
+<li><b>Open the Drive folder</b> <a href="https://drive.google.com/drive/folders/1vsuIJAmbIJ7XnYTVZA4URrholSHyaKeq">Sold Standard · Enterprise Handoff (Dec 2026)</a> on the Enterprise account. It holds six subfolders and 77 files. Nothing is zipped; every file opens and previews in Drive.</li>
+<li><b>Paste the master prompt.</b> Open <a href="https://drive.google.com/file/d/1BfgTGgdwgJpggPQgx1zYOvxiV4IJ8Tqi/view">ENTERPRISE-REBUILD-PROMPT.md</a>, copy everything below its horizontal rule into a new Claude Code conversation on the Enterprise account, and give that conversation the Drive folder.</li>
+<li><b>Answer the ten questions</b> Claude asks (Sunday folder, hosting, sign-in, Slack and Gmail accounts, agent emails, ranking default, photo read scope, seller version, how hard to push). Then Claude runs Phase 0 and Phase 1 and hands back the new artifact link with the acceptance results.</li>
+</ol>
+
+<h2>2. What this product is</h2>
+<p>A single-page Claude Artifact that turns Redfin's weekly sheet exports into a tiered, coachable view of every active listing on the team, layers public Redfin.com data and market context on each property, diagnoses why a listing is stuck, writes the next move, and produces the weekly communications (agent briefs, seller packs, team brief, Slack posts, PDFs) that drive the Monday to Friday coaching routine.</p>
+<div class="arch">
+<div class="box"><b>Sunday</b><small>Four sheet exports dropped in Drive</small></div>
+<div class="box"><b>Pipeline</b><small>13 Python scripts: enrich, build, autopsy, batch</small></div>
+<div class="box"><b>Database</b><small>16 collections, 1,070 documents</small></div>
+<div class="box"><b>Page</b><small>dashboard.html, 9 tabs, property pages</small></div>
+<div class="box"><b>Deliverables</b><small>Briefs, packs, Slack, PDF, approved then sent</small></div>
+</div>
+<div class="grid">
+<div class="tile"><div class="k">Active listings</div><div class="v">53</div><div class="s">sheet of December 5, 2026</div></div>
+<div class="tile"><div class="k">Past 60 days</div><div class="v">36</div><div class="s">68% of inventory</div></div>
+<div class="tile"><div class="k">Agents on the sheet</div><div class="v">21</div><div class="s">roster of 32 across 5 teams</div></div>
+<div class="tile"><div class="k">Dark 60+ listings</div><div class="v">28</div><div class="s">no open house in six months</div></div>
+<div class="tile"><div class="k">Average DOM</div><div class="v">87</div><div class="s">area median 68</div></div>
+<div class="tile"><div class="k">Autopsies written</div><div class="v">70</div><div class="s">36 with full narratives</div></div>
+</div>
+
+<h2>3. The nine tabs</h2>
+<table><thead><tr><th>#</th><th>Tab</th><th>What it shows</th></tr></thead><tbody><tr><td class="num">1</td><td><b>Overview</b></td><td>KPI tiles grouped 2 + 4 + 4 with week-over-week arrows, open house tile row, trend chart, top alerts, Monday Slack post.</td></tr>
+<tr><td class="num">2</td><td><b>Early Access</b></td><td>Exclusives and Redfin coming-soon under one banner: filters, cards with photos, 21-day clocks, editable listing agent, Ava prompts with counted copy buttons, launch pipeline, pre-launch position checks.</td></tr>
+<tr><td class="num">3</td><td><b>Listings</b></td><td>Filterable, sortable table and cards by tier, agent, city, alert and search. Every row opens the property page.</td></tr>
+<tr><td class="num">4</td><td><b>Open Houses</b></td><td>Filters, spend by tier, opens vs norm, by-agent and by-listing tables with deal-room and Redfin links, insights.</td></tr>
+<tr><td class="num">5</td><td><b>Command center</b></td><td>Sales-manager view: team/agent/tier/city/band/issue filter rail, six KPI tiles with sparklines, market strip, embedded map, agent leaderboard sortable on every column, tier bars, DOM bars against area median, issue bars, stale trend, coaching funnel, ranked move queue.</td></tr>
+<tr><td class="num">6</td><td><b>Deliverables</b></td><td>The studio: one weekly packet per agent (HTML email, Slack post, PDF), seller packs per stale listing, team brief, exclusive briefs. Approve, mark sent, Wednesday nudge list.</td></tr>
+<tr><td class="num">7</td><td><b>Market</b></td><td>Rates, LA stats, narrative and talking points from market/current with sources.</td></tr>
+<tr><td class="num">8</td><td><b>Playbook</b></td><td>Tier plays, diagnostics, pricing rules and scripts from playbook/current.</td></tr>
+<tr><td class="num">9</td><td><b>Weekly upload</b></td><td>Drop the active listing CSV to update tiers, history and meta from the browser without the pipeline.</td></tr></tbody></table>
+<h3>The property page</h3>
+<p>Opened from any listing: tier and health score, photos, facts, price history, radius competition, diagnosis with ranked causes and moves, pricing paths and cost of waiting, open house card, the autopsy panel (position against active, pending and sold homes within two miles, price band map, price ladder, monthly sold trend, photo read, Socratic questions, ranked moves, seller version), structured feedback fields, engagement log, action plan, notes, AI coaching draft and share-outs.</p>
+
+<h2>4. Data model and load order</h2>
+<p>The artifact's shared database. Counts are the live export of December 13, 2026. Load the new database in this exact order; <code>unpack_export.py</code> emits the batch files already ordered.</p>
+<table><thead><tr><th>Collection</th><th>Docs</th><th>Holds</th></tr></thead><tbody><tr><td><code>playbook</code></td><td class="num">1</td><td>playbook/current: sourced coaching framework</td></tr>
+<tr><td><code>market</code></td><td class="num">1</td><td>market/current: sourced rates and stats</td></tr>
+<tr><td><code>roster</code></td><td class="num">1</td><td>roster/current: teams, agents, tenure, area</td></tr>
+<tr><td><code>weeks</code></td><td class="num">5</td><td>One KPI snapshot per weekly sheet</td></tr>
+<tr><td><code>meta</code></td><td class="num">1</td><td>meta/current: as-of, counts, tier counts, week-over-week changes</td></tr>
+<tr><td><code>listings</code></td><td class="num">227</td><td>One per Deal Id: sheet fields, Redfin block, competition, derived gaps, weekly history[]</td></tr>
+<tr><td><code>photos</code></td><td class="num">192</td><td>Up to 8 thumbnails per listing as data URIs</td></tr>
+<tr><td><code>openhouses</code></td><td class="num">134</td><td>One per deal from the trailing-six-month sheet, events[] when the export exists</td></tr>
+<tr><td><code>ohweeks</code></td><td class="num">4</td><td>Open house rollup per week</td></tr>
+<tr><td><code>earlyaccess</code></td><td class="num">211</td><td>One per property: exclusives and coming-soon with stage, clock, thumbs, graduation</td></tr>
+<tr><td><code>eaweeks</code></td><td class="num">3</td><td>Early Access rollup per week</td></tr>
+<tr><td><code>eameta</code></td><td class="num">3</td><td>Page-written Early Access notes and tallies</td></tr>
+<tr><td><code>launches</code></td><td class="num">213</td><td>Launch pipeline rows from the deal report</td></tr>
+<tr><td><code>launchweeks</code></td><td class="num">2</td><td>Launch pipeline rollup per week</td></tr>
+<tr><td><code>autopsies</code></td><td class="num">70</td><td>Position vs active, pending and sold within two miles, pricing paths, narratives</td></tr>
+<tr><td><code>coaching</code></td><td class="num">2</td><td>Page-written: engagement, action plan, notes, feedback fields, share-outs</td></tr>
+<tr><td><code>comms</code></td><td class="num">0</td><td>Written when a packet is approved and sent (empty at export)</td></tr></tbody></table>
+
+<h2>5. Folder map: every file and what it is for</h2>
+<p>Each subfolder below links to Drive. Each file links directly. Markdown, JSON, HTML, Python and CSV files are stored as plain files (not converted), so they download byte-for-byte.</p>
+<h3><a href="https://drive.google.com/drive/folders/12O3fjLHsgkOAkHJvHLTw1TZ4w_KepPUA">00 Start here</a></h3><table><thead><tr><th style="width:34%">File</th><th>Purpose</th></tr></thead><tbody><tr><td>HANDOFF-ROADMAP.html <small>(this document)</small></td><td>This document. The systematic write-up, folder map and rebuild roadmap.</td></tr>
+<tr><td><a href="https://drive.google.com/file/d/1BfgTGgdwgJpggPQgx1zYOvxiV4IJ8Tqi/view">ENTERPRISE-REBUILD-PROMPT.md</a></td><td>The master prompt to paste into Claude Code on the Enterprise account. Supersedes MASTER-REBUILD-PROMPT.md.</td></tr>
+<tr><td><a href="https://drive.google.com/file/d/1Dpdo0XHt-q8t9oey2pVZWuhdheNJ7cbt/view">README.md</a></td><td>Repository README: tiers, repo layout, the 11-step weekly cycle, Command center notes, database layout, model assumptions.</td></tr>
+<tr><td><a href="https://drive.google.com/file/d/1vPphFssnD1FoIVNDjeLYwhGY8dIpQlw0/view">SPEC.md</a></td><td>Plain-English specification, one rule per line: every field, tier cutoff, formula, view, filter, insight, script and coaching line.</td></tr>
+<tr><td><a href="https://drive.google.com/file/d/1lKi79kAKwXuTQIjMKnFftymYW7V7fgHQ/view">DATA-REFRESH.md</a></td><td>Which reports feed the dashboard, exact column headers, who exports and loads them, the Monday and Wednesday routine, failure rules.</td></tr>
+<tr><td><a href="https://drive.google.com/file/d/1Muf3SbmZkHeLz_QY6yRkIVM9FRmqlvDk/view">DEPENDENCIES.md</a></td><td>Every library, CDN, font, runtime capability, storage key, Redfin endpoint and Python package.</td></tr>
+<tr><td><a href="https://drive.google.com/file/d/1ZC5dHniF4GHi0P-bjOGiNi2YDGxyOM1x/view">WAR-ROOM-PROPOSAL.md</a></td><td>The Deliverables Studio proposal: weekly communication system, build order and the decisions that shaped it.</td></tr>
+<tr><td><a href="https://drive.google.com/file/d/1Mp46vd0lFDIaSTCyo59-vTM-qeiC890l/view">MASTER-REBUILD-PROMPT.md</a></td><td>October 2026 rebuild prompt. Kept for history; the Enterprise prompt replaces it.</td></tr></tbody></table><h3><a href="https://drive.google.com/drive/folders/11YtlhpbkuD8nuVV_EyUjjJsFghgV6X2T">01 Page (dashboard and brand)</a></h3><table><thead><tr><th style="width:34%">File</th><th>Purpose</th></tr></thead><tbody><tr><td><a href="https://drive.google.com/file/d/1fFM1WQgBLXrXcF5kVk_k_edRSpAI_5y8/view">dashboard.html</a></td><td>The finished page, version 21. Publish as a Claude Artifact with capabilities db, user, sample, downloads.</td></tr>
+<tr><td><a href="https://drive.google.com/file/d/1f-B4xioI8SlpPbLgJHkCIKy7rOnzeC9T/view">logo-reversed.svg</a></td><td>Logo for dark backgrounds.</td></tr>
+<tr><td><a href="https://drive.google.com/file/d/13O_RdKY03nGrJghY71IVUK2Vo2kfZPHd/view">logo.svg</a></td><td>Redfin Powered by Rocket logo for light backgrounds. One of three approved logos.</td></tr>
+<tr><td><a href="https://drive.google.com/file/d/18O0wqg8ftVlb7tjABg2eRQ3HqOM3XcIR/view">mark.svg</a></td><td>Compact mark for favicon and small headers.</td></tr></tbody></table><h3><a href="https://drive.google.com/drive/folders/1mBlTAQ6Z2IzU8atjBxv7jlFNBlRBvnpO">02 Pipeline (Python scripts)</a></h3><table><thead><tr><th style="width:34%">File</th><th>Purpose</th></tr></thead><tbody><tr><td><a href="https://drive.google.com/file/d/1t4YKTFzJ0cdbHjp7T-VzwzjpKWRrijXj/view">autopsy.py</a></td><td>Step 10. Competition rings (active, pending, 90-day sold within two miles), position set, sold trend, pricing paths per listing; merges narratives.</td></tr>
+<tr><td><a href="https://drive.google.com/file/d/1I6IL5MtjZ_eqtKKY_VgWAz3-S65xnb7H/view">early_access.py</a></td><td>Step 7. Crawls Redfin coming-soon by city, parses the exclusives sheet, carries first-seen dates, computes clocks, marks graduations.</td></tr>
+<tr><td><a href="https://drive.google.com/file/d/1o4zHM0j1X5FgupcL-P-nLWMxGCu4xvlr/view">fetch_listings.py</a></td><td>Step 2. Enriches each listing from Redfin.com detail endpoints (photos, remarks, price history, agent). Cache-first, tolerant of 403s.</td></tr>
+<tr><td><a href="https://drive.google.com/file/d/1nhlUhVZCwYYVhcKQOXqjKNuU6TzLv06m/view">fetch_lite.py</a></td><td>Step 2 fallback while detail endpoints answer 403: Census geocode, map search facts, CDN photos, radius comps.</td></tr>
+<tr><td><a href="https://drive.google.com/file/d/1f9cV6FdTEzUCC1xRTrO-HWLRjQX3dELB/view">launches.py</a></td><td>Step 8. Launch pipeline documents from the Early Access and Coming Soon deal report.</td></tr>
+<tr><td><a href="https://drive.google.com/file/d/1NRuGkgiIe_sLfRJ-wEyd_iZBc3vP3Kur/view">openhouse.py</a></td><td>Step 6. Open house documents and the weekly rollup from the trailing-six-month sheet and the event export.</td></tr>
+<tr><td><a href="https://drive.google.com/file/d/1dmYig388fc43f7GSnyCqlR3y1O8W5BgB/view">pin_batches.py</a></td><td>Adds version pins to batch files from versions.json; --bump records versions after a push.</td></tr>
+<tr><td><a href="https://drive.google.com/file/d/1Tno_hgO7RXH_sGvv83Mxl1SiTn5VMiPY/view">refetch_photos.py</a></td><td>Re-pulls thin photo sets and rebuilds contact sheets for the photo read.</td></tr>
+<tr><td><a href="https://drive.google.com/file/d/1JV9sA4GT00UrpBrzSew-AS5SICLM2opd/view">rescope_weeks.py</a></td><td>Recomputes week rollups when the report scope changes (used for the November re-scope to the South LA team).</td></tr>
+<tr><td><a href="https://drive.google.com/file/d/1uLDJbibWxwx4o5M56r5tchQ_Y1fUKeCX/view">roster.py</a></td><td>Step 5b. Roster CSV to roster/current (teams, agents, tenure, area). --extra assigns sheet agents missing from the roster.</td></tr>
+<tr><td><a href="https://drive.google.com/file/d/164byh8qp3fnq3ukN3V0q6mNdq46rCEJ7/view">seed_db.py</a></td><td>Step 3. Builds listing, photo, meta and week documents with week-over-week changes; writes 50-write batch files.</td></tr>
+<tr><td><a href="https://drive.google.com/file/d/1pNmDagU37aQ7SMWLop6rKkaQOGDKCEH6/view">sheet_snapshot.py</a></td><td>Step 1. Reads the weekly active-listing CSV into a dated snapshot JSON.</td></tr>
+<tr><td><a href="https://drive.google.com/file/d/1KEOp8GBx_VB_klCyGoCD_I8HUXdPqd7w/view">unpack_export.py</a></td><td>NEW. Turns folder 03 into the repo data layout and into 52 ordered batch files for the new database. Run this first on the Enterprise account.</td></tr></tbody></table><h3><a href="https://drive.google.com/drive/folders/1FvkFPjtGRn3K151majddDYVe7j_6XGAd">03 Database export (live, Dec 13 2026)</a></h3><table><thead><tr><th style="width:34%">File</th><th>Purpose</th></tr></thead><tbody><tr><td><a href="https://drive.google.com/file/d/1PrVOhdRba7gfQNPoE9JAQvEDplWkLEsI/view">autopsies-summary.csv</a></td><td>One row per autopsy: tier, DOM, primary issue, headline, verdict, next price, ring stats.</td></tr>
+<tr><td><a href="https://drive.google.com/file/d/18oFWky8HdKHRiajK7aaRaYno59J5S2E7/view">autopsies.json</a></td><td>autopsies collection: 70 documents (53 listings, 17 exclusives). 36 carry Claude narratives.</td></tr>
+<tr><td><a href="https://drive.google.com/file/d/1kipi0-UtBQqCtRXrA3S0k95mBzj1EmX1/view">coaching.json</a></td><td>coaching collection: 2 documents written by the page (engagement, plans, notes).</td></tr>
+<tr><td><a href="https://drive.google.com/file/d/1XIztCv4DAjEfs-aGyFG4sPerwSpijC2U/view">eameta.json</a></td><td>eameta collection: 3 page-written Early Access notes and tallies.</td></tr>
+<tr><td><a href="https://drive.google.com/file/d/1GGugFLOi5hcE0URb-yNelXjwbqeCjlwo/view">earlyaccess.json</a></td><td>earlyaccess collection: 211 documents (exclusives, Redfin coming soon, other coming soon, graduated).</td></tr>
+<tr><td><a href="https://drive.google.com/file/d/1zYyQGJ62CVsTWVhn7Ql1n5QxVBket2M_/view">eaweeks.json</a></td><td>eaweeks collection: 3 Early Access rollups.</td></tr>
+<tr><td><a href="https://drive.google.com/file/d/1LEqYrJP6zcovfAESw10FGSfPfMI4DiUL/view">launches.json</a></td><td>launches collection: 213 launch pipeline documents.</td></tr>
+<tr><td><a href="https://drive.google.com/file/d/1hypLiaisH4mOmkfhXsv46QVaw7JlsHDg/view">launchweeks.json</a></td><td>launchweeks collection: 2 rollups.</td></tr>
+<tr><td><a href="https://drive.google.com/file/d/1ontr1xQvxkhBZK2rv6ARpkYivE3nKIna/view">listings-part1.json</a></td><td>listings collection, part 1 of 4 (227 documents in total, 53 active).</td></tr>
+<tr><td><a href="https://drive.google.com/file/d/1Zkzc5IZhmhPB9hkEJzxUmAkqwkxzW44e/view">listings-part2.json</a></td><td>listings collection, part 2 of 4.</td></tr>
+<tr><td><a href="https://drive.google.com/file/d/1KZOjAmVBJS7m7XSpT90QFQ-flPAFoSvT/view">listings-part3.json</a></td><td>listings collection, part 3 of 4.</td></tr>
+<tr><td><a href="https://drive.google.com/file/d/1jw7KBqazP9V2WI3BiJenWWMYsscquxs_/view">listings-part4.json</a></td><td>listings collection, part 4 of 4.</td></tr>
+<tr><td><a href="https://drive.google.com/file/d/1lT-bZ6KTjlYmfs3taWdM1nSh4dqdpgSz/view">listings.csv</a></td><td>Flat CSV view of every listing document for review in Sheets.</td></tr>
+<tr><td><a href="https://drive.google.com/file/d/1fNMnJVrAe9wDPC-OXGNynCz-7Z5z2bft/view">market.json</a></td><td>market/current as stored in the live database.</td></tr>
+<tr><td><a href="https://drive.google.com/file/d/1qRHxUllh15-QjUoUws7LoRpqDtKfAlSs/view">meta.json</a></td><td>meta/current: as-of date, counts, tier counts, week-over-week changes, unresolved deal ids.</td></tr>
+<tr><td><a href="https://drive.google.com/file/d/1OhxgznE5Xu8EPsQ-lZ3Uv1pCMN4fwPIb/view">ohweeks.json</a></td><td>ohweeks collection: 4 open house rollups.</td></tr>
+<tr><td><a href="https://drive.google.com/file/d/1XgzwJja2S8W85YFqd4EO51KMSAFC0VKb/view">openhouses.csv</a></td><td>CSV view of the open house documents.</td></tr>
+<tr><td><a href="https://drive.google.com/file/d/1d7wvf5Ou1T1a5UUgP4qaS3bpBGjZ5UxX/view">openhouses.json</a></td><td>openhouses collection: 134 documents.</td></tr>
+<tr><td><a href="https://drive.google.com/file/d/1h6BAt0eVs45iVimnCS89zxXxNoHThvP0/view">photos-part1.json</a></td><td>photos collection, part 1 of 7 (192 documents, up to 8 thumbnails each as data URIs).</td></tr>
+<tr><td><a href="https://drive.google.com/file/d/1btDMY_2_PrLqBMYEGZ2aPGMR8u65Rbb4/view">photos-part2.json</a></td><td>photos collection, part 2 of 7.</td></tr>
+<tr><td><a href="https://drive.google.com/file/d/1VxIBvaXmV8h4NuyH_YkEbTFJ1LyOq35s/view">photos-part3.json</a></td><td>photos collection, part 3 of 7.</td></tr>
+<tr><td><a href="https://drive.google.com/file/d/11SEWNd1G21-ybGF_VThi4rbbU7pRYti6/view">photos-part4.json</a></td><td>photos collection, part 4 of 7.</td></tr>
+<tr><td><a href="https://drive.google.com/file/d/1te4P2UFEZMqMlWzS4D4s_woGr-LN9meh/view">photos-part5.json</a></td><td>photos collection, part 5 of 7.</td></tr>
+<tr><td><a href="https://drive.google.com/file/d/17DpOpzLA5GOB_hmHoyEimd0JIwalZju4/view">photos-part6.json</a></td><td>photos collection, part 6 of 7.</td></tr>
+<tr><td><a href="https://drive.google.com/file/d/17V0DR_WvfvriDOS5zMGilEhyeiF4LIWF/view">photos-part7.json</a></td><td>photos collection, part 7 of 7.</td></tr>
+<tr><td><a href="https://drive.google.com/file/d/1VwH-bRF-oBJF5EDXsP0oBF0eZ4MU6XpZ/view">playbook.json</a></td><td>playbook/current as stored in the live database.</td></tr>
+<tr><td><a href="https://drive.google.com/file/d/19X5N191D4Za1Pia7Kvobzrtiooj_k4Al/view">roster.json</a></td><td>roster/current: 5 teams, 32 agents, tenure and area.</td></tr>
+<tr><td><a href="https://drive.google.com/file/d/1rooZzLjzpvIKZehq8XcETGMKMWgqYkTs/view">weeks.csv</a></td><td>CSV of the five week rollups for the trend boards.</td></tr>
+<tr><td><a href="https://drive.google.com/file/d/1_X1NDR1b8yMqOXP5ZGH6eEllQVT508Da/view">weeks.json</a></td><td>weeks collection: 5 KPI snapshots (10/07, 10/13, 10/26, 11/22, 12/05).</td></tr></tbody></table><h3><a href="https://drive.google.com/drive/folders/1zGTjbMeAOEnI0gTO-raQ-tg5LJfOqwYr">04 Weekly sheets (every export to date)</a></h3><table><thead><tr><th style="width:34%">File</th><th>Purpose</th></tr></thead><tbody><tr><td><a href="https://drive.google.com/file/d/1h_un4MdNHMRPdemiQjhehVDR07N01D74/view">2026-10-07.csv</a></td><td>Active listing sheet, week of October 7.</td></tr>
+<tr><td><a href="https://drive.google.com/file/d/1CD31YaYKWq4UmPf_8qEt1KHcZciQz2qU/view">2026-10-13.csv</a></td><td>Active listing sheet, October 13.</td></tr>
+<tr><td><a href="https://drive.google.com/file/d/1NTX49GUAW3aWULAs8S0-mQ2-Zv0ij22i/view">2026-10-26.csv</a></td><td>Active listing sheet, October 26.</td></tr>
+<tr><td><a href="https://drive.google.com/file/d/1XohvsjcBOTQvLtMovyB5IhlwJCuKqMvq/view">2026-11-22.csv</a></td><td>Active listing sheet, November 22 (first South LA team scope).</td></tr>
+<tr><td><a href="https://drive.google.com/file/d/1-KNUdIo3y9cG5gPEL8hJFS6kdF5B7jKy/view">2026-12-05.csv</a></td><td>Active listing sheet, December 5 (latest).</td></tr>
+<tr><td><a href="https://drive.google.com/file/d/1HHxPkL0_OwTaYfSWPPLsFqxACmpQfPeT/view">exclusives-2026-10-15.csv</a></td><td>Exclusives sheet, October 15.</td></tr>
+<tr><td><a href="https://drive.google.com/file/d/1chWY6Cs6r_jueyYqg4jJBF6SNRle_bCG/view">exclusives-2026-10-26.csv</a></td><td>Exclusives sheet, October 26.</td></tr>
+<tr><td><a href="https://drive.google.com/file/d/1yw2HBmspeIFgdvaGyNqi4Cn3jRee5eO8/view">exclusives-2026-12-05.csv</a></td><td>Exclusives sheet, December 5 (near empty that week).</td></tr>
+<tr><td><a href="https://drive.google.com/file/d/1bQxnO-l9TkP6ABvIPiye4gh7Wj4voh__/view">exclusives-2026-12-09.csv</a></td><td>Exclusives sheet, December 9 (latest).</td></tr>
+<tr><td><a href="https://drive.google.com/file/d/1yDj-BUBYmxo_lBAPkGeySAMLo9__GViM/view">launches-2026-11-22.csv</a></td><td>Early Access and Coming Soon deal report, November 22.</td></tr>
+<tr><td><a href="https://drive.google.com/file/d/1HIfJDCwsvpxbEQAcC89BgyCR5FaWIPqV/view">launches-2026-12-05.csv</a></td><td>Deal report, December 5.</td></tr>
+<tr><td><a href="https://drive.google.com/file/d/1WjKXuUMCb2XGd2vbQrMUjJSKZuTC9s0u/view">openhouse-2026-10-14.csv</a></td><td>Open house sheet, trailing six months, October 14.</td></tr>
+<tr><td><a href="https://drive.google.com/file/d/13tIPh-jZ-OoqDVm4oPt7m7G5koSJkFVb/view">openhouse-2026-10-26.csv</a></td><td>Open house sheet, October 26.</td></tr>
+<tr><td><a href="https://drive.google.com/file/d/12G-46So1fmXa6twiydvkjDFX0LiDJViK/view">openhouse-2026-11-22.csv</a></td><td>Open house sheet, November 22.</td></tr>
+<tr><td><a href="https://drive.google.com/file/d/18bxkRodufpJS0iqeDJnhsY4W4JrN7ya3/view">openhouse-2026-12-05.csv</a></td><td>Open house sheet, December 5.</td></tr>
+<tr><td><a href="https://drive.google.com/file/d/1tl7tnxD0z5hUfkz3nskE5A9SbWTGMGhK/view">openhouse-events-2026-11-22.csv</a></td><td>Event-level open house export, November 22 (one row per open house with host and role).</td></tr>
+<tr><td><a href="https://drive.google.com/file/d/1yhJ8tg3eKE13WbpXI6pg5gp6kRoLmwXL/view">openhouse-events-2026-12-05.csv</a></td><td>Event-level open house export, December 5.</td></tr>
+<tr><td><a href="https://drive.google.com/file/d/1KY0gXcltMzxHKe994WQcya6RTOhyHCVt/view">roster-2026-11-29.csv</a></td><td>Market roster, November 29: agent, team, tenure, area. No emails.</td></tr></tbody></table><h3><a href="https://drive.google.com/drive/folders/1akdRCC2k8KeuLTsnhDLaGD1kT4V8TdMa">05 Reference (narratives, market, playbook)</a></h3><table><thead><tr><th style="width:34%">File</th><th>Purpose</th></tr></thead><tbody><tr><td><a href="https://drive.google.com/file/d/1r_duwZ4W33sGCNWQyw0GSTK1EkrfBssR/view">coach.json</a></td><td>Coaching language library used by the page and the briefs.</td></tr>
+<tr><td><a href="https://drive.google.com/file/d/1T9KLR7m82JksGmHein0aubVwi3bLJS9v/view">market.json</a></td><td>Authored market document with sources (rates, LA stats, narrative, talking points).</td></tr>
+<tr><td><a href="https://drive.google.com/file/d/14hCKjW1wku8R7LjtbUM95biaouCZvq9J/view">narratives-2026-12-05.json</a></td><td>Claude-written autopsy narratives for 36 stale listings and the exclusives: headline, verdict, photo read, why stuck, questions, moves, seller version, asks.</td></tr>
+<tr><td><a href="https://drive.google.com/file/d/1oU1msiomEF2qtX8gHpnVu-1oXWIGPiV_/view">playbook.json</a></td><td>Authored coaching playbook with sources (tier plays, diagnostics, pricing rules, scripts).</td></tr>
+<tr><td><a href="https://drive.google.com/file/d/1VawnvWbPcVZsiTKkY01JjJei339Jl4_u/view">versions.json</a></td><td>Version map of the original database (1,064 pinned documents). Reference only; the new database starts at version 1.</td></tr></tbody></table>
+
+<h2>6. Rebuild procedure (Phase 0 and Phase 1 in detail)</h2>
+<ol class="steps">
+<li><b>Download the folder</b> into a working directory that mirrors the six subfolder names. Confirm 77 files.</li>
+<li><b>Read</b> README.md, SPEC.md, DATA-REFRESH.md and DEPENDENCIES.md, then skim dashboard.html's script banners.</li>
+<li><b>Verify the export.</b> Load every JSON array in folder 03 and count items. Expected total 1,070; per-collection counts in section 4. Confirm <code>meta.json</code> says asOf 2026-12-05.</li>
+<li><b>Unpack.</b> <code>python3 -I 02-Pipeline/unpack_export.py --export 03-Database-export --db-out data/db/2026-12-05 --batches-out data/batches</code>. Result: a repo-style data tree and 52 batch files of at most 50 writes, largest under 900 KB.</li>
+<li><b>Publish</b> dashboard.html as a new artifact with capabilities <code>db</code>, <code>user</code>, <code>sample</code>, <code>downloads</code>. Title "Redfin's Sold Standard".</li>
+<li><b>Load</b> the 52 batches in order into the new artifact's database. The database is empty, so no version pins are needed on this first load. Record the versions the database returns into a new versions.json.</li>
+<li><b>Verify</b> tab by tab against section 11 of the prompt: 53 active, 36 at 60+, 68%, map renders, leaderboard sorts, a packet renders as HTML, Slack text and PDF, the 12/05 CSV upload reproduces the tier counts.</li>
+<li><b>Set up the routine.</b> Copy the pipeline and the 18 weekly sheets into the working tree, write the account README with the Sunday folder and Monday steps, and run the pipeline end to end on the 12/05 files to prove it reproduces the 12/05 documents.</li>
+<li><b>Hand back</b> the artifact link, the collection counts, the acceptance results line by line, and every UNVERIFIED item.</li>
+</ol>
+
+<h2>7. Weekly cycle on the Enterprise account</h2>
+<table><thead><tr><th>Day</th><th>Who</th><th>What</th></tr></thead><tbody>
+<tr><td><b>Sunday</b></td><td>Orlando</td><td>Export the active listing sheet, open house sheet (and event export when available), exclusives sheet and launches report to the shared Drive folder, named with the as-of date. Exact column headers are in DATA-REFRESH.md.</td></tr>
+<tr><td><b>Monday</b></td><td>Claude</td><td>Read the folder, run the 11 pipeline steps (snapshot, enrich, build, open houses, Early Access, launches, roster, autopsies, narratives, push, market refresh), verify the page, build the agent packets, seller packs and team brief, send Orlando the approval list and the Monday Slack post.</td></tr>
+<tr><td><b>Monday</b></td><td>Orlando</td><td>Review packets in Deliverables, edit any read on its property page, approve the batch. Claude creates the Gmail drafts and Slack DMs with Orlando copied and marks them sent.</td></tr>
+<tr><td><b>Wednesday</b></td><td>Claude</td><td>Early Access refresh (21-day clocks) and the nudge list: agents with 60+ listings and no feedback logged.</td></tr>
+<tr><td><b>Thursday</b></td><td>Orlando</td><td>1:1s and the stale-listing hour from the autopsy tab. Agents log showings, feedback, seller stance and commitments on the property pages.</td></tr>
+<tr><td><b>Friday</b></td><td>Claude (Phase 2)</td><td>Scorecard: packets sent, feedback logged, commitments kept, reductions taken, listings moved to pending.</td></tr>
+</tbody></table>
+
+<h2>8. Roadmap</h2>
+<div class="phases">
+<div class="phase"><div class="when">Phase 1 · first session</div><h3>Parity</h3><ul><li>Publish the page as a new artifact</li><li>Load all 1,070 documents in order</li><li>Verify nine tabs, property pages, packets, upload tab</li><li>Pipeline runs end to end on the 12/05 files</li><li>Account README with the Sunday folder and Monday steps</li></ul></div>
+<div class="phase p2"><div class="when">Phase 2 · weeks 1 to 4</div><h3>Make it better</h3><ul><li>Pressure ranking and "what changed since Monday" strip</li><li>Agent pages, issue-colored map pins, verdict column</li><li>Competition timelines, "what sold and why" cards, Monday photo reads</li><li>Thursday 1:1 cards, Friday scorecard, Competition Watch per city</li><li>Monday run straight from the Drive folder with a run log</li></ul></div>
+<div class="phase p3"><div class="when">Phase 3 · after two clean cycles</div><h3>Standalone app</h3><ul><li>One-page comparison: static front end plus managed database and scheduled job, versus full-stack app with sign-in and roles</li><li>Cost, maintenance, agent sign-in, Drive intake, Slack and Gmail sends</li><li>Orlando chooses; artifact keeps running until the app matches two cycles</li></ul></div>
+</div>
+
+<h2>9. Decisions already made</h2>
+<table><tbody><tr><td><b>Target form</b></td><td>Both, artifact first. Reach parity as a Claude Artifact with the shared database, then graduate to a standalone web app.</td></tr>
+<tr><td><b>Weekly data intake</b></td><td>Sheets exported to a Google Drive folder every Sunday; Claude reads the folder on Monday.</td></tr>
+<tr><td><b>Audience</b></td><td>Orlando plus the agents. Agents see everything, including the Command center leaderboard.</td></tr>
+<tr><td><b>History</b></td><td>Carry everything across: all five weekly snapshots, listing history, autopsies, open houses, Early Access, launches and the coaching log.</td></tr>
+<tr><td><b>Build order</b></td><td>Full parity in one pass, then Command center and listings, then Deliverables and briefs, and push for more impactful designs, deliverables and insights throughout.</td></tr>
+<tr><td><b>Code access</b></td><td>Drive files only. No GitHub link is required or expected.</td></tr>
+<tr><td><b>Recipients</b></td><td>orlandofordrealtor@gmail.com and orlando.jimenez-ford@redfin.com both receive this packet.</td></tr>
+<tr><td><b>Voice and approval</b></td><td>Agent assets in Orlando&#x27;s voice; seller assets in plain English with numbers; nothing sent without batch approval in Deliverables.</td></tr></tbody></table>
+
+<h2>10. Gaps and UNVERIFIED items</h2>
+<ul><li>The 95 MB Redfin raw caches (data/raw and data/snapshots) are not in the packet. The pipeline rebuilds them on the first run; expect slower enrichment that week.</li>
+<li>comms is empty: no packet had been approved and sent on the original account at export time.</li>
+<li>Three land listings have no address or square footage on the sheet, so they are counted but not mapped and carry no position set.</li>
+<li>Erik Miles appears on the sheet but not on the roster. He is assigned to South Los Angeles with the roster script&#x27;s --extra flag. UNVERIFIED that this is his team.</li>
+<li>Ten listings are not visible in Redfin&#x27;s active map search. Their autopsies ask the agent to verify MLS status and syndication. UNVERIFIED cause.</li>
+<li>Showings, views and saves are blank until agents enter them on the property page.</li>
+<li>The internal Redfin report names that produce the three sheets are UNVERIFIED; the packet documents the exports, not the report screens.</li>
+<li>Agent email addresses are not in the packet by design. The Enterprise account needs a roster with emails to create Gmail drafts.</li>
+<li>Database sharing does not cross accounts. The new artifact starts with an empty database and is filled from folder 03.</li></ul>
+
+<h2>11. Resources</h2>
+<table><tbody>
+<tr><td><b>Drive folder</b></td><td><a href="https://drive.google.com/drive/folders/1vsuIJAmbIJ7XnYTVZA4URrholSHyaKeq">https://drive.google.com/drive/folders/1vsuIJAmbIJ7XnYTVZA4URrholSHyaKeq</a></td></tr>
+<tr><td><b>Master prompt</b></td><td><a href="https://drive.google.com/file/d/1BfgTGgdwgJpggPQgx1zYOvxiV4IJ8Tqi/view">ENTERPRISE-REBUILD-PROMPT.md</a></td></tr>
+<tr><td><b>Original artifact</b></td><td><a href="https://claude.ai/artifact/81ALWMGv7Ku9ATQf1iHA2T">https://claude.ai/artifact/81ALWMGv7Ku9ATQf1iHA2T</a> (personal account; its database does not transfer, folder 03 does)</td></tr>
+<tr><td><b>Enterprise account email</b></td><td>orlando.jimenez-ford@redfin.com (use it as the resource owner for the new artifact, Drive folder and Slack and Gmail sends)</td></tr>
+<tr><td><b>Claude Artifacts and database</b></td><td>The page declares capabilities db, user, sample, downloads. Batch writes are at most 50 per call and 1 MiB per body; documents are at most 256 KiB. See DEPENDENCIES.md.</td></tr>
+<tr><td><b>Redfin.com endpoints</b></td><td>location-autocomplete, api/gis map search, home/details/aboveTheFold. Intermittent 403s are expected; the pipeline caches and carries forward. See DEPENDENCIES.md.</td></tr>
+</tbody></table>
+
+<div class="note"><b>Privacy.</b> The packet contains listing addresses, prices, agent names and team assignments. It contains no agent email addresses, no client names and no commission figures beyond the open house sheet's Redfin Commission column. Share the Drive folder only with the Enterprise account.</div>
+
+<div class="foot">Prepared December 13, 2026 for Orlando Jimenez-Ford. Source: dashboard version 21 and the live artifact database export of the same day. Generated with Claude Code.</div>
+</div></body></html>
