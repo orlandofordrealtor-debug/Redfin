@@ -47,4 +47,4 @@ Gmail, Google Calendar, Google Drive, Slack, Docusign, Gamma, Higgsfield (image,
 
 ## Open items
 
-- None blocking. Add here as they come up.
+- Scoreboard Studio (2026-12-20): which weekly export is the source (Team Dashboard CSV, Tableau, Google Sheet); attach-rate denominator (escrows as built, or closings / customers); whether a Google Sheet should become the live data layer; Q1 target values.
