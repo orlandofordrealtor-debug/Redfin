@@ -1,0 +1,508 @@
+<title>Work Ledger</title>
+<meta name="claude:search" content="A shared work tracker for a real estate sales manager and the people and AI tools that do work for them. Each work item has a brief, a done-when test, an owner, a due date, plan steps that get reported and then verified, an activity log, and outputs as links. Home shows what needs attention first, then what to keep working. A Review queue holds decisions only the manager can make. Looks like a lean task board or delegation ledger with a dark navy accent.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: one working column (max 1060px), sticky utility bar, cards only on items that need attention or action. Ledger idiom: mono timestamps and ids, verified vs reported is the core distinction. */
+:root{
+  --bg:#f4f5f8; --surface:#ffffff; --surface-2:#eaedf3; --line:#d5dae4; --line-2:#c1c8d6;
+  --fg:#15192b; --muted:#5a6279; --faint:#8b92a6;
+  --accent:#1b3a8a; --accent-fg:#ffffff; --accent-soft:#e3e9f8;
+  --good:#0aac23; --warn:#fbb315; --serious:#f18a59; --crit:#dc3c3d;
+  --good-soft:#e2f6e5; --warn-soft:#fff3d6; --serious-soft:#fde7dc; --crit-soft:#fbe1e1;
+  --claude:#7c5cff; --claude-soft:#ece7ff;
+  --font-head:"Archivo","IBM Plex Sans",system-ui,sans-serif;
+  --font-body:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --font-mono:"IBM Plex Mono",ui-monospace,SFMono-Regular,Menlo,monospace;
+  --r:8px; --shadow:0 1px 2px rgba(21,25,43,.06),0 4px 14px rgba(21,25,43,.06);
+}
+@media (prefers-color-scheme: dark){ :root:not([data-theme="light"]){
+  --bg:#12151f; --surface:#1a1e2b; --surface-2:#232838; --line:#2f3548; --line-2:#3c4359;
+  --fg:#eceef5; --muted:#a3aabf; --faint:#737a90;
+  --accent:#6f93f0; --accent-fg:#0d1326; --accent-soft:#1e2a4d;
+  --good:#3ec95a; --warn:#f7c04a; --serious:#f49a6f; --crit:#ee5f60;
+  --good-soft:#163a1f; --warn-soft:#3d3113; --serious-soft:#43271a; --crit-soft:#452020;
+  --claude:#a08cff; --claude-soft:#2a2550;
+  --shadow:0 1px 2px rgba(0,0,0,.3),0 4px 14px rgba(0,0,0,.25);
+  color-scheme:dark;
+}}
+:root[data-theme="dark"]{
+  --bg:#12151f; --surface:#1a1e2b; --surface-2:#232838; --line:#2f3548; --line-2:#3c4359;
+  --fg:#eceef5; --muted:#a3aabf; --faint:#737a90;
+  --accent:#6f93f0; --accent-fg:#0d1326; --accent-soft:#1e2a4d;
+  --good:#3ec95a; --warn:#f7c04a; --serious:#f49a6f; --crit:#ee5f60;
+  --good-soft:#163a1f; --warn-soft:#3d3113; --serious-soft:#43271a; --crit-soft:#452020;
+  --claude:#a08cff; --claude-soft:#2a2550;
+  --shadow:0 1px 2px rgba(0,0,0,.3),0 4px 14px rgba(0,0,0,.25);
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--fg);font-family:var(--font-body);font-size:15px;line-height:1.5;margin:0}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--surface)}
+a{color:var(--accent)}
+button{font:inherit;color:inherit}
+h1,h2,h3{font-family:var(--font-head);margin:0;text-wrap:balance;letter-spacing:-.01em}
+h1{font-size:1.15rem;font-weight:700}
+h2{font-size:1.05rem;font-weight:600}
+h3{font-size:.95rem;font-weight:600}
+.mono{font-family:var(--font-mono);font-variant-numeric:tabular-nums}
+.eyebrow{font-family:var(--font-mono);font-size:.7rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.topbar{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;background:var(--surface);border-bottom:1px solid var(--line)}
+.topbar .in{max-width:1060px;margin:0 auto;display:flex;align-items:center;gap:14px;flex-wrap:wrap;padding-block:10px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.brand{display:flex;align-items:baseline;gap:10px}
+.brand .sub{font-size:.78rem;color:var(--muted)}
+nav{display:flex;gap:4px;flex-wrap:wrap;margin-left:auto}
+nav a{display:inline-flex;align-items:center;gap:6px;padding:6px 10px;border-radius:6px;text-decoration:none;color:var(--muted);font-weight:500;font-size:.9rem}
+nav a[aria-current="page"]{background:var(--accent-soft);color:var(--accent)}
+nav a:hover{color:var(--fg)}
+.badge{display:inline-flex;min-width:18px;height:18px;padding:0 5px;border-radius:9px;background:var(--crit);color:#fff;font-size:.7rem;font-weight:600;align-items:center;justify-content:center;font-family:var(--font-mono)}
+.conn{font-family:var(--font-mono);font-size:.7rem;color:var(--muted);display:inline-flex;align-items:center;gap:6px}
+.conn::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--faint)}
+.conn[data-state="live"]::before{background:var(--good)}
+.conn[data-state="slow"]::before,.conn[data-state="cache"]::before{background:var(--warn)}
+.conn[data-state="error"]::before,.conn[data-state="offline"]::before{background:var(--crit)}
+main{max-width:1060px;margin:0 auto;padding-block:20px 60px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+section{margin-bottom:28px}
+.sec-head{display:flex;align-items:baseline;gap:10px;margin-bottom:10px;flex-wrap:wrap}
+.sec-head .count{font-family:var(--font-mono);font-size:.8rem;color:var(--muted)}
+.sec-head .spacer{flex:1}
+.list{display:flex;flex-direction:column;gap:8px}
+.row{display:grid;grid-template-columns:1fr auto;gap:6px 14px;align-items:start;padding:12px 14px;border:1px solid var(--line);border-radius:var(--r);background:var(--surface);text-decoration:none;color:inherit;min-width:0}
+.row:hover{border-color:var(--line-2)}
+.row .t{font-weight:600;min-width:0}
+.row .m{font-size:.82rem;color:var(--muted);display:flex;gap:10px;flex-wrap:wrap;min-width:0}
+.row .right{text-align:right;font-size:.82rem;color:var(--muted);white-space:nowrap}
+.attn{border-left:4px solid var(--stripe,var(--warn));box-shadow:var(--shadow)}
+.attn .why{font-size:.85rem;color:var(--fg);font-weight:500}
+.chip{display:inline-flex;align-items:center;gap:5px;padding:1px 8px;border-radius:999px;font-size:.74rem;font-weight:500;background:var(--surface-2);color:var(--muted);white-space:nowrap;font-family:var(--font-mono)}
+.chip.working{background:var(--accent-soft);color:var(--accent)}
+.chip.waiting{background:var(--warn-soft);color:#7a5600}
+.chip.stopped{background:var(--crit-soft);color:#9d1f20}
+.chip.done,.chip.verified{background:var(--good-soft);color:#0b6e1b}
+.chip.reported{background:var(--serious-soft);color:#9a4a22}
+.chip.planned{background:var(--surface-2);color:var(--muted)}
+.chip.claude{background:var(--claude-soft);color:var(--claude)}
+.chip.space{background:transparent;border:1px solid var(--line);color:var(--muted)}
+@media (prefers-color-scheme: dark){ :root:not([data-theme="light"]) .chip.waiting{color:#f7c04a} :root:not([data-theme="light"]) .chip.stopped{color:#ee5f60} :root:not([data-theme="light"]) .chip.done,:root:not([data-theme="light"]) .chip.verified{color:#3ec95a} :root:not([data-theme="light"]) .chip.reported{color:#f49a6f}}
+:root[data-theme="dark"] .chip.waiting{color:#f7c04a} :root[data-theme="dark"] .chip.stopped{color:#ee5f60} :root[data-theme="dark"] .chip.done,:root[data-theme="dark"] .chip.verified{color:#3ec95a} :root[data-theme="dark"] .chip.reported{color:#f49a6f}
+.btn{display:inline-flex;align-items:center;gap:6px;padding:7px 12px;border:1px solid var(--line-2);border-radius:6px;background:var(--surface);cursor:pointer;font-size:.88rem;font-weight:500;line-height:1.2}
+.btn:hover{border-color:var(--accent)}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:var(--accent-fg)}
+.btn.small{padding:4px 9px;font-size:.8rem}
+.btn.ghost{border-color:transparent;background:transparent;color:var(--accent)}
+.btn:disabled{opacity:.5;cursor:not-allowed}
+.btn:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.empty{padding:28px 20px;border:1px dashed var(--line-2);border-radius:var(--r);color:var(--muted);text-align:left;background:var(--surface)}
+.empty h3{color:var(--fg);margin-bottom:6px}
+.empty p{margin:0 0 6px}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:16px}
+.card.soft{background:var(--surface-2);border-color:transparent}
+.kv{display:grid;grid-template-columns:auto 1fr;gap:6px 14px;font-size:.88rem}
+.kv dt{color:var(--muted)}
+.kv dd{margin:0;min-width:0}
+.item-head{display:flex;flex-direction:column;gap:8px;margin-bottom:16px}
+.item-head h1{font-size:1.5rem;line-height:1.2}
+.item-head .meta{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.actions{display:flex;gap:8px;flex-wrap:wrap}
+.brief{white-space:pre-wrap;font-size:.95rem}
+.donewhen{border-left:3px solid var(--good);padding:8px 12px;background:var(--good-soft);border-radius:0 6px 6px 0;white-space:pre-wrap;font-size:.92rem}
+.steps{display:flex;flex-direction:column;gap:6px;margin:0;padding:0;list-style:none}
+.step{display:grid;grid-template-columns:auto 1fr auto;gap:10px;align-items:start;padding:10px 12px;border:1px solid var(--line);border-radius:6px;background:var(--surface)}
+.step .n{font-family:var(--font-mono);font-size:.75rem;color:var(--faint);padding-top:3px}
+.step .txt{min-width:0}
+.step .txt .who{font-size:.8rem;color:var(--muted);margin-top:2px;display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.step .ctl{display:flex;gap:4px;flex-wrap:wrap;justify-content:flex-end}
+.step[data-status="verified"] .txt>div:first-child{color:var(--muted);text-decoration:line-through}
+.log{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:0}
+.log li{display:grid;grid-template-columns:118px 1fr;gap:12px;padding:10px 0;border-top:1px solid var(--line);font-size:.9rem}
+.log li:first-child{border-top:0}
+.log .when{font-family:var(--font-mono);font-size:.72rem;color:var(--faint);padding-top:3px}
+.log .who{font-weight:600}
+.log .kind{font-family:var(--font-mono);font-size:.7rem;text-transform:uppercase;letter-spacing:.06em;margin-left:6px;padding:1px 6px;border-radius:4px;background:var(--surface-2);color:var(--muted)}
+.log .kind.finding{background:var(--accent-soft);color:var(--accent)}
+.log .kind.question{background:var(--warn-soft);color:#7a5600}
+.log .kind.handoff{background:var(--claude-soft);color:var(--claude)}
+.log .kind.decision{background:var(--good-soft);color:#0b6e1b}
+.log .kind.stop{background:var(--crit-soft);color:#9d1f20}
+.log .body{white-space:pre-wrap;min-width:0;overflow-wrap:anywhere}
+form.composer,.form{display:grid;gap:10px}
+.form .two{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+label.f{display:grid;gap:4px;font-size:.8rem;color:var(--muted)}
+input,select,textarea{font:inherit;color:var(--fg);background:var(--surface);border:1px solid var(--line-2);border-radius:6px;padding:8px 10px;width:100%;min-width:0}
+textarea{min-height:76px;resize:vertical}
+.inline{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.review-card{display:grid;gap:10px;padding:16px;border:1px solid var(--line);border-left:4px solid var(--warn);border-radius:var(--r);background:var(--surface);box-shadow:var(--shadow)}
+.review-card .q{font-size:1rem;font-weight:600}
+.review-card .opts{display:flex;gap:8px;flex-wrap:wrap}
+.review-card .ctx{font-size:.82rem;color:var(--muted)}
+.space-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:14px}
+.space-col h3{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:8px}
+.space-col .count{font-family:var(--font-mono);font-size:.78rem;color:var(--muted)}
+.toast{position:fixed;left:50%;bottom:calc(18px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:var(--fg);color:var(--bg);padding:9px 14px;border-radius:6px;font-size:.88rem;box-shadow:var(--shadow);z-index:20;max-width:calc(100% - 32px)}
+.note{font-size:.82rem;color:var(--muted)}
+.outputs{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.outputs li{display:flex;gap:8px;align-items:baseline;font-size:.9rem;min-width:0}
+.outputs a{overflow-wrap:anywhere}
+.choice{display:grid;gap:8px;padding:12px;border:1px solid var(--line-2);border-radius:6px;background:var(--surface-2)}
+details summary{cursor:pointer;color:var(--muted);font-size:.9rem}
+.hint{font-size:.78rem;color:var(--faint)}
+.legend{display:flex;gap:12px;flex-wrap:wrap;font-size:.78rem;color:var(--muted);margin-top:6px}
+@media (max-width:640px){
+  .row{grid-template-columns:1fr}
+  .row .right{text-align:left;white-space:normal}
+  .log li{grid-template-columns:1fr;gap:2px}
+  .form .two{grid-template-columns:1fr}
+  .step{grid-template-columns:auto 1fr}
+  .step .ctl{grid-column:1/-1;justify-content:flex-start}
+  .item-head h1{font-size:1.25rem}
+}
+@media (prefers-reduced-motion:no-preference){ .row,.btn{transition:border-color .15s} }
+</style>
+
+<div class="topbar"><div class="in">
+  <div class="brand"><h1><a href="#home" style="color:inherit;text-decoration:none">Work Ledger</a></h1><span class="sub">Orlando's team · reported is not verified</span></div>
+  <nav id="nav">
+    <a href="#home" data-route="home">Home</a>
+    <a href="#review" data-route="review">Review <span class="badge" id="review-badge" hidden>0</span></a>
+    <a href="#spaces" data-route="spaces">Spaces</a>
+    <a href="#new" data-route="new">+ New</a>
+  </nav>
+  <span class="conn" id="conn" data-state="loading">connecting</span>
+</div></div>
+
+<main id="main"></main>
+
+<script>
+(function(){
+"use strict";
+const SPACES=["Coaching","Pipeline ops","Rocket attach","Listings","Marketing","Recruiting","Admin"];
+const STEP_STATES=["planned","working","waiting","stopped","reported","verified"];
+const KINDS=["update","finding","question","handoff","decision","stop"];
+const ME="Orlando";
+let db=null, canWrite=null, readOnly=false;
+let items=new Map(), decisions=new Map();
+let loaded={items:false,decisions:false};
+let pendingRender=false;
+const drafts={};
+const main=document.getElementById("main");
+const connEl=document.getElementById("conn");
+
+/* ---------- helpers ---------- */
+const esc=s=>String(s==null?"":s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const safeHref=u=>/^https:\/\//i.test(String(u||""))?String(u):"";
+const nowIso=()=>new Date().toISOString();
+const todayStr=()=>{const d=new Date();return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0");};
+function fmtDate(s){ if(!s) return "no date"; const [y,m,d]=s.split("-").map(Number); if(!y) return s; const dt=new Date(y,m-1,d); return dt.toLocaleDateString(undefined,{month:"short",day:"numeric"}); }
+function dueLabel(s){ if(!s) return {text:"no due date",over:false,soon:false}; const t=todayStr(); if(s<t){ return {text:"overdue · due "+fmtDate(s),over:true,soon:false}; } if(s===t) return {text:"due today",over:false,soon:true}; return {text:"due "+fmtDate(s),over:false,soon:false}; }
+function rel(iso){ if(!iso) return ""; const ms=Date.now()-new Date(iso).getTime(); const m=Math.round(ms/60000); if(m<1) return "just now"; if(m<60) return m+"m ago"; const h=Math.round(m/60); if(h<24) return h+"h ago"; const d=Math.round(h/24); if(d<14) return d+"d ago"; return new Date(iso).toLocaleDateString(undefined,{month:"short",day:"numeric"}); }
+function stamp(iso){ const d=new Date(iso); return d.toLocaleDateString(undefined,{month:"short",day:"numeric"})+" "+d.toLocaleTimeString(undefined,{hour:"numeric",minute:"2-digit"}); }
+function slug(s){ return String(s).toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-+|-+$/g,"").slice(0,40)||"item"; }
+function uid(){ return Math.random().toString(36).slice(2,8); }
+function addDays(s,n){ const [y,m,d]=s.split("-").map(Number); const dt=new Date(y,m-1,d+n); return dt.getFullYear()+"-"+String(dt.getMonth()+1).padStart(2,"0")+"-"+String(dt.getDate()).padStart(2,"0"); }
+function addMonth(s){ const [y,m,d]=s.split("-").map(Number); const dt=new Date(y,m,Math.min(d,28)); return dt.getFullYear()+"-"+String(dt.getMonth()+1).padStart(2,"0")+"-"+String(dt.getDate()).padStart(2,"0"); }
+let toastT; function toast(msg){ let el=document.querySelector(".toast"); if(!el){ el=document.createElement("div"); el.className="toast"; document.body.appendChild(el);} el.textContent=msg; clearTimeout(toastT); toastT=setTimeout(()=>el.remove(),2600); }
+function copyText(text,label){ const done=()=>toast((label||"Copied")+" to clipboard"); const fail=()=>{ const ta=document.createElement("textarea"); ta.value=text; ta.style.position="fixed"; ta.style.opacity="0"; document.body.appendChild(ta); ta.select(); try{document.execCommand("copy"); done();}catch{ toast("Select and copy the text manually"); } ta.remove(); }; try{ navigator.clipboard.writeText(text).then(done,fail); }catch{ fail(); } }
+function setConn(state,msg){ connEl.dataset.state=state; connEl.textContent={loading:"connecting",live:"live",slow:"store not reachable yet",cache:"may be out of date",error:"store error",offline:"not connected"}[state]||state; if(msg) connEl.title=msg; }
+function isFocusInForm(){ const a=document.activeElement; return a && (a.tagName==="INPUT"||a.tagName==="TEXTAREA"||a.tagName==="SELECT"); }
+function schedule(){ if(isFocusInForm()){ pendingRender=true; return; } render(); }
+document.addEventListener("focusout",()=>{ setTimeout(()=>{ if(pendingRender && !isFocusInForm()){ pendingRender=false; render(); } },50); });
+
+/* ---------- derived ---------- */
+function openDecisionsFor(id){ return [...decisions.values()].filter(d=>d.itemId===id && d.status==="open"); }
+function attention(it){
+  const why=[]; let sev=0;
+  if(it.status==="done") return null;
+  if(it.status==="stopped"){ why.push("Stopped: "+(it.stopReason||"needs a decision or a fix")); sev=Math.max(sev,3); }
+  const od=openDecisionsFor(it.id); if(od.length){ why.push(od.length+" decision"+(od.length>1?"s":"")+" waiting on you"); sev=Math.max(sev,2); }
+  if(it.status==="waiting" && (it.waitingOn||"")===ME){ why.push("Waiting on you"); sev=Math.max(sev,2); }
+  const rep=(it.steps||[]).filter(s=>s.status==="reported").length; if(rep){ why.push(rep+" step"+(rep>1?"s":"")+" reported, not verified"); sev=Math.max(sev,1); }
+  const dl=dueLabel(it.due); if(dl.over){ why.push("Overdue"); sev=Math.max(sev,2); }
+  const stoppedSteps=(it.steps||[]).filter(s=>s.status==="stopped").length; if(stoppedSteps){ why.push(stoppedSteps+" step"+(stoppedSteps>1?"s":"")+" stopped"); sev=Math.max(sev,3); }
+  if(!why.length) return null;
+  return {why,sev};
+}
+const SEV_COLOR={1:"var(--serious)",2:"var(--warn)",3:"var(--crit)"};
+function sortedItems(){ return [...items.values()].sort((a,b)=>(a.due||"9999")<(b.due||"9999")?-1:(a.due||"9999")>(b.due||"9999")?1:String(a.title).localeCompare(String(b.title))); }
+function progress(it){ const s=it.steps||[]; const v=s.filter(x=>x.status==="verified").length; return s.length?v+"/"+s.length+" verified":"no steps"; }
+
+/* ---------- writes ---------- */
+const queue=new Map();
+function write(path,data){
+  if(!db){ toast("Not connected to the store; change not saved"); return Promise.reject(new Error("no db")); }
+  const prev=queue.get(path)||Promise.resolve();
+  const p=prev.catch(()=>{}).then(()=>db.doc(path).set(data)).catch(e=>{
+    const code=e&&e.code; if(code==="invalid_argument"&&canWrite!==true){ readOnly=true; toast("This page is read-only for you"); render(); }
+    else if(code==="quota_exceeded"){ toast("Storage is full. Delete closed items to free space."); }
+    else if(code==="unavailable"){ return new Promise(r=>setTimeout(r,400+Math.random()*600)).then(()=>db.doc(path).set(data)); }
+    else { toast("Save failed: "+((e&&e.message)||"unknown")); }
+    throw e;
+  });
+  queue.set(path,p); return p;
+}
+function clone(o){ return JSON.parse(JSON.stringify(o)); }
+function saveItem(it){ it.updatedAt=nowIso(); items.set(it.id,it); render(); return write("items/"+it.id,it); }
+function saveDecision(d){ decisions.set(d.id,d); render(); return write("decisions/"+d.id,d); }
+function logActivity(it,kind,text,link,who){ it.activity=it.activity||[]; it.activity.push({at:nowIso(),who:who||ME,kind,text,link:safeHref(link)}); if(it.activity.length>40) it.activity=it.activity.slice(-40); it.lastActivityAt=nowIso(); }
+function getItem(id){ const it=items.get(id); return it?clone(it):null; }
+
+/* ---------- actions ---------- */
+const A={
+  stepStatus(id,sid,status){ const it=getItem(id); if(!it) return; const st=(it.steps||[]).find(s=>s.id===sid); if(!st) return; st.status=status; st.at=nowIso();
+    if(status==="verified") logActivity(it,"update","Verified step: "+st.text);
+    if(status==="reported") logActivity(it,"update","Reported done: "+st.text);
+    if(status==="stopped"){ logActivity(it,"stop","Step stopped: "+st.text); it.status="stopped"; it.stopReason="Step stopped: "+st.text; }
+    if(status==="working" && it.status==="planned") it.status="working";
+    saveItem(it); },
+  post(id,kind,text,link){ const it=getItem(id); if(!it||!text.trim()) return; logActivity(it,kind,text.trim(),link);
+    if(kind==="stop"){ it.status="stopped"; it.stopReason=text.trim(); }
+    if(kind==="handoff"){ it.status="waiting"; }
+    if(kind==="update" && it.status==="stopped"){ /* leave status; use Resume */ }
+    delete drafts[id]; saveItem(it); toast("Posted"); },
+  setStatus(id,status,extra){ const it=getItem(id); if(!it) return; const before=it.status; it.status=status; if(status==="waiting") it.waitingOn=extra||""; if(status!=="stopped") it.stopReason="";
+    if(status==="working" && before==="stopped") logActivity(it,"update","Resumed");
+    if(status==="waiting") logActivity(it,"handoff","Waiting on "+(extra||"someone"));
+    saveItem(it); },
+  addOutput(id,label,url){ const it=getItem(id); if(!it) return; const u=safeHref(url); if(!u){ toast("Output links must start with https://"); return; } it.outputs=it.outputs||[]; it.outputs.push({label:label.trim()||u,url:u,at:nowIso()}); logActivity(it,"update","Added output: "+(label.trim()||u),u); saveItem(it); },
+  addStep(id,text,assignee){ const it=getItem(id); if(!it||!text.trim()) return; it.steps=it.steps||[]; it.steps.push({id:uid(),text:text.trim(),assignee:assignee.trim()||ME,status:"planned"}); saveItem(it); },
+  removeStep(id,sid){ const it=getItem(id); if(!it) return; it.steps=(it.steps||[]).filter(s=>s.id!==sid); saveItem(it); },
+  ask(id,question,options){ const it=getItem(id); if(!it||!question.trim()) return; const d={id:uid()+"-"+Date.now().toString(36),itemId:id,itemTitle:it.title,question:question.trim(),options:options.filter(Boolean),askedBy:ME,at:nowIso(),status:"open"}; logActivity(it,"question",question.trim()); it.status= it.status==="done"?it.status:"waiting"; it.waitingOn=ME; saveItem(it); saveDecision(d); toast("Added to Review"); },
+  answer(did,answer,dontAsk){ const d=clone(decisions.get(did)); if(!d) return; d.answer=answer.trim(); d.answeredAt=nowIso(); d.status="answered"; if(dontAsk) d.dontAskAgain=true;
+    const it=getItem(d.itemId); if(it){ logActivity(it,"decision",d.question+" → "+d.answer); if(dontAsk){ it.rules=it.rules||[]; it.rules.push(d.question+" → "+d.answer+" (standing rule)"); } if(it.status==="waiting" && openDecisionsFor(it.id).filter(x=>x.id!==did).length===0){ it.status="working"; it.waitingOn=""; } saveItem(it); }
+    saveDecision(d); toast("Decision recorded"); },
+  done(id,mode){ const it=getItem(id); if(!it) return;
+    if(mode==="next"){ const cyc=it.recurring; const next= cyc==="weekly"?addDays(it.due||todayStr(),7): cyc==="monthly"?addMonth(it.due||todayStr()):it.due; it.cyclesClosed=(it.cyclesClosed||0)+1; logActivity(it,"update","Cycle closed. Next due "+fmtDate(next)+"."); it.due=next; it.steps=(it.steps||[]).map(s=>({...s,status:"planned",at:undefined})); it.status="working"; it.outputs=[]; it.waitingOn=""; }
+    else { it.status="done"; it.doneAt=nowIso(); logActivity(it,"update","Marked done"); }
+    saveItem(it); },
+  reopen(id){ const it=getItem(id); if(!it) return; it.status="working"; it.doneAt=""; logActivity(it,"update","Reopened"); saveItem(it); },
+  create(f){ let id=slug(f.title); if(items.has(id)) id=id+"-"+uid(); const steps=f.steps.split(/\n+/).map(s=>s.trim()).filter(Boolean).map(t=>{ const m=t.match(/^(.*?)\s*@(.+)$/); return {id:uid(),text:m?m[1]:t,assignee:m?m[2].trim():(f.owner||ME),status:"planned"}; });
+    const it={id,title:f.title.trim(),brief:f.brief.trim(),doneWhen:f.doneWhen.trim(),constraints:f.constraints.trim(),owner:f.owner.trim()||ME,space:f.space,due:f.due,recurring:f.recurring,status:"working",steps,activity:[],outputs:[],rules:[],createdAt:nowIso(),updatedAt:nowIso()};
+    logActivity(it,"update","Created"); items.set(id,it); write("items/"+id,it).then(()=>toast("Created")); location.hash="item-"+id; },
+  remove(id){ const it=items.get(id); if(!it||!db) return; items.delete(id); db.doc("items/"+id).delete().then(()=>{toast("Deleted"); location.hash="home";},e=>toast("Delete failed: "+(e.message||""))); }
+};
+
+/* ---------- copy packets ---------- */
+function briefPacket(it){
+  const lines=[];
+  lines.push("WORK ITEM: "+it.title);
+  lines.push("Space: "+it.space+" · Owner: "+it.owner+" · Due: "+(it.due||"none"));
+  lines.push(""); lines.push("BRIEF"); lines.push(it.brief||"(none)");
+  lines.push(""); lines.push("DONE WHEN"); lines.push(it.doneWhen||"(none)");
+  if(it.constraints){ lines.push(""); lines.push("CONSTRAINTS"); lines.push(it.constraints); }
+  if((it.rules||[]).length){ lines.push(""); lines.push("STANDING RULES (do not ask again)"); it.rules.forEach(r=>lines.push("- "+r)); }
+  lines.push(""); lines.push("PLAN");
+  (it.steps||[]).forEach((s,i)=>lines.push((i+1)+". ["+s.status+"] "+s.text+" — "+s.assignee));
+  const last=(it.activity||[]).slice(-6); if(last.length){ lines.push(""); lines.push("RECENT ACTIVITY"); last.forEach(a=>lines.push("- "+stamp(a.at)+" "+a.who+" ("+a.kind+"): "+a.text+(a.link?" "+a.link:""))); }
+  lines.push(""); lines.push("HOW TO REPORT BACK");
+  lines.push("Reply in this exact shape. Do not mark anything verified; the owner verifies.");
+  lines.push("- Steps reported done: <numbers>");
+  lines.push("- Findings: <facts with sources or gaps named>");
+  lines.push("- Questions for Orlando: <each with 2-3 answer options>");
+  lines.push("- Outputs: <label: https link>");
+  lines.push("- Stopped: <what blocked you, if anything>");
+  lines.push("Compliance: Fair Housing, TCPA consent and 8am–9pm Pacific, RESPA (Rocket is an option, not a condition; no rate quotes by agents), price opinions are not appraisals. Drafts only; humans send client messages.");
+  return lines.join("\n");
+}
+function weekSummary(){
+  const since=Date.now()-7*864e5; const all=[...items.values()];
+  const done=all.filter(i=>i.status==="done"&&i.doneAt&&new Date(i.doneAt).getTime()>since);
+  const cycles=all.filter(i=>(i.activity||[]).some(a=>a.text.startsWith("Cycle closed")&&new Date(a.at).getTime()>since));
+  const att=all.map(i=>({i,a:attention(i)})).filter(x=>x.a);
+  const moving=all.filter(i=>i.status==="working"&&!attention(i));
+  const L=[]; L.push("*Week in work* · "+fmtDate(todayStr()));
+  L.push(""); L.push("✅ *Closed* ("+(done.length+cycles.length)+")"); if(!done.length&&!cycles.length) L.push("• none this week"); done.forEach(i=>L.push("• "+i.title)); cycles.forEach(i=>L.push("• "+i.title+" (cycle closed)"));
+  L.push(""); L.push("🔄 *Moving* ("+moving.length+")"); moving.forEach(i=>L.push("• "+i.title+" · "+progress(i)+(i.due?" · due "+fmtDate(i.due):"")));
+  L.push(""); L.push("🚧 *Needs a decision or a push* ("+att.length+")"); if(!att.length) L.push("• nothing stuck"); att.forEach(x=>L.push("• "+x.i.title+" · "+x.a.why.join("; ")));
+  const od=[...decisions.values()].filter(d=>d.status==="open"); if(od.length){ L.push(""); L.push("❓ *Open decisions* ("+od.length+")"); od.forEach(d=>L.push("• "+d.question+" ("+d.itemTitle+")")); }
+  return L.join("\n");
+}
+
+/* ---------- views ---------- */
+function route(){ const h=(location.hash||"#home").slice(1); if(/^item-[a-z0-9-]+$/.test(h)) return {view:"item",id:h.slice(5)}; if(["home","review","spaces","new"].includes(h)) return {view:h}; return {view:"home"}; }
+function chip(cls,text){ return '<span class="chip '+esc(cls)+'">'+esc(text)+'</span>'; }
+function ownerChip(name){ return chip(name==="Claude"?"claude":"", name); }
+function rowHtml(it,attn){
+  const dl=dueLabel(it.due);
+  return '<a class="row'+(attn?' attn':'')+'" href="#item-'+esc(it.id)+'"'+(attn?' style="--stripe:'+SEV_COLOR[attn.sev]+'"':'')+'>'
+    +'<div class="t">'+esc(it.title)+(it.recurring?' <span class="hint">· '+esc(it.recurring)+'</span>':'')+'</div>'
+    +'<div class="right">'+(attn?'':esc(dl.text))+'</div>'
+    +(attn?'<div class="why">'+esc(attn.why.join(" · "))+'</div>':'')
+    +'<div class="m">'+chip(it.status,it.status)+chip("space",it.space)+ownerChip(it.owner)+'<span>'+esc(progress(it))+'</span>'+(attn?'<span>'+esc(dl.text)+'</span>':'')+(it.lastActivityAt?'<span class="mono">'+esc(rel(it.lastActivityAt))+'</span>':'')+'</div>'
+    +'</a>';
+}
+function emptyHtml(){
+  if(!loaded.items && connEl.dataset.state!=="error" && connEl.dataset.state!=="offline") return '<div class="empty"><h3>Loading work items</h3><p>Reading the shared ledger.</p></div>';
+  return '<div class="empty"><h3>No work items yet</h3><p>Each item carries a brief, a done-when test, an owner, a due date, and plan steps. Steps get reported by whoever did them and verified by you.</p><p>Start with <a href="#new">+ New</a>, or ask Claude in your thread to seed your weekly cycles: customer assignment, Rocket referral cycle, cancelled-tour recapture, market kit.</p></div>';
+}
+function viewHome(){
+  const all=sortedItems();
+  const att=all.map(i=>({i,a:attention(i)})).filter(x=>x.a).sort((x,y)=>y.a.sev-x.a.sev);
+  const attIds=new Set(att.map(x=>x.i.id));
+  const cont=all.filter(i=>!attIds.has(i.id)&&(i.status==="working"||i.status==="planned"));
+  const waiting=all.filter(i=>!attIds.has(i.id)&&i.status==="waiting");
+  const done=all.filter(i=>i.status==="done").sort((a,b)=>String(b.doneAt).localeCompare(String(a.doneAt)));
+  let h="";
+  if(!all.length){ return '<section>'+emptyHtml()+'</section>'; }
+  h+='<section><div class="sec-head"><h2>Needs attention first</h2><span class="count">'+att.length+'</span><span class="spacer"></span><button class="btn small" data-act="copy-week">Copy week summary for Slack</button></div>';
+  h+= att.length? '<div class="list">'+att.map(x=>rowHtml(x.i,x.a)).join("")+'</div>' : '<div class="note">Nothing stopped, overdue, or waiting on you.</div>';
+  h+='</section>';
+  h+='<section><div class="sec-head"><h2>Continue working</h2><span class="count">'+cont.length+'</span></div>'+(cont.length?'<div class="list">'+cont.map(i=>rowHtml(i)).join("")+'</div>':'<div class="note">Nothing in progress.</div>')+'</section>';
+  if(waiting.length) h+='<section><div class="sec-head"><h2>Waiting on others</h2><span class="count">'+waiting.length+'</span></div><div class="list">'+waiting.map(i=>rowHtml(i)).join("")+'</div></section>';
+  if(done.length) h+='<section><details><summary>Done ('+done.length+')</summary><div class="list" style="margin-top:8px">'+done.map(i=>rowHtml(i)).join("")+'</div></details></section>';
+  return h;
+}
+function viewReview(){
+  const od=[...decisions.values()].filter(d=>d.status==="open").sort((a,b)=>String(a.at).localeCompare(String(b.at)));
+  const ad=[...decisions.values()].filter(d=>d.status==="answered").sort((a,b)=>String(b.answeredAt).localeCompare(String(a.answeredAt))).slice(0,15);
+  let h='<section><div class="sec-head"><h2>Review</h2><span class="count">'+od.length+' open</span></div><p class="note">Decisions only you can make. Tap a choice or type an answer. The answer is logged on the work item and unblocks it.</p>';
+  if(!od.length) h+='<div class="note" style="margin-top:8px">Nothing to decide right now.</div>';
+  h+='<div class="list" style="margin-top:10px">'+od.map(d=>'<div class="review-card" data-did="'+esc(d.id)+'"><div class="ctx">'+esc(d.askedBy)+' asked · <a href="#item-'+esc(d.itemId)+'">'+esc(d.itemTitle)+'</a> · <span class="mono">'+esc(rel(d.at))+'</span></div><div class="q">'+esc(d.question)+'</div>'
+    +'<div class="opts">'+(d.options||[]).map(o=>'<button class="btn" data-act="answer" data-did="'+esc(d.id)+'" data-answer="'+esc(o)+'">'+esc(o)+'</button>').join("")+'</div>'
+    +'<div class="inline"><input id="ans-'+esc(d.id)+'" placeholder="Or type an answer" style="flex:1;min-width:180px"><button class="btn primary" data-act="answer-typed" data-did="'+esc(d.id)+'">Answer</button></div>'
+    +'<label class="inline" style="font-size:.82rem;color:var(--muted)"><input type="checkbox" id="dont-'+esc(d.id)+'" style="width:auto"> Don\'t ask again: save as a standing rule on this item</label></div>').join("")+'</div></section>';
+  if(ad.length) h+='<section><details><summary>Answered ('+ad.length+' recent)</summary><ul class="log" style="margin-top:8px">'+ad.map(d=>'<li><div class="when">'+esc(stamp(d.answeredAt))+'</div><div><span class="who">'+esc(d.itemTitle)+'</span> <span class="kind decision">decision</span><div class="body">'+esc(d.question)+' → '+esc(d.answer)+(d.dontAskAgain?' · standing rule':'')+'</div></div></li>').join("")+'</ul></details></section>';
+  return h;
+}
+function viewSpaces(){
+  const all=sortedItems().filter(i=>i.status!=="done");
+  if(!all.length) return '<section>'+emptyHtml()+'</section>';
+  const groups=SPACES.map(s=>({s,list:all.filter(i=>i.space===s)})).filter(g=>g.list.length);
+  const other=all.filter(i=>!SPACES.includes(i.space)); if(other.length) groups.push({s:"Other",list:other});
+  return '<section><div class="sec-head"><h2>Spaces</h2><span class="count">'+all.length+' open items</span></div><p class="note">One space per business function, matching the team operating system map.</p><div class="space-grid" style="margin-top:10px">'+groups.map(g=>'<div class="space-col"><h3>'+esc(g.s)+'<span class="count">'+g.list.length+'</span></h3><div class="list">'+g.list.map(i=>rowHtml(i,attention(i))).join("")+'</div></div>').join("")+'</div></section>';
+}
+function viewNew(){
+  const d=drafts.__new||{};
+  const owners=[...new Set([ME,"Claude",...[...items.values()].map(i=>i.owner),...[...items.values()].flatMap(i=>(i.steps||[]).map(s=>s.assignee))])].filter(Boolean);
+  return '<section><div class="sec-head"><h2>New work item</h2></div><form class="form card" id="new-form">'
+    +'<label class="f">Title<input id="n-title" required value="'+esc(d.title||"")+'" placeholder="Monday customer assignment"></label>'
+    +'<label class="f">Brief (what and why)<textarea id="n-brief" placeholder="What needs doing, for whom, and why it matters.">'+esc(d.brief||"")+'</textarea></label>'
+    +'<label class="f">Done when (the test you will verify against)<textarea id="n-donewhen" placeholder="Every unassigned customer has an agent; Slack post is out; no agent over load cap.">'+esc(d.doneWhen||"")+'</textarea></label>'
+    +'<label class="f">Constraints (optional)<input id="n-constraints" value="'+esc(d.constraints||"")+'" placeholder="Do not message customers. Use the exported CSV only."></label>'
+    +'<div class="two"><label class="f">Owner<input id="n-owner" list="owners" value="'+esc(d.owner||ME)+'"></label><label class="f">Space<select id="n-space">'+SPACES.map(s=>'<option'+(d.space===s?' selected':'')+'>'+esc(s)+'</option>').join("")+'</select></label></div>'
+    +'<div class="two"><label class="f">Due<input type="date" id="n-due" value="'+esc(d.due||"")+'"></label><label class="f">Repeats<select id="n-recurring"><option value="">No</option><option value="weekly"'+(d.recurring==="weekly"?' selected':'')+'>Weekly</option><option value="monthly"'+(d.recurring==="monthly"?' selected':'')+'>Monthly</option></select></label></div>'
+    +'<label class="f">Plan steps, one per line. Add @Name to assign (default: owner). Use @Claude for steps you will hand to your Claude thread.<textarea id="n-steps" placeholder="Export unassigned customers @Orlando&#10;Run weekly-customer-assignment and draft the Slack post @Claude&#10;Review distribution and post @Orlando">'+esc(d.steps||"")+'</textarea></label>'
+    +'<datalist id="owners">'+owners.map(o=>'<option value="'+esc(o)+'">').join("")+'</datalist>'
+    +'<div class="actions"><button class="btn primary" type="submit"'+(readOnly?' disabled':'')+'>Create</button><a class="btn" href="#home">Cancel</a></div>'
+    +'</form></section>';
+}
+function viewItem(id){
+  const it=items.get(id);
+  if(!it) return '<section><div class="empty"><h3>Item not found</h3><p>It may have been deleted. <a href="#home">Back to Home</a></p></div></section>';
+  const attn=attention(it); const dl=dueLabel(it.due); const od=openDecisionsFor(id);
+  const allVerified=(it.steps||[]).length>0 && it.steps.every(s=>s.status==="verified");
+  const dr=drafts[id]||{};
+  let h='<section class="item-head">'
+    +'<div class="eyebrow">'+esc(it.space)+' · <span class="mono">'+esc(it.id)+'</span>'+(it.recurring?' · repeats '+esc(it.recurring):'')+'</div>'
+    +'<h1>'+esc(it.title)+'</h1>'
+    +'<div class="meta">'+chip(it.status,it.status+(it.status==="waiting"&&it.waitingOn?" on "+it.waitingOn:""))+ownerChip(it.owner)+'<span class="note">'+esc(dl.text)+'</span><span class="note">· '+esc(progress(it))+'</span>'+(it.cyclesClosed?'<span class="note">· '+it.cyclesClosed+' cycle'+(it.cyclesClosed>1?'s':'')+' closed</span>':'')+'</div>'
+    +(attn?'<div class="donewhen" style="border-color:'+SEV_COLOR[attn.sev]+';background:var(--surface-2)">'+esc(attn.why.join(" · "))+'</div>':'')
+    +'<div class="actions">'
+      +'<button class="btn" data-act="copy-brief">Copy brief for Claude</button>'
+      +(it.status==="stopped"||it.status==="waiting"?'<button class="btn" data-act="status" data-status="working">Resume</button>':'')
+      +(it.status!=="done"&&it.status!=="stopped"?'<button class="btn" data-act="stop-prompt">Stop</button>':'')
+      +(it.status!=="done"?'<button class="btn" data-act="ask-prompt">Ask Orlando</button>':'')
+      +(it.status==="done"?'<button class="btn" data-act="reopen">Reopen</button>':'<button class="btn primary" data-act="done-prompt"'+(allVerified?'':' title="Every step must be verified first"')+(allVerified||!(it.steps||[]).length?'':' disabled')+'>Mark done</button>')
+    +'</div>'
+    +'<div id="prompt-slot"></div>'
+    +'</section>';
+  h+='<section class="grid2">'
+    +'<div><div class="eyebrow" style="margin-bottom:6px">Brief</div><div class="brief">'+esc(it.brief||"No brief yet.")+'</div>'+(it.constraints?'<div class="eyebrow" style="margin:12px 0 6px">Constraints</div><div class="brief">'+esc(it.constraints)+'</div>':'')+'</div>'
+    +'<div><div class="eyebrow" style="margin-bottom:6px">Done when</div><div class="donewhen">'+esc(it.doneWhen||"Not defined. Add one so verification has a test.")+'</div>'
+    +((it.rules||[]).length?'<div class="eyebrow" style="margin:12px 0 6px">Standing rules</div><ul style="margin:0;padding-left:18px;font-size:.9rem">'+it.rules.map(r=>'<li>'+esc(r)+'</li>').join("")+'</ul>':'')
+    +'</div></section>';
+  // steps
+  h+='<section><div class="sec-head"><h2>Plan</h2><span class="count">'+esc(progress(it))+'</span></div>';
+  h+='<ol class="steps">'+(it.steps||[]).map((s,i)=>'<li class="step" data-status="'+esc(s.status)+'"><span class="n">'+String(i+1).padStart(2,"0")+'</span><div class="txt"><div>'+esc(s.text)+'</div><div class="who">'+ownerChip(s.assignee)+chip(s.status,s.status)+(s.at?'<span class="mono hint">'+esc(rel(s.at))+'</span>':'')+'</div></div>'
+    +'<div class="ctl">'
+    +(s.status==="planned"||s.status==="waiting"||s.status==="stopped"?'<button class="btn small" data-act="step" data-sid="'+esc(s.id)+'" data-status="working">Start</button>':'')
+    +(s.status==="working"?'<button class="btn small" data-act="step" data-sid="'+esc(s.id)+'" data-status="reported">Report done</button><button class="btn small" data-act="step" data-sid="'+esc(s.id)+'" data-status="stopped">Stop</button>':'')
+    +(s.status==="reported"?'<button class="btn small primary" data-act="step" data-sid="'+esc(s.id)+'" data-status="verified">Verify</button><button class="btn small" data-act="step" data-sid="'+esc(s.id)+'" data-status="working">Send back</button>':'')
+    +(s.status==="verified"?'<button class="btn small ghost" data-act="step" data-sid="'+esc(s.id)+'" data-status="working">Unverify</button>':'')
+    +'<button class="btn small ghost" data-act="step-remove" data-sid="'+esc(s.id)+'" title="Remove step">×</button>'
+    +'</div></li>').join("")+'</ol>';
+  h+='<div class="legend"><span>planned → working → <b>reported</b> (by the doer) → <b>verified</b> (by you)</span></div>';
+  h+='<form class="inline" id="step-form" style="margin-top:10px"><input id="s-text" placeholder="Add a step" style="flex:2;min-width:200px" value="'+esc(dr.stepText||"")+'"><input id="s-who" list="owners" placeholder="Assignee" style="flex:1;min-width:120px" value="'+esc(dr.stepWho||"")+'"><button class="btn" type="submit">Add step</button></form>';
+  h+='<datalist id="owners">'+[...new Set([ME,"Claude",it.owner,...(it.steps||[]).map(s=>s.assignee)])].filter(Boolean).map(o=>'<option value="'+esc(o)+'">').join("")+'</datalist>';
+  h+='</section>';
+  // outputs
+  h+='<section><div class="sec-head"><h2>Outputs</h2><span class="count">'+(it.outputs||[]).length+'</span></div>';
+  h+=(it.outputs||[]).length?'<ul class="outputs">'+it.outputs.map(o=>'<li><span class="mono hint">'+esc(rel(o.at))+'</span><a href="'+esc(o.url)+'" target="_blank" rel="noopener">'+esc(o.label)+'</a></li>').join("")+'</ul>':'<div class="note">No outputs linked yet. Artifacts, Google Docs, Sheets, Slack canvases: anything with an https link.</div>';
+  h+='<form class="inline" id="out-form" style="margin-top:10px"><input id="o-label" placeholder="Label" style="flex:1;min-width:120px" value="'+esc(dr.outLabel||"")+'"><input id="o-url" placeholder="https://…" style="flex:2;min-width:200px" value="'+esc(dr.outUrl||"")+'"><button class="btn" type="submit">Add output</button></form></section>';
+  // activity
+  const act=(it.activity||[]).slice().reverse();
+  h+='<section><div class="sec-head"><h2>Activity</h2><span class="count">'+act.length+'</span></div>';
+  h+='<form class="composer card" id="post-form"><div class="inline"><select id="p-kind" style="width:auto">'+KINDS.filter(k=>k!=="decision").map(k=>'<option'+(dr.kind===k?' selected':'')+'>'+k+'</option>').join("")+'</select><input id="p-link" placeholder="Optional https link" style="flex:1;min-width:160px" value="'+esc(dr.link||"")+'"></div><textarea id="p-text" placeholder="What happened, what you found, or what you need.">'+esc(dr.text||"")+'</textarea><div class="actions"><button class="btn primary" type="submit"'+(readOnly?' disabled':'')+'>Post</button><span class="hint">finding = a fact with a source · question = goes to Review · handoff = sets waiting · stop = stops the item</span></div></form>';
+  h+='<ul class="log" style="margin-top:12px">'+(act.length?act.map(a=>'<li><div class="when">'+esc(stamp(a.at))+'</div><div><span class="who">'+esc(a.who)+'</span><span class="kind '+esc(a.kind)+'">'+esc(a.kind)+'</span><div class="body">'+esc(a.text)+(a.link?' <a href="'+esc(a.link)+'" target="_blank" rel="noopener">link</a>':'')+'</div></div></li>').join(""):'<li><div class="when"></div><div class="note">No activity yet.</div></li>')+'</ul></section>';
+  h+='<section><details><summary>Danger zone</summary><div class="inline" style="margin-top:8px"><button class="btn" data-act="delete-prompt">Delete this item</button><span id="delete-slot"></span></div></details></section>';
+  return h;
+}
+
+function render(){
+  const r=route();
+  document.querySelectorAll("#nav a").forEach(a=>{ if(a.dataset.route===r.view||(r.view==="item"&&a.dataset.route==="home")) a.setAttribute("aria-current","page"); else a.removeAttribute("aria-current"); });
+  const odc=[...decisions.values()].filter(d=>d.status==="open").length; const b=document.getElementById("review-badge"); b.textContent=odc; b.hidden=!odc;
+  let h= r.view==="review"?viewReview(): r.view==="spaces"?viewSpaces(): r.view==="new"?viewNew(): r.view==="item"?viewItem(r.id): viewHome();
+  if(readOnly) h='<div class="note" style="margin-bottom:12px">You can read this ledger but not change it. Ask the owner for Contributor access.</div>'+h;
+  main.innerHTML=h;
+  window.scrollTo({top:0});
+}
+
+/* ---------- events ---------- */
+window.addEventListener("hashchange",render);
+main.addEventListener("click",e=>{
+  const b=e.target.closest("[data-act]"); if(!b) return;
+  const r=route(); const id=r.id; const act=b.dataset.act;
+  if(act==="copy-week"){ copyText(weekSummary(),"Week summary"); return; }
+  if(act==="copy-brief"){ const it=items.get(id); if(it) copyText(briefPacket(it),"Brief"); return; }
+  if(act==="step"){ A.stepStatus(id,b.dataset.sid,b.dataset.status); return; }
+  if(act==="step-remove"){ A.removeStep(id,b.dataset.sid); return; }
+  if(act==="status"){ A.setStatus(id,b.dataset.status); return; }
+  if(act==="reopen"){ A.reopen(id); return; }
+  if(act==="answer"){ A.answer(b.dataset.did,b.dataset.answer,document.getElementById("dont-"+b.dataset.did)?.checked); return; }
+  if(act==="answer-typed"){ const v=document.getElementById("ans-"+b.dataset.did).value; if(!v.trim()){ toast("Type an answer first"); return; } A.answer(b.dataset.did,v,document.getElementById("dont-"+b.dataset.did)?.checked); return; }
+  const slot=document.getElementById("prompt-slot");
+  if(act==="stop-prompt"){ slot.innerHTML='<div class="choice"><label class="f">Why is it stopped? What decision or fix unblocks it?<input id="stop-why" placeholder="Export is missing the referral column"></label><div class="inline"><button class="btn primary" data-act="stop-go">Stop item</button><button class="btn" data-act="cancel-prompt">Cancel</button></div></div>'; document.getElementById("stop-why").focus(); return; }
+  if(act==="stop-go"){ const v=document.getElementById("stop-why").value.trim(); if(!v){ toast("Say why, so the fix is clear"); return; } A.post(id,"stop",v); return; }
+  if(act==="ask-prompt"){ slot.innerHTML='<div class="choice"><label class="f">Question for Orlando<input id="ask-q" placeholder="Which denominator for attach rate?"></label><label class="f">Answer options, comma separated (optional)<input id="ask-o" placeholder="Escrows, Closings, Customers"></label><div class="inline"><button class="btn primary" data-act="ask-go">Send to Review</button><button class="btn" data-act="cancel-prompt">Cancel</button></div></div>'; document.getElementById("ask-q").focus(); return; }
+  if(act==="ask-go"){ A.ask(id,document.getElementById("ask-q").value,document.getElementById("ask-o").value.split(",").map(s=>s.trim())); return; }
+  if(act==="done-prompt"){ const it=items.get(id); if(it&&it.recurring){ slot.innerHTML='<div class="choice"><div>This item repeats '+esc(it.recurring)+'. Close this cycle and set up the next one, or close it for good?</div><div class="inline"><button class="btn primary" data-act="done-go" data-mode="next">Close cycle, start next</button><button class="btn" data-act="done-go" data-mode="final">Close for good</button><button class="btn" data-act="cancel-prompt">Cancel</button></div></div>'; } else { slot.innerHTML='<div class="choice"><div>Mark this item done? Every step is verified.</div><div class="inline"><button class="btn primary" data-act="done-go" data-mode="final">Mark done</button><button class="btn" data-act="cancel-prompt">Cancel</button></div></div>'; } return; }
+  if(act==="done-go"){ A.done(id,b.dataset.mode); return; }
+  if(act==="cancel-prompt"){ slot.innerHTML=""; return; }
+  if(act==="delete-prompt"){ document.getElementById("delete-slot").innerHTML='<span class="note">Deletes the item and its log for everyone. </span><button class="btn" data-act="delete-go" style="border-color:var(--crit);color:var(--crit)">Yes, delete</button>'; return; }
+  if(act==="delete-go"){ A.remove(id); return; }
+});
+main.addEventListener("submit",e=>{
+  e.preventDefault(); const r=route(); const f=e.target;
+  if(f.id==="new-form"){ const v=id=>document.getElementById(id).value; const data={title:v("n-title"),brief:v("n-brief"),doneWhen:v("n-donewhen"),constraints:v("n-constraints"),owner:v("n-owner"),space:v("n-space"),due:v("n-due"),recurring:v("n-recurring"),steps:v("n-steps")}; if(!data.title.trim()){ toast("Give it a title"); return; } delete drafts.__new; A.create(data); return; }
+  if(f.id==="post-form"){ A.post(r.id,document.getElementById("p-kind").value,document.getElementById("p-text").value,document.getElementById("p-link").value); return; }
+  if(f.id==="step-form"){ A.addStep(r.id,document.getElementById("s-text").value,document.getElementById("s-who").value); return; }
+  if(f.id==="out-form"){ A.addOutput(r.id,document.getElementById("o-label").value,document.getElementById("o-url").value); return; }
+});
+main.addEventListener("input",e=>{
+  const r=route(); const t=e.target; if(!t.id) return;
+  if(r.view==="new"){ const d=drafts.__new=drafts.__new||{}; const map={"n-title":"title","n-brief":"brief","n-donewhen":"doneWhen","n-constraints":"constraints","n-owner":"owner","n-space":"space","n-due":"due","n-recurring":"recurring","n-steps":"steps"}; if(map[t.id]) d[map[t.id]]=t.value; }
+  if(r.view==="item"){ const d=drafts[r.id]=drafts[r.id]||{}; const map={"p-kind":"kind","p-link":"link","p-text":"text","s-text":"stepText","s-who":"stepWho","o-label":"outLabel","o-url":"outUrl"}; if(map[t.id]) d[map[t.id]]=t.value; }
+});
+
+/* ---------- boot ---------- */
+render();
+(async()=>{
+  if(!(window.claude&&window.claude.use)){ setConn("offline","This page needs the claude.ai viewer to reach its shared store."); loaded.items=loaded.decisions=true; render(); return; }
+  try{ const u=await window.claude.use("user"); if(u&&u.can){ canWrite=await u.can("data.write"); } }catch{}
+  db=await window.claude.use("db");
+  if(!db){ setConn("offline","Shared store unavailable in this view."); loaded.items=loaded.decisions=true; render(); return; }
+  const timer=setTimeout(()=>{ if(!(loaded.items&&loaded.decisions)) setConn("slow"); },10000);
+  const onErr=key=>e=>{ clearTimeout(timer); loaded[key]=true; setConn("error",(e&&e.message)||""); schedule(); };
+  db.collection("items").onSnapshot(s=>{
+    items=new Map(s.docs.filter(d=>d.exists).map(d=>[d.id,Object.assign({id:d.id},d.data())]));
+    if(!s.metadata.fromCache){ loaded.items=true; if(loaded.decisions){ clearTimeout(timer); setConn("live"); } } else if(connEl.dataset.state!=="live") setConn("cache");
+    schedule();
+  },onErr("items"));
+  db.collection("decisions").onSnapshot(s=>{
+    decisions=new Map(s.docs.filter(d=>d.exists).map(d=>[d.id,Object.assign({id:d.id},d.data())]));
+    if(!s.metadata.fromCache){ loaded.decisions=true; if(loaded.items){ clearTimeout(timer); setConn("live"); } }
+    schedule();
+  },onErr("decisions"));
+})();
+})();
+</script>

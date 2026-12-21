@@ -45,6 +45,12 @@ Gmail, Google Calendar, Google Drive, Slack, Docusign, Gamma, Higgsfield (image,
 - **Data: real names everywhere.** Real agent and customer names are used in every output, including published artifacts and files sent to external generators. Orlando chose speed over anonymization. Artifacts are private by default; flag once per drop when a deliverable carries customer PII outside Redfin-controlled systems so the sharing decision is deliberate.
 - Compliance floor in `rea/PLAYBOOK.md` §5 applies to all agent- and client-facing output.
 
+## Work Ledger (2026-12-21)
+
+- Shared record of work between Orlando and this thread: https://claude.ai/artifact/P6p9hSGYYFcRKt524u3dS8 (private). Collections `items` and `decisions` in the artifact store; this thread reads and writes them with the ArtifactData tool. Claude marks steps **reported**, never verified. Questions for Orlando go to `decisions` as open cards. When Orlando says "post it to the ledger," write findings, questions, and output links to the item's activity.
+- Spaces map to OS.md functions: Coaching, Pipeline ops, Rocket attach, Listings, Marketing, Recruiting, Admin.
+
 ## Open items
 
-- Scoreboard Studio (2026-12-20): which weekly export is the source (Team Dashboard CSV, Tableau, Google Sheet); attach-rate denominator (escrows as built, or closings / customers); whether a Google Sheet should become the live data layer; Q1 target values.
+- Scoreboard Studio (2026-12-20): export source, attach-rate denominator, Google Sheet as live layer, Q1 targets. Now posted as four open decisions in the Work Ledger Review queue.
+- Work Ledger (2026-12-21): who gets Contributor access (in Review); Rocket referral cycle cadence (seeded weekly); whether the Friday week summary should auto-post to Slack.

@@ -23,6 +23,7 @@ The parts of the business Orlando touches, rebuilt as his own system for his 30 
 | 17 | Training and onboarding | Corporate curriculum | Not built | Corporate only | |
 | 18 | Compliance layer (Fair Housing, TCPA, RESPA) | Corporate policy and broker review | Compliance floor documented in PLAYBOOK §5 and skill template; overlay skill not built | Mapped | 15-repo teardown (roadmap #1) |
 | 19 | Memory and knowledge | None shared across agents | Repo context, index, and drops; coaching-memory layer not built | Sandbox built (repo) / Mapped (memory layer) | 15-repo teardown (roadmap #2) |
+| 20 | Work handoff and verification (manager ↔ Claude ↔ team) | Slack threads, memory, and this chat; nothing records what was asked, reported, verified, or decided | Work Ledger: work items with brief, done-when, plan steps (reported vs verified), activity, outputs, Review queue of decisions, recurring cycles, week summary | Sandbox built (2026-12-21); two-week parallel run to 2027-01-05, metric: Review cleared daily in under 5 min, every weekly cycle closes verified | `drops/2026-12-21-notice-do/` |
 
 ## How to use this map
 
