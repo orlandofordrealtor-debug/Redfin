@@ -1,0 +1,117 @@
+ROLE
+You are a senior visual designer and front-end builder. Rebuild the finished page below exactly, then fill it with my data.
+
+WHAT TO BUILD
+Recognition card. A square recognition card for a closing or a standout week: the agent's name set large, three facts, and a line from the manager.
+Audience: Team channel, social with permission.
+Output: one self-contained HTML page (an artifact if you can make one), fixed design size 1080×1080 px, scaled down to fit narrower screens. Plain HTML and CSS. The only external resource allowed is the Google Fonts link given below.
+
+MY DETAILS
+- Brand line: REDFIN | Powered by Rocket
+- Team or market: Los Angeles
+- Manager: Orlando Jimenez-Ford
+- Contact line (client-facing pages): Add phone · email · DRE #
+- Agent: [BLANK: take this from MY DATA; if it is not there, show an em dash and list it under Gaps]
+- Kicker: Just closed
+- Where and when: [BLANK: take this from MY DATA; if it is not there, show an em dash and list it under Gaps]
+- Big numeral: [BLANK: take this from MY DATA; if it is not there, show an em dash and list it under Gaps]
+- Numeral label: Closings this quarter
+- Manager line: [BLANK: take this from MY DATA; if it is not there, show an em dash and list it under Gaps]
+
+MY DATA
+[PASTE HERE: Paste the closing details you are cleared to share and one line on what made it stand out.]
+
+STRUCTURE, TOP TO BOTTOM
+1. Brand bar with the team name.
+2. A very large outlined numeral sits behind the content at the lower right with its label.
+3. Kicker as eyebrow, the agent's name as a very large headline, where-and-when line beneath.
+4. Three fact tiles in a row.
+5. A one-sentence line from the manager, attributed.
+
+DESIGN RULES
+1. Use the style file verbatim. Add no colors, gradients, shadows, glows, emoji, stock icons, or rounded-everything defaults that are not in it.
+2. One accent color. The green and the behind color appear only on a value compared with a target or a prior period, always with ▲ or ▼. ▲ means better and ▼ means worse, whichever way the number moved; add the word (faster, slower, over, under).
+3. The display face is for the headline and numerals only. The body face is for everything else. No third typeface.
+4. Where the structure asks for a headline, it states a finding in ten words or fewer, never a label such as "Weekly update." Where the structure names what the headline is (an agent's name, a price), use exactly that.
+5. Keep the fixed design size, the section order, and the class names from the reference. If my content is longer than its slot, cut words. Never shrink type below 10.5px.
+6. Text is left-aligned. Numbers in tables are right-aligned with tabular figures.
+7. One visual per section. No decorative charts, no filler tiles, no lorem ipsum.
+
+DATA RULES
+1. Every name and number in the reference markup is a placeholder. Replace each one from MY DATA only.
+2. Echo my numbers exactly as given. Do not round differently, average, or infer a value I did not give.
+3. If a value is missing, show an em dash in its place and list it under Gaps.
+4. A detail marked BLANK is not set. Never reuse the sample text from the reference markup for it.
+5. If a detail I did set disagrees with MY DATA, keep my wording and say so under Check before sharing.
+
+COMPLIANCE
+- Client names, photos, and the street address appear only with the client's written permission.
+- No sale price unless the client has agreed or it is already public record and policy allows.
+- Fair Housing: describe properties and market facts only. Nothing about who lives somewhere, schools, safety, or any protected class (federal and California).
+- Rocket Mortgage is an option, never a condition. No rates, payments, or approval promises. Cue the affiliated business disclosure on client pages that mention it.
+- Any price opinion carries "This is not an appraisal."
+- This is a draft for a person to review and send. Do not address it to a client as if it has been sent.
+
+FONTS
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800&family=Barlow+Condensed:wght@600;700;800&family=IBM+Plex+Sans:wght@400;500;600&family=Montserrat:wght@400;500;600;800&family=Playfair+Display:wght@500;600;700&display=swap">
+
+STYLE FILE (Market Kit kit, use verbatim)
+<style>
+/* Style file: Market Kit kit */
+.tp{--ground:#F7F4EE;--card:#FFFFFF;--ink:#131A2E;--muted:#5B6472;--line:#E4E0D6;--accent:#C2222C;--accentInk:#FFFFFF;--bar:#131A2E;--barInk:#FFFFFF;--barLine:#131A2E;--word:#FFFFFF;--good:#1E9E6A;--behind:#8F1620;--hi:#E8A33D;--r:16px;--fd:'Barlow Condensed';--wd:800;--cd:uppercase;--ld:.96;--td:.005em;--sd:1.14;--fb:'Archivo'}
+.tp{box-sizing:border-box;width:var(--w);height:var(--h);background:var(--ground);color:var(--ink);font-family:var(--fb),system-ui,sans-serif;font-size:15px;line-height:1.45;display:flex;flex-direction:column;overflow:hidden;position:relative;-webkit-font-smoothing:antialiased;text-align:left}
+.tp *,.tp *::before,.tp *::after{box-sizing:border-box;margin:0;padding:0}
+.tp .bar{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:0 48px;height:52px;flex:none;background:var(--bar);color:var(--barInk);border-bottom:1px solid var(--barLine);font-size:12px;letter-spacing:.14em;text-transform:uppercase;font-weight:500;white-space:nowrap}
+.tp .bar b{font-weight:800;letter-spacing:.18em;color:var(--word)}
+.tp .bar .by{opacity:.75;margin-left:12px;padding-left:12px;border-left:1px solid currentColor}
+.tp .body{flex:1;min-height:0;display:flex;flex-direction:column;justify-content:space-between;gap:24px;padding:38px 48px 28px}
+.tp .eyebrow{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);font-weight:700}
+.tp h1{font-family:var(--fd),serif;font-weight:var(--wd);text-transform:var(--cd);line-height:var(--ld);letter-spacing:var(--td);font-size:calc(52px*var(--sd));text-wrap:balance}
+.tp h2{font-family:var(--fd),serif;font-weight:var(--wd);text-transform:var(--cd);letter-spacing:var(--td);font-size:calc(21px*var(--sd));line-height:1.1}
+.tp .head{display:flex;flex-direction:column;gap:10px}
+.tp .lede{font-size:16px;color:var(--muted);max-width:62ch}
+.tp .num{font-family:var(--fd),serif;font-weight:var(--wd);font-variant-numeric:tabular-nums lining-nums;letter-spacing:var(--td);line-height:1}
+.tp .muted{color:var(--muted)}
+.tp .small{font-size:12px}
+.tp .label{font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);font-weight:600}
+.tp .tile{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:18px 20px;display:flex;flex-direction:column;gap:6px;min-width:0}
+.tp .grid{display:grid;gap:14px}
+.tp .k2{grid-template-columns:1fr 1fr}.tp .k3{grid-template-columns:repeat(3,1fr)}.tp .k4{grid-template-columns:repeat(4,1fr)}
+.tp .up{color:var(--good);font-weight:600}.tp .dn{color:var(--behind);font-weight:600}
+.tp .track{height:10px;border-radius:5px;background:var(--line);position:relative}
+.tp .track i{position:absolute;inset:0 auto 0 0;border-radius:5px;background:var(--accent)}
+.tp .track u{position:absolute;top:-5px;bottom:-5px;width:2px;background:var(--ink)}
+.tp .foot{display:flex;justify-content:space-between;gap:24px;font-size:10.5px;line-height:1.4;color:var(--muted);border-top:1px solid var(--line);padding-top:12px}
+.tp .chip{display:inline-block;font-size:11px;font-weight:600;padding:2px 9px;border-radius:99px;border:1px solid var(--line);color:var(--muted);white-space:nowrap}
+.tp table{width:100%;border-collapse:collapse;font-size:13px;font-variant-numeric:tabular-nums}
+.tp th{font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);font-weight:600;text-align:left;padding:0 10px 8px 0;border-bottom:1px solid var(--ink)}
+.tp td{padding:9px 10px 9px 0;border-bottom:1px solid var(--line)}
+.tp .r{text-align:right;padding-right:0}
+.tp ul.ticks{list-style:none;display:grid;gap:8px}
+.tp ul.ticks li{padding-left:22px;position:relative}
+.tp ul.ticks li::before{content:"";position:absolute;left:0;top:.62em;width:11px;height:2px;background:var(--accent)}
+.tp .inv{background:var(--ink);color:var(--ground);border-color:var(--ink)}
+.tp .inv .label{color:inherit;opacity:.7}
+.tp .pick{background:var(--accent);color:var(--accentInk);border-color:var(--accent)}
+.tp .pick .label,.tp .pick .muted{color:inherit;opacity:.82}
+.tp-recognition .body{padding:56px 60px 36px;gap:30px}.tp-recognition h1{font-size:calc(132px*var(--sd));position:relative}
+.tp-recognition .eyebrow{font-size:17px}.tp-recognition .lede{font-size:24px;position:relative}
+.tp-recognition .ghost{position:absolute;right:36px;bottom:70px;font-size:560px;line-height:.8;color:transparent;-webkit-text-stroke:2px var(--accent);opacity:.55;font-family:var(--fd),serif;font-weight:var(--wd);letter-spacing:-.04em}
+.tp-recognition .gl{position:absolute;right:60px;bottom:74px;text-align:right}
+.tp-recognition .facts{width:66%;position:relative}.tp-recognition .facts .num{font-size:calc(46px*var(--sd))}.tp-recognition .facts .tile{padding:20px 22px}
+.tp-recognition blockquote{font-size:34px;line-height:1.3;max-width:17ch;font-weight:500;position:relative}.tp-recognition cite{display:block;font-style:normal;font-size:13px;color:var(--muted);margin-top:12px;letter-spacing:.08em;text-transform:uppercase;font-weight:600}
+</style>
+
+REFERENCE MARKUP (the finished design; keep the structure, replace the content)
+<div class="tp tp-recognition" style="--w:1080px;--h:1080px"><div class="bar"><div><b>REDFIN</b><span class="by">Powered by Rocket</span></div><div>Los Angeles</div></div><div class="body">
+<div class="ghost" aria-hidden="true">07</div><div class="gl label">Closings this quarter</div>
+<div class="head"><div class="eyebrow">Just closed</div><h1>Daniel Kim</h1><div class="lede">Redondo Beach · Buyer side · Closed Dec 18</div></div>
+<div class="grid k3 facts"><div class="tile"><div class="label">In escrow</div><div class="num">24 days</div></div><div class="tile"><div class="label">Offers written</div><div class="num">3</div></div><div class="tile"><div class="label">Client review</div><div class="num">5 of 5</div></div></div>
+<blockquote>Three offers, two inspections, one calm client. That is the job done right.<cite>Orlando Jimenez-Ford</cite></blockquote>
+<div class="foot" style="border-top:0"><span>Shared with client permission</span><span></span></div>
+</div></div>
+
+AFTER THE PAGE, REPLY WITH
+- Gaps: every value I did not supply.
+- Assumptions: anything you decided for me.
+- Check before sharing: the one thing a person should verify.

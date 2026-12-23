@@ -1,0 +1,38 @@
+/* Style file: Luxury kit */
+.tp{--ground:#1C1A19;--card:#262220;--ink:#F5EFE3;--muted:#B5AB9C;--line:#3A332C;--accent:#C5A059;--accentInk:#1C1A19;--bar:#1C1A19;--barInk:#F5EFE3;--barLine:#C5A059;--word:#F5EFE3;--good:#7FCFA4;--behind:#E58B76;--hi:#E8CF9A;--r:4px;--fd:'Playfair Display';--wd:600;--cd:none;--ld:1.06;--td:-.01em;--sd:.9;--fb:'Montserrat'}
+
+.tp{box-sizing:border-box;width:var(--w);height:var(--h);background:var(--ground);color:var(--ink);font-family:var(--fb),system-ui,sans-serif;font-size:15px;line-height:1.45;display:flex;flex-direction:column;overflow:hidden;position:relative;-webkit-font-smoothing:antialiased;text-align:left}
+.tp *,.tp *::before,.tp *::after{box-sizing:border-box;margin:0;padding:0}
+.tp .bar{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:0 48px;height:52px;flex:none;background:var(--bar);color:var(--barInk);border-bottom:1px solid var(--barLine);font-size:12px;letter-spacing:.14em;text-transform:uppercase;font-weight:500;white-space:nowrap}
+.tp .bar b{font-weight:800;letter-spacing:.18em;color:var(--word)}
+.tp .bar .by{opacity:.75;margin-left:12px;padding-left:12px;border-left:1px solid currentColor}
+.tp .body{flex:1;min-height:0;display:flex;flex-direction:column;justify-content:space-between;gap:24px;padding:38px 48px 28px}
+.tp .eyebrow{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);font-weight:700}
+.tp h1{font-family:var(--fd),serif;font-weight:var(--wd);text-transform:var(--cd);line-height:var(--ld);letter-spacing:var(--td);font-size:calc(52px*var(--sd));text-wrap:balance}
+.tp h2{font-family:var(--fd),serif;font-weight:var(--wd);text-transform:var(--cd);letter-spacing:var(--td);font-size:calc(21px*var(--sd));line-height:1.1}
+.tp .head{display:flex;flex-direction:column;gap:10px}
+.tp .lede{font-size:16px;color:var(--muted);max-width:62ch}
+.tp .num{font-family:var(--fd),serif;font-weight:var(--wd);font-variant-numeric:tabular-nums lining-nums;letter-spacing:var(--td);line-height:1}
+.tp .muted{color:var(--muted)}
+.tp .small{font-size:12px}
+.tp .label{font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);font-weight:600}
+.tp .tile{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:18px 20px;display:flex;flex-direction:column;gap:6px;min-width:0}
+.tp .grid{display:grid;gap:14px}
+.tp .k2{grid-template-columns:1fr 1fr}.tp .k3{grid-template-columns:repeat(3,1fr)}.tp .k4{grid-template-columns:repeat(4,1fr)}
+.tp .up{color:var(--good);font-weight:600}.tp .dn{color:var(--behind);font-weight:600}
+.tp .track{height:10px;border-radius:5px;background:var(--line);position:relative}
+.tp .track i{position:absolute;inset:0 auto 0 0;border-radius:5px;background:var(--accent)}
+.tp .track u{position:absolute;top:-5px;bottom:-5px;width:2px;background:var(--ink)}
+.tp .foot{display:flex;justify-content:space-between;gap:24px;font-size:10.5px;line-height:1.4;color:var(--muted);border-top:1px solid var(--line);padding-top:12px}
+.tp .chip{display:inline-block;font-size:11px;font-weight:600;padding:2px 9px;border-radius:99px;border:1px solid var(--line);color:var(--muted);white-space:nowrap}
+.tp table{width:100%;border-collapse:collapse;font-size:13px;font-variant-numeric:tabular-nums}
+.tp th{font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);font-weight:600;text-align:left;padding:0 10px 8px 0;border-bottom:1px solid var(--ink)}
+.tp td{padding:9px 10px 9px 0;border-bottom:1px solid var(--line)}
+.tp .r{text-align:right;padding-right:0}
+.tp ul.ticks{list-style:none;display:grid;gap:8px}
+.tp ul.ticks li{padding-left:22px;position:relative}
+.tp ul.ticks li::before{content:"";position:absolute;left:0;top:.62em;width:11px;height:2px;background:var(--accent)}
+.tp .inv{background:var(--ink);color:var(--ground);border-color:var(--ink)}
+.tp .inv .label{color:inherit;opacity:.7}
+.tp .pick{background:var(--accent);color:var(--accentInk);border-color:var(--accent)}
+.tp .pick .label,.tp .pick .muted{color:inherit;opacity:.82}

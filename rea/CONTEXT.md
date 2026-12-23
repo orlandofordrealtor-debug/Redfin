@@ -50,7 +50,15 @@ Gmail, Google Calendar, Google Drive, Slack, Docusign, Gamma, Higgsfield (image,
 - Shared record of work between Orlando and this thread: https://claude.ai/artifact/P6p9hSGYYFcRKt524u3dS8 (private). Collections `items` and `decisions` in the artifact store; this thread reads and writes them with the ArtifactData tool. Claude marks steps **reported**, never verified. Questions for Orlando go to `decisions` as open cards. When Orlando says "post it to the ledger," write findings, questions, and output links to the item's activity.
 - Spaces map to OS.md functions: Coaching, Pipeline ops, Rocket attach, Listings, Marketing, Recruiting, Admin.
 
+## Template Shelf and house kits (2026-12-23)
+
+- Artifact: https://claude.ai/artifact/9Z5Y8Rd2WRP9ZndcnghEMc (private). Source in `rea/drops/2026-12-23-uberdesigner/template-shelf/`; `shelf-core.js` is the source of truth for kits, templates, and prompt rules. Republish with `publish_files` after any change, then run `node export.js`.
+- Three kits. Market (paper #F7F4EE, ink #131A2E, red #C2222C, Barlow Condensed + Archivo) matches `la-market-visual-kit`. Luxury (dark #1C1A19, gold #C5A059, Playfair Display + Montserrat) follows `redfin-luxury-closing-graphics`. Operator (grey #F4F5F8, navy #1B3A8A, Archivo + IBM Plex Sans) is the internal-tools look.
+- Any new page for Orlando starts from these kits (`skills/team-design-kit/SKILL.md`). The kits are team style with a text lockup, not the corporate brand standard.
+- Prompt lessons from blind testing: sample text must never travel as the user's own (blank fields say "write from my data"); ▲ means better, ▼ means worse; the headline rule defers to the template's structure.
+
 ## Open items
 
 - Scoreboard Studio (2026-12-20): export source, attach-rate denominator, Google Sheet as live layer, Q1 targets. Now posted as four open decisions in the Work Ledger Review queue.
+- Template Shelf (2026-12-23): which pages matter most after scoreboard and 1:1 card; whether a team Brand & Compliance doc exists; contact line and DRE for client pages; whether to add CSV drop-in; whether agents get access.
 - Work Ledger (2026-12-21): who gets Contributor access (in Review); Rocket referral cycle cadence (seeded weekly); whether the Friday week summary should auto-post to Slack.
