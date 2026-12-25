@@ -64,9 +64,16 @@ Gmail, Google Calendar, Google Drive, Slack, Docusign, Gamma, Higgsfield (image,
 - Standing design rules from this drop: no recording bots; all-party consent confirmed before any transcript is used; no sentiment or personality scores on people; every extracted action item carries a source quote that is checked; follow-ups are drafts.
 - Orlando's Google Calendar (personal account) receives his Redfin calendar events, so it is a usable view of his work day. Wispr Flow has no recorded meetings. Tactiq is listed as a connector but not authorized.
 
+## App Foundry (2026-12-25)
+
+- Artifact: https://claude.ai/artifact/9NMBGMSY6A51ixY28tEgcX (private; slug 43c429b7-5c79-4085-935d-fb741c0b2ae0). Source in `rea/drops/2026-12-25-hercules/app-foundry/`.
+- Data: `apps/<id>` holds `{kind:"app", spec, at, by}` (owner and editors write); `records/<id>` holds `{app, v, by, at, up}` (contributors write). Loaded apps: `referrals`, `recruiting`, `onboarding`. Claude can add an app by writing a spec built with `FOUNDRY.cleanSpec`, and can read or load records with the artifact db tools.
+- Standing rule from this drop: a small tracker goes in App Foundry first; a standalone artifact is built only when the tracker cannot do the job. Sharing is per page, so recruiting stays in the private copy.
+
 ## Open items
 
 - Scoreboard Studio (2026-12-20): export source, attach-rate denominator, Google Sheet as live layer, Q1 targets. Now posted as four open decisions in the Work Ledger Review queue.
+- App Foundry (2026-12-25): which app agents see first; whether to make a separate team copy; closed-client load for referrals; who else may design apps.
 - Recap Desk (2026-12-25): where transcripts come from today; Redfin policy on AI notetakers and recording; whether agents get their own desk; talk-share targets.
 - Template Shelf (2026-12-23): which pages matter most after scoreboard and 1:1 card; whether a team Brand & Compliance doc exists; contact line and DRE for client pages; whether to add CSV drop-in; whether agents get access.
 - Work Ledger (2026-12-21): who gets Contributor access (in Review); Rocket referral cycle cadence (seeded weekly); whether the Friday week summary should auto-post to Slack.
