@@ -83,11 +83,12 @@ The page shows two prices per plan with "billed annually" beside them and does n
 
 **Recap Desk** — created as a private artifact: https://claude.ai/artifact/4sKNTEx7qqNWeMBvK5oqY3
 
-**Three ways in, none of them a bot**
+**Three ways in, none of them a new bot**
 
 | Source | When to use it |
 |---|---|
-| Transcript | A Zoom, Meet, or Teams transcript where everyone knew it was on. The page asks you to confirm that before it will build |
+| Transcript from Tactiq | Tap "Pull a transcript from Tactiq," choose one of your 12 most recent meetings, and the transcript, title, date, and attendees load. Added 2026-12-25 once Tactiq was connected |
+| Transcript, pasted | Any Zoom, Meet, or Teams transcript. Either way the page asks you to confirm everyone knew it was on before it will build |
 | My notes | Anything you typed during or after |
 | Spoken debrief | Tap the mic after a consult or a hallway conversation and talk for two minutes |
 
@@ -100,6 +101,9 @@ The page shows two prices per plan with "billed annually" beside them and does n
 - A coaching note to self: what worked, one gap, one thing to try next time.
 - **Words to review:** a pattern match for area and school language, rate or approval statements, Rocket as a condition, and price promises.
 - A follow-up draft matched to the meeting type.
+- A link back to the Tactiq meeting when the transcript came from there.
+
+**Private matters stay out.** Your 1:1s include personal check-ins. The recap is instructed to record no details of anyone's health, family, or personal circumstances, to say at most that a personal check-in happened, and to keep all of it out of the follow-up.
 
 **What sits across recaps**
 
@@ -146,7 +150,7 @@ Client consults stay out of the run until your broker or compliance contact has 
 
 1. Open Recap Desk. Confirm your name in Setup.
 2. On Today, choose "Show today and tomorrow" and allow the calendar.
-3. After your next 1:1, tap Recap on that meeting, pick a source, and build.
+3. Open New recap, tap "Pull a transcript from Tactiq," and choose a recent 1:1. Answer the consent question and build.
 4. Fix owners and dates, save, then copy the follow-up.
 5. Before the following 1:1, tap Prep.
 
@@ -154,6 +158,7 @@ A fictional sample transcript is one tap away on the New recap screen if you wan
 
 ## 7. Compliance flags
 
+- **Tactiq is already recording.** Your Tactiq account holds transcripts of agent 1:1s, regional leadership meetings, and at least one meeting that looks personal rather than work. Recap Desk does not change what Tactiq captures; it only reads what you choose. The consent and vendor-approval question now applies to Tactiq itself.
 - **Recording consent.** California requires the consent of every party to record a confidential conversation. Recap Desk does not record. For transcripts it asks you to confirm everyone knew, and it stops if you are not sure. Confirm Redfin's own policy on recording and AI notetakers before using any transcript of a client conversation.
 - **Agent and customer PII outside Redfin systems.** Recaps name agents and may name customers, and they are stored with this page, outside Redfin-controlled systems. Pasted text is sent to Claude to write the recap. Use initials for customers until Redfin has approved this for customer data.
 - **Coaching records.** 1:1 recaps are personnel-adjacent. Keep the page private. Ask HR whether notes like these count as part of a personnel record.
@@ -164,8 +169,8 @@ A fictional sample transcript is one tap away on the New recap screen if you wan
 
 ## 8. Open questions
 
-1. Where do your meeting transcripts come from today: Google Meet, Zoom, or nowhere? That decides whether transcript import is worth building.
-2. Tactiq appears in your connector list but is not authorized in this session. If your transcripts live there, authorize it in your claude.ai connector settings and I can add an import.
+1. Answered 2026-12-25: transcripts live in Tactiq, and the import is built.
+2. Tactiq is already transcribing your 1:1s and leadership meetings. Do the people on those calls know, and is Tactiq approved by Redfin? That is the consent question the page asks each time.
 3. Does Redfin have a written policy on AI notetakers and recording?
 4. Should agents get their own desk for consult debriefs, or is this a manager tool?
 5. Are the talk-share targets (40% in a 1:1, 45% in a consult, 50% in a team meeting) where you want them? They are starting points, not standards.
@@ -173,11 +178,12 @@ A fictional sample transcript is one tap away on the New recap screen if you wan
 ## 9. Sources
 
 - read.ai pages read on 2026-12-25: `/content-signup-no-cc`, `/`, `/plans-pricing`, `/meetings`, `/search-copilot`, `/integrations`, `/privacy`. Not reachable: `/meeting-notes` and `/security` (not found), the support site (blocked). Metric definitions and consent articles were therefore not read.
-- Connector shapes checked from this session: Google Calendar `list_events` (one read), Gmail `create_draft` (schema only, not called). Wispr Flow has no recorded meetings, so no import was built.
+- Connector shapes checked from this session: Google Calendar `list_events` (one read), Gmail `create_draft` (schema only, not called), Tactiq `list_recent_meetings` and `get_transcript` (one read each). Wispr Flow has no recorded meetings.
 
 **Verification on file**
 
 - Parsers tested on four transcript formats (timestamped lines, Zoom-style captions, name-then-time blocks, plain notes).
 - Full flow run in a test browser with stand-in storage, Claude, calendar, and Gmail: calendar prefill, consent stop, build, quote check (four found, one planted fake caught), save to the private path only, Gmail draft call, commitments, people, prep brief, ask, phone width with no sideways scroll, and a run with no services available. No script errors.
 - Live after creating the page: a settings document written to and read back from your private space; a viewer-level read of other people's space returned nothing.
-- Not exercised in the live viewer: the Claude call that writes the recap, the calendar and Gmail calls, and dictation. Those ask your permission on first use and could not be run from here.
+- Tactiq (2026-12-25): this session listed your recent meetings and read one transcript page to confirm access and format. The import was then run in a test browser against stand-in data: list, a refused transcript handled with a plain message, a two-part transcript joined, prefill, consent stop, build, source link. The earlier full flow was re-run with no errors.
+- Not exercised in the live viewer (now also the Tactiq buttons): the Claude call that writes the recap, the calendar and Gmail calls, and dictation. Those ask your permission on first use and could not be run from here.

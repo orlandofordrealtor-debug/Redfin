@@ -62,7 +62,8 @@ Gmail, Google Calendar, Google Drive, Slack, Docusign, Gamma, Higgsfield (image,
 - Artifact: https://claude.ai/artifact/4sKNTEx7qqNWeMBvK5oqY3 (private; slug 1f51ece1-63fd-4a72-bcf4-997e497790b8). Source in `rea/drops/2026-12-25-read-ai/recap-desk/`.
 - Data is private per viewer under `data/users/<id>`: documents with `kind: "meeting"` plus one `settings` document. Transcripts are never stored. Claude can read Orlando's recaps with the artifact db tools to answer "what did I promise X" or to post items to the Work Ledger.
 - Standing design rules from this drop: no recording bots; all-party consent confirmed before any transcript is used; no sentiment or personality scores on people; every extracted action item carries a source quote that is checked; follow-ups are drafts.
-- Orlando's Google Calendar (personal account) receives his Redfin calendar events, so it is a usable view of his work day. Wispr Flow has no recorded meetings. Tactiq is listed as a connector but not authorized.
+- Orlando's Google Calendar (personal account) receives his Redfin calendar events, so it is a usable view of his work day. Wispr Flow has no recorded meetings.
+- Tactiq is connected (2026-12-25) and is where Orlando's meeting transcripts live: agent 1:1s titled "Redfin - 1:1 Agent Connect (Name)", regional leadership meetings, trainings. Recap Desk imports from it. Transcripts carry speaker names and seconds, in pages. 1:1s include personal check-ins: keep health, family, and personal details out of every recap, summary, and follow-up.
 
 ## App Foundry (2026-12-25)
 
@@ -74,6 +75,6 @@ Gmail, Google Calendar, Google Drive, Slack, Docusign, Gamma, Higgsfield (image,
 
 - Scoreboard Studio (2026-12-20): export source, attach-rate denominator, Google Sheet as live layer, Q1 targets. Now posted as four open decisions in the Work Ledger Review queue.
 - App Foundry (2026-12-25): which app agents see first; whether to make a separate team copy; closed-client load for referrals; who else may design apps.
-- Recap Desk (2026-12-25): where transcripts come from today; Redfin policy on AI notetakers and recording; whether agents get their own desk; talk-share targets.
+- Recap Desk (2026-12-25): whether people on Tactiq-transcribed calls know and whether Tactiq is Redfin-approved; Redfin policy on AI notetakers and recording; whether agents get their own desk; talk-share targets.
 - Template Shelf (2026-12-23): which pages matter most after scoreboard and 1:1 card; whether a team Brand & Compliance doc exists; contact line and DRE for client pages; whether to add CSV drop-in; whether agents get access.
 - Work Ledger (2026-12-21): who gets Contributor access (in Review); Rocket referral cycle cadence (seeded weekly); whether the Friday week summary should auto-post to Slack.

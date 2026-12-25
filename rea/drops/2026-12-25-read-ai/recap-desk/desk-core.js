@@ -41,7 +41,7 @@ function parseTranscript(text) {
   }
   const total = turns.reduce((n, t) => n + words(t.text), 0) + loose;
   const names = [...new Set(turns.map(t => t.speaker))];
-  const labeled = turns.length >= 4 && names.length >= 2 && names.length <= 12 && total > 0 && (total - loose) / total >= 0.6;
+  const labeled = turns.length >= 4 && names.length >= 2 && names.length <= 30 && total > 0 && (total - loose) / total >= 0.6;
   const minutes = first != null && last != null && last > first ? Math.max(1, Math.round((last - first) / 60)) : null;
   return { turns: labeled ? turns : [], speakers: labeled ? names : [], labeled, minutes, words: total || words(text) };
 }
@@ -100,6 +100,7 @@ function buildPrompt(d) {
     "6. followUp is a draft in the user's voice: direct, warm, professional, plain text, no markdown. It is " + T.follow + ". A person will review and send it. Do not write as if it has been sent.",
     "7. In followUp: describe properties and market facts only, never neighborhood character, schools, safety, or who lives somewhere. No interest rates, payments, or approval promises. If Rocket Mortgage came up, describe it as one option and never a condition. Call any price discussion a price opinion, not an appraisal.",
     "8. gaps lists anything a reader would need that the SOURCE does not settle: an owner with no date, a decision with no owner, a number that was mentioned but not stated.",
+    "9. Private matters. If anyone's health, family, grief, money troubles, or other personal circumstances come up, record no details of them anywhere in the output. One summary sentence may say that a personal check-in happened. Never mention them in followUp. Leave out profanity.",
     "",
     "MEETING",
     "Type: " + T.label, "Title: " + (d.title || "(not given)"), "Date: " + d.date, "People: " + (d.people || "(not given)"), "The user is: " + (d.me || "Me"),
@@ -153,7 +154,20 @@ const SAMPLE = `[00:00] Orlando: Thanks for making time, Jordan. Before we get i
 [03:26] Jordan: Could you share the script you used for the offer conversation at the last team meeting?
 [03:32] Orlando: I will send it today. Good session.`;
 
-const CORE = { TYPES, parseTranscript, metrics, reviewWords, quoteFound, buildPrompt, shapeRecap, words, SAMPLE };
+/* Turn connector transcript entries ({speaker, text, startSeconds}) into "[m:ss] Name: text" lines, merging a speaker's consecutive fragments. */
+function entriesToText(entries) {
+  const out = []; let cur = null;
+  const ts = n => { n = Math.max(0, Math.floor(+n || 0)); const h = Math.floor(n / 3600), m = Math.floor(n % 3600 / 60), x = String(n % 60).padStart(2, "0"); return h ? h + ":" + String(m).padStart(2, "0") + ":" + x : m + ":" + x; };
+  for (const e of Array.isArray(entries) ? entries : []) {
+    if (!e || typeof e.text !== "string" || !e.text.trim()) continue;
+    const name = String(e.speaker || "Speaker").replace(/[^\p{L}\p{N} '\-]/gu, " ").replace(/\s+/g, " ").trim().split(" ").slice(0, 4).join(" ") || "Speaker";
+    const text = e.text.replace(/\s+/g, " ").trim();
+    if (cur && cur.name === name) cur.text += " " + text; else { cur = { name, text, t: e.startSeconds }; out.push(cur); }
+  }
+  return out.map(c => "[" + ts(c.t) + "] " + c.name + ": " + c.text).join("\n");
+}
+
+const CORE = { TYPES, entriesToText, parseTranscript, metrics, reviewWords, quoteFound, buildPrompt, shapeRecap, words, SAMPLE };
 root.DESK = CORE;
 if (typeof module !== "undefined" && module.exports) module.exports = CORE;
 })(typeof globalThis !== "undefined" ? globalThis : this);

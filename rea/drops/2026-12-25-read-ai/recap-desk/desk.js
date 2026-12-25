@@ -18,10 +18,11 @@ let meetings = new Map(), loaded = false, sessionOnly = false;
 let settings = { myName: "", targets: {} };
 let draft = newDraft(), built = null, busy = "", askState = { q: "", a: "", busy: false };
 let cal = { state: "idle", events: [], msg: "" };
+let tq = { state: "idle", list: [], msg: "" };
 let filter = "open", search = "", prepOpen = "";
 let db = null, base = "", sample = null, mcp = null, dict = null, listening = false;
 
-function newDraft() { return { title: "", type: "1on1", date: today(), people: "", emails: [], source: "transcript", consent: "", text: "" }; }
+function newDraft() { return { title: "", type: "1on1", date: today(), people: "", emails: [], source: "transcript", consent: "", text: "", link: "" }; }
 function meName() { return settings.myName || "Me"; }
 function isMe(name) { const n = slug(name); if (!n) return false; return n === "me" || n === slug(meName()) || (settings.myName && slug(first(name)) === slug(first(settings.myName))); }
 function target(type) { const t = settings.targets && settings.targets[type]; return typeof t === "number" ? t : TYPES[type] ? TYPES[type].target : null; }
@@ -132,6 +133,13 @@ function sourceReadout() {
   if (draft.source !== "transcript") return n + " words.";
   return p.labeled ? "Found " + p.speakers.length + " speakers (" + p.speakers.slice(0, 4).join(", ") + (p.speakers.length > 4 ? "…" : "") + "), " + n + " words" + (p.minutes ? ", about " + p.minutes + " min" : "") + "." : n + " words. No speaker labels found, so talk share will be skipped. Lines like \"Name: what they said\" turn it on.";
 }
+function tactiqBlock() {
+  if (tq.state === "idle") return '<button class="btn small" data-act="tq">Pull a transcript from Tactiq</button>';
+  if (tq.state === "loading") return '<span class="note">' + esc(tq.msg || "Reading Tactiq…") + "</span>";
+  if (tq.state === "error") return '<span class="note">' + esc(tq.msg) + ' <button class="link" data-act="tq">Try again</button></span>';
+  if (!tq.list.length) return '<span class="note">Tactiq has no recent meetings.</span>';
+  return '<div class="list">' + tq.list.map(m => '<div class="row"><div class="when">' + esc(fmtDate(m.date)) + '</div><div class="grow"><div class="t">' + esc(m.title) + '</div><div class="m">' + (m.minutes ? m.minutes + " min · " : "") + esc(m.people.slice(0, 4).join(", ")) + (m.people.length > 4 ? " +" + (m.people.length - 4) : "") + '</div></div><button class="btn small" data-tq="' + esc(m.id) + '">Use</button></div>').join("") + '</div><p class="note" style="margin:6px 0 0">Your 12 most recent. Choosing one loads its transcript below; nothing is saved until you save the recap. <button class="link" data-act="tq-hide">Hide</button></p>';
+}
 function viewNew() {
   if (built) return viewMeeting(built, true);
   const T = TYPES[draft.type], src = draft.source;
@@ -143,6 +151,7 @@ function viewNew() {
     '<label class="f">Date<input type="date" id="d-date" value="' + esc(draft.date) + '"></label>' +
     '<label class="f w4">People, separated by commas<input type="text" id="d-people" value="' + esc(draft.people) + '" placeholder="Names as they appear in the transcript"></label>' +
     '<div class="w4"><div class="seg" role="group" aria-label="Source">' + [["transcript", "Transcript"], ["notes", "My notes"], ["debrief", "Spoken debrief"]].map(x => '<button data-src="' + x[0] + '" aria-pressed="' + (src === x[0]) + '">' + x[1] + "</button>").join("") + "</div></div>";
+  if (src === "transcript" && mcp) h += '<div class="w4">' + tactiqBlock() + "</div>";
   if (src === "transcript") h += '<label class="f w4">Recording consent<select id="d-consent"><option value="">Choose one</option>' + [["yes", "Everyone on it knew it was being recorded or transcribed"], ["unsure", "I am not sure everyone knew"]].map(x => '<option value="' + x[0] + '"' + (draft.consent === x[0] ? " selected" : "") + ">" + x[1] + "</option>").join("") + "</select></label>";
   if (src === "transcript" && draft.consent === "unsure") h += '<div class="banner w4" style="margin:0">Stop here. California requires every party\'s consent to record a confidential conversation. Use My notes or Spoken debrief for this meeting instead, and check with your broker or legal team before using the recording.</div>';
   h += '<label class="f w4">' + (src === "transcript" ? "Transcript" : src === "debrief" ? "Debrief" : "Notes") + '<textarea id="d-text" rows="12" placeholder="' + esc(ph) + '">' + esc(draft.text) + '</textarea></label></div>' +
@@ -166,7 +175,7 @@ function talkBlock(m) {
 function viewMeeting(m, isDraft) {
   const T = TYPES[m.type] || TYPES.other, acts = m.actions || [], unver = acts.filter(a => !a.found).length + (m.decisions || []).filter(d => !d.found).length;
   let h = (isDraft ? '<div class="banner">Review before saving. Fix owners and dates, remove anything wrong. Nothing is stored yet.</div>' : '<p style="margin:0 0 10px"><a href="#recaps">← All recaps</a></p>');
-  h += '<div class="h"><h2>' + esc(m.title) + '</h2></div><p class="sub"><span class="chip">' + esc(T.label) + "</span> " + esc(fmtDate(m.date)) + ((m.people || []).length ? " · " + esc(m.people.join(", ")) : "") + " · from " + esc(m.source === "transcript" ? "a transcript" : m.source === "debrief" ? "a spoken debrief" : "notes") + (m.metrics && m.metrics.minutes ? " · about " + m.metrics.minutes + " min" : "") + "</p>";
+  h += '<div class="h"><h2>' + esc(m.title) + '</h2></div><p class="sub"><span class="chip">' + esc(T.label) + "</span> " + esc(fmtDate(m.date)) + ((m.people || []).length ? " · " + esc(m.people.join(", ")) : "") + " · from " + esc(m.source === "transcript" ? "a transcript" : m.source === "debrief" ? "a spoken debrief" : "notes") + (m.metrics && m.metrics.minutes ? " · about " + m.metrics.minutes + " min" : "") + (/^https:\/\//.test(m.link || "") ? ' · <a href="' + esc(m.link) + '" target="_blank" rel="noopener">Open the source</a>' : "") + "</p>";
   if (isDraft) h += '<div class="panel" style="margin-bottom:22px"><div class="form"><label class="f w2">Title<input type="text" data-m="title" value="' + esc(m.title) + '"></label>' + (m.metrics ? '<label class="f w2">Which speaker is you?<select data-m="me">' + (m.me ? "" : '<option value="">Choose</option>') + m.metrics.speakers.map(s => '<option' + (same(s.name, m.me) ? " selected" : "") + ">" + esc(s.name) + "</option>").join("") + "</select></label>" : "") + "</div></div>";
   h += '<div class="cols"><div>';
   h += '<div class="sec"><h3>Summary</h3><div class="panel">' + ((m.summary || []).length ? '<ul class="sum">' + m.summary.map(s => "<li>" + esc(s) + "</li>").join("") + "</ul>" : '<span class="note">No summary was written.</span>') + "</div></div>";
@@ -253,7 +262,7 @@ async function build() {
   } else note = "Claude is not available in this view, so the summary was not written. Talk share and review words still work, and you can add items by hand.";
   if (note && !mt && !flags.length) { toast(note); render(); return; }
   const ppl = draft.people.split(",").map(s => s.trim()).filter(Boolean);
-  built = Object.assign({ kind: "meeting", id: "m" + Date.now().toString(36) + Math.random().toString(36).slice(2, 6), type: draft.type, date: draft.date || today(), people: ppl.length ? ppl : (mt ? mt.speakers.map(s => s.name).filter(n => n !== me) : []), emails: draft.emails || [], source: draft.source, me, metrics: mt, flags, createdAt: new Date().toISOString() }, recap);
+  built = Object.assign({ kind: "meeting", id: "m" + Date.now().toString(36) + Math.random().toString(36).slice(2, 6), type: draft.type, date: draft.date || today(), people: ppl.length ? ppl : (mt ? mt.speakers.map(s => s.name).filter(n => n !== me) : []), emails: draft.emails || [], source: draft.source, link: draft.link || "", me, metrics: mt, flags, createdAt: new Date().toISOString() }, recap);
   built.title = draft.title.trim() || recap.title || (TYPES[draft.type].label + " · " + fmtDate(built.date));
   if (note) toast(note);
   render(); scrollTo(0, 0);
@@ -277,6 +286,28 @@ async function loadCalendar() {
     cal.msg = c === "not_granted" ? "Calendar access was not allowed for this page." : c === "needs_reauth" || c === "server_not_connected" ? "Google Calendar needs to be connected in claude.ai Settings, Connectors." : c === "blocked_by_policy" ? "Your organization does not allow this page to read the calendar." : "The calendar could not be read just now.";
   }
   schedule();
+}
+function mcpMsg(e, name) { const c = e && e.code, t = String((e && e.message) || ""); return /access_required/.test(t) ? name + " would not release this. Open " + name + " to check your plan or the meeting's sharing." : c === "not_granted" ? name + " was not allowed for this page." : c === "needs_reauth" || c === "server_not_connected" ? "Connect " + name + " in claude.ai Settings, Connectors." : c === "blocked_by_policy" ? "Your organization does not allow this page to use " + name + "." : name + " could not be reached just now."; }
+function payloadOf(res) { let p = res && res.payload; if (typeof p === "string") { try { p = JSON.parse(p); } catch (e) { p = null; } } return p && typeof p === "object" ? p : null; }
+async function loadTactiq() {
+  if (!mcp) return; tq = { state: "loading", list: [], msg: "" }; render();
+  try {
+    const p = payloadOf(await mcp.callTool("Tactiq", "list_recent_meetings", { limit: 12, job_want: "list recent meetings to recap one" }));
+    tq.list = (p && Array.isArray(p.results) ? p.results : []).filter(m => m && m.id).map(m => { const d = new Date(m.createdAt); return { id: String(m.id), title: String(m.title || "Untitled"), date: isNaN(d) ? today() : ymd(d), minutes: m.durationSeconds ? Math.round(m.durationSeconds / 60) : 0, people: (Array.isArray(m.attendees) ? m.attendees : []).map(String).filter(n => n && !isMe(n)), url: /^https:\/\//.test(m.url || "") ? m.url : "" }; });
+    tq.state = "ready";
+  } catch (e) { tq.state = "error"; tq.msg = mcpMsg(e, "Tactiq"); }
+  schedule();
+}
+async function useTactiq(id) {
+  const m = tq.list.find(x => x.id === id); if (!m || !mcp) return; const keep = tq.list; tq = { state: "loading", list: keep, msg: "Loading the transcript…" }; render();
+  try {
+    const entries = []; let page = 1, total = 1;
+    while (page <= total && page <= 14) { const p = payloadOf(await mcp.callTool("Tactiq", "get_transcript", { meetingId: id, page, job_want: "read a transcript to build a meeting recap" })); if (!p || !Array.isArray(p.entries)) throw { code: "tool_error", message: "empty" }; entries.push(...p.entries); total = Math.max(1, +p.totalPages || 1); tq.msg = "Loading the transcript… part " + page + " of " + total; const el = main.querySelector(".w4 > .note"); if (el) el.textContent = tq.msg; page++; }
+    const text = C.entriesToText(entries); if (!text) throw { code: "tool_error", message: "empty" };
+    const others = m.people;
+    draft = Object.assign(newDraft(), { title: m.title, date: m.date, people: others.join(", "), source: "transcript", consent: "", text: text.slice(0, 200000), link: m.url, type: /1\s*:\s*1|one.on.one/i.test(m.title) || others.length === 1 ? "1on1" : /leader|region|office hours|training|accelerator/i.test(m.title) ? "leadership" : others.length > 3 ? "team" : "other" });
+    tq = { state: "idle", list: keep, msg: "" }; render(); toast(total > 14 ? "Loaded the first part of a very long transcript." : "Transcript loaded. Answer the consent question, then build.");
+  } catch (e) { tq = { state: "error", list: keep, msg: mcpMsg(e, "Tactiq") }; schedule(); }
 }
 async function gmailDraft(m, btn) {
   if (!mcp) return; const f = m.followUp || {}; if (!(f.body || "").trim()) return toast("Write the message first.");
@@ -335,6 +366,9 @@ main.addEventListener("click", e => {
   else if (act === "clear") { draft.text = ""; render(); }
   else if (act === "mic") startMic(t);
   else if (act === "cal") loadCalendar();
+  else if (act === "tq") loadTactiq();
+  else if (act === "tq-hide") { tq = { state: "idle", list: [], msg: "" }; render(); }
+  else if (t.dataset.tq) useTactiq(t.dataset.tq);
   else if (act === "ask") ask();
   else if (act === "add-action" && m) { m.actions = m.actions || []; m.actions.push({ id: "a" + Date.now().toString(36), owner: "", text: "", due: "", quote: "", found: false, done: false, manual: true }); if (m !== built) saveMeeting(m); render(); const ins = main.querySelectorAll('[data-af="text"]'); if (ins.length) ins[ins.length - 1].focus(); }
   else if (act === "save" && built) { const m2 = built; m2.actions = (m2.actions || []).filter(a => a.text.trim()); built = null; draft = newDraft(); saveMeeting(m2); location.hash = "m-" + m2.id; render(); toast(db ? "Recap saved. The transcript was not kept." : "Recap kept for this session only."); }
