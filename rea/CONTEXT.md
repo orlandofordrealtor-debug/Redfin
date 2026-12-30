@@ -71,9 +71,16 @@ Gmail, Google Calendar, Google Drive, Slack, Docusign, Gamma, Higgsfield (image,
 - Data: `apps/<id>` holds `{kind:"app", spec, at, by}` (owner and editors write); `records/<id>` holds `{app, v, by, at, up}` (contributors write). Loaded apps: `referrals`, `recruiting`, `onboarding`. Claude can add an app by writing a spec built with `FOUNDRY.cleanSpec`, and can read or load records with the artifact db tools.
 - Standing rule from this drop: a small tracker goes in App Foundry first; a standalone artifact is built only when the tracker cannot do the job. Sharing is per page, so recruiting stays in the private copy.
 
+## Post Relay (2026-12-30)
+
+- Artifact: https://claude.ai/artifact/XqzmBG8Znpp27kMyogujSE (private; slug f9c97528-d242-44f7-8308-66b27dfe20ef). Source in `rea/drops/2026-12-30-blotato/post-relay/`.
+- Data: `drafts/<id>` (manager and editors only; holds source and key facts), `drops/<id>` (approved; team reads; `{kind:"drop", type, title, link, asset, postOn, drafts{linkedin,instagram,facebook,x,threads,reel,email,emailSubject,text,slack}, allowed[], at, approvedAt}`), `people/<uid>` (each person's name, DRE, phone, and `done` map; that person writes, manager reads). Claude can load a post by writing a `drafts/<id>` document; Orlando approves it in the page.
+- Standing rules from this drop: no tool posts to social accounts for anyone; a manager approves and each agent posts by hand; every number in a post must trace to its source; agent posts are signed name, Redfin, DRE number.
+
 ## Open items
 
 - Scoreboard Studio (2026-12-20): export source, attach-rate denominator, Google Sheet as live layer, Q1 targets. Now posted as four open decisions in the Work Ledger Review queue.
+- Post Relay (2026-12-30): Redfin social media and advertising policy on shared drafts and required disclaimers; signature wording; first five agents; whether the monthly market kit should be loaded as a draft each month.
 - App Foundry (2026-12-25): which app agents see first; whether to make a separate team copy; closed-client load for referrals; who else may design apps.
 - Recap Desk (2026-12-25): whether people on Tactiq-transcribed calls know and whether Tactiq is Redfin-approved; Redfin policy on AI notetakers and recording; whether agents get their own desk; talk-share targets.
 - Template Shelf (2026-12-23): which pages matter most after scoreboard and 1:1 card; whether a team Brand & Compliance doc exists; contact line and DRE for client pages; whether to add CSV drop-in; whether agents get access.
